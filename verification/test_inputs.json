@@ -1,0 +1,7835 @@
+{
+  "seed": 1142026,
+  "scope": "Synthetic implementation checks; not field validation",
+  "valid": [
+    {
+      "name": "seeded_00",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 269.0,
+            "vmin": 1992.0,
+            "vmax": 2231.0
+          },
+          {
+            "top": 269.0,
+            "bottom": 738.0,
+            "vmin": 4029.0,
+            "vmax": 5332.0
+          },
+          {
+            "top": 738.0,
+            "bottom": 1200.0,
+            "vmin": 1374.0,
+            "vmax": 1557.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 90.20860017718526,
+            "error": 0.0
+          },
+          {
+            "depth": 440.0,
+            "time": 167.44515302615872,
+            "error": 0.2
+          },
+          {
+            "depth": 520.0,
+            "time": 182.91859027991023,
+            "error": 0.05
+          },
+          {
+            "depth": 540.0,
+            "time": 186.624844775923,
+            "error": 3.0
+          },
+          {
+            "depth": 640.0,
+            "time": 205.56325927813666,
+            "error": 1.0
+          },
+          {
+            "depth": 820.0,
+            "time": 281.0809527436084,
+            "error": 0.2
+          },
+          {
+            "depth": 180.0,
+            "time": 90.30860017718526,
+            "error": 0.3
+          }
+        ],
+        "target": 0.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 0.0,
+            "error": 0.0,
+            "cost": 11.0
+          },
+          {
+            "id": "c1",
+            "depth": 900.0,
+            "error": 5.0,
+            "cost": 6.0
+          },
+          {
+            "id": "c2",
+            "depth": 520.0,
+            "error": 0.7,
+            "cost": 10.0
+          },
+          {
+            "id": "c3",
+            "depth": 40.0,
+            "error": 0.05,
+            "cost": 10.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_01",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 263.0,
+            "vmin": 2626.0,
+            "vmax": 3145.0
+          },
+          {
+            "top": 263.0,
+            "bottom": 659.0,
+            "vmin": 3649.0,
+            "vmax": 3862.0
+          },
+          {
+            "top": 659.0,
+            "bottom": 1200.0,
+            "vmin": 2414.0,
+            "vmax": 2709.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 100.0,
+            "time": 36.87470824530022,
+            "error": 1.0
+          },
+          {
+            "depth": 240.0,
+            "time": 87.22390782035379,
+            "error": 0.05
+          },
+          {
+            "depth": 400.0,
+            "time": 129.27584068193292,
+            "error": 3.0
+          },
+          {
+            "depth": 880.0,
+            "time": 285.4860264469602,
+            "error": 1.0
+          },
+          {
+            "depth": 1100.0,
+            "time": 370.1187146098735,
+            "error": 3.0
+          }
+        ],
+        "target": 500.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 620.0,
+            "error": 0.7,
+            "cost": 14.0
+          },
+          {
+            "id": "c1",
+            "depth": 1160.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c2",
+            "depth": 1120.0,
+            "error": 0.7,
+            "cost": 6.0
+          },
+          {
+            "id": "c3",
+            "depth": 320.0,
+            "error": 0.3,
+            "cost": 9.0
+          }
+        ],
+        "budget": 6.0
+      }
+    },
+    {
+      "name": "seeded_02",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 381.0,
+            "vmin": 2986.0,
+            "vmax": 3181.0
+          },
+          {
+            "top": 381.0,
+            "bottom": 731.0,
+            "vmin": 2917.0,
+            "vmax": 3236.0
+          },
+          {
+            "top": 731.0,
+            "bottom": 1200.0,
+            "vmin": 3649.0,
+            "vmax": 4928.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 240.0,
+            "time": 76.3151764899988,
+            "error": 0.05
+          },
+          {
+            "depth": 500.0,
+            "time": 159.5926574826493,
+            "error": 3.0
+          }
+        ],
+        "target": 1040.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1060.0,
+            "error": 0.7,
+            "cost": 8.0
+          },
+          {
+            "id": "c1",
+            "depth": 360.0,
+            "error": 2.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c2",
+            "depth": 740.0,
+            "error": 0.3,
+            "cost": 14.0
+          },
+          {
+            "id": "c3",
+            "depth": 420.0,
+            "error": 2.0,
+            "cost": 3.0
+          }
+        ],
+        "budget": 0.0
+      }
+    },
+    {
+      "name": "seeded_03",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 377.0,
+            "vmin": 2249.0,
+            "vmax": 2992.0
+          },
+          {
+            "top": 377.0,
+            "bottom": 730.0,
+            "vmin": 1722.0,
+            "vmax": 2648.0
+          },
+          {
+            "top": 730.0,
+            "bottom": 1200.0,
+            "vmin": 1600.0,
+            "vmax": 2170.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 260.0,
+            "time": 98.40047566962521,
+            "error": 0.2
+          },
+          {
+            "depth": 780.0,
+            "time": 360.3130344977565,
+            "error": 1.0
+          },
+          {
+            "depth": 920.0,
+            "time": 438.4519346113899,
+            "error": 1.0
+          },
+          {
+            "depth": 980.0,
+            "time": 473.3229176959775,
+            "error": 0.05
+          },
+          {
+            "depth": 1080.0,
+            "time": 530.16716799553,
+            "error": 0.2
+          }
+        ],
+        "target": 840.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 840.0,
+            "error": 2.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c1",
+            "depth": 1200.0,
+            "error": 0.05,
+            "cost": 5.0
+          },
+          {
+            "id": "c2",
+            "depth": 1200.0,
+            "error": 2.0,
+            "cost": 9.0
+          },
+          {
+            "id": "c3",
+            "depth": 400.0,
+            "error": 5.0,
+            "cost": 2.0
+          }
+        ],
+        "budget": 13.0
+      }
+    },
+    {
+      "name": "seeded_04",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 283.0,
+            "vmin": 4013.0,
+            "vmax": 5309.0
+          },
+          {
+            "top": 283.0,
+            "bottom": 680.0,
+            "vmin": 1544.0,
+            "vmax": 2731.0
+          },
+          {
+            "top": 680.0,
+            "bottom": 1200.0,
+            "vmin": 3003.0,
+            "vmax": 3311.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 100.0,
+            "time": 19.65199090797427,
+            "error": 3.0
+          },
+          {
+            "depth": 140.0,
+            "time": 27.362790029136235,
+            "error": 0.05
+          },
+          {
+            "depth": 400.0,
+            "time": 100.82213240287464,
+            "error": 0.2
+          },
+          {
+            "depth": 420.0,
+            "time": 108.47643213256949,
+            "error": 0.2
+          },
+          {
+            "depth": 440.0,
+            "time": 116.3013741967936,
+            "error": 0.2
+          }
+        ],
+        "target": 620.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 340.0,
+            "error": 0.3,
+            "cost": 4.0
+          },
+          {
+            "id": "c1",
+            "depth": 280.0,
+            "error": 0.05,
+            "cost": 1.0
+          },
+          {
+            "id": "c2",
+            "depth": 820.0,
+            "error": 5.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c3",
+            "depth": 300.0,
+            "error": 5.0,
+            "cost": 8.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_05",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 228.0,
+            "vmin": 4015.0,
+            "vmax": 5246.0
+          },
+          {
+            "top": 228.0,
+            "bottom": 843.0,
+            "vmin": 1813.0,
+            "vmax": 2777.0
+          },
+          {
+            "top": 843.0,
+            "bottom": 1200.0,
+            "vmin": 1435.0,
+            "vmax": 1626.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 35.46773075791176,
+            "error": 0.2
+          },
+          {
+            "depth": 260.0,
+            "time": 58.50441949514122,
+            "error": 3.0
+          },
+          {
+            "depth": 380.0,
+            "time": 112.49105911187259,
+            "error": 0.05
+          },
+          {
+            "depth": 880.0,
+            "time": 342.2525964319136,
+            "error": 3.0
+          },
+          {
+            "depth": 940.0,
+            "time": 379.4296333507616,
+            "error": 1.0
+          }
+        ],
+        "target": 500.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 520.0,
+            "error": 0.0,
+            "cost": 12.0
+          },
+          {
+            "id": "c1",
+            "depth": 840.0,
+            "error": 0.7,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 360.0,
+            "error": 5.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c3",
+            "depth": 1060.0,
+            "error": 0.3,
+            "cost": 3.0
+          }
+        ],
+        "budget": 4.0
+      }
+    },
+    {
+      "name": "seeded_06",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 352.0,
+            "vmin": 1519.0,
+            "vmax": 1771.0
+          },
+          {
+            "top": 352.0,
+            "bottom": 837.0,
+            "vmin": 3523.0,
+            "vmax": 4508.0
+          },
+          {
+            "top": 837.0,
+            "bottom": 1200.0,
+            "vmin": 2966.0,
+            "vmax": 3880.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 140.0,
+            "time": 80.18598702174289,
+            "error": 1.0
+          },
+          {
+            "depth": 160.0,
+            "time": 91.90798115183372,
+            "error": 3.0
+          },
+          {
+            "depth": 660.0,
+            "time": 273.2528717946114,
+            "error": 1.0
+          },
+          {
+            "depth": 680.0,
+            "time": 277.8506297327353,
+            "error": 0.05
+          },
+          {
+            "depth": 820.0,
+            "time": 311.7570786579772,
+            "error": 3.0
+          },
+          {
+            "depth": 960.0,
+            "time": 355.32187598898173,
+            "error": 0.0
+          }
+        ],
+        "target": 1080.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1080.0,
+            "error": 0.3,
+            "cost": 10.0
+          },
+          {
+            "id": "c1",
+            "depth": 860.0,
+            "error": 2.0,
+            "cost": 10.0
+          },
+          {
+            "id": "c2",
+            "depth": 400.0,
+            "error": 5.0,
+            "cost": 5.0
+          },
+          {
+            "id": "c3",
+            "depth": 420.0,
+            "error": 0.7,
+            "cost": 12.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_07",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 203.0,
+            "vmin": 2504.0,
+            "vmax": 2657.0
+          },
+          {
+            "top": 203.0,
+            "bottom": 813.0,
+            "vmin": 1700.0,
+            "vmax": 3106.0
+          },
+          {
+            "top": 813.0,
+            "bottom": 1200.0,
+            "vmin": 3123.0,
+            "vmax": 4512.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 500.0,
+            "time": 253.5416267418541,
+            "error": 0.2
+          },
+          {
+            "depth": 900.0,
+            "time": 456.3969077564033,
+            "error": 0.2
+          },
+          {
+            "depth": 1040.0,
+            "time": 487.4990403036477,
+            "error": 3.0
+          },
+          {
+            "depth": 500.0,
+            "time": 253.72453440576473,
+            "error": 0.3
+          }
+        ],
+        "target": 1160.0,
+        "goal": 30.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 840.0,
+            "error": 5.0,
+            "cost": 7.0
+          },
+          {
+            "id": "c1",
+            "depth": 520.0,
+            "error": 2.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 720.0,
+            "error": 2.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 1200.0,
+            "error": 0.3,
+            "cost": 9.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_08",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 205.0,
+            "vmin": 2911.0,
+            "vmax": 3175.0
+          },
+          {
+            "top": 205.0,
+            "bottom": 771.0,
+            "vmin": 3095.0,
+            "vmax": 4150.0
+          },
+          {
+            "top": 771.0,
+            "bottom": 1200.0,
+            "vmin": 1638.0,
+            "vmax": 3118.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 360.0,
+            "time": 108.92253184444189,
+            "error": 0.05
+          },
+          {
+            "depth": 880.0,
+            "time": 282.447376476821,
+            "error": 0.2
+          },
+          {
+            "depth": 1080.0,
+            "time": 402.2472138982653,
+            "error": 3.0
+          }
+        ],
+        "target": 400.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 760.0,
+            "error": 0.3,
+            "cost": 7.0
+          },
+          {
+            "id": "c1",
+            "depth": 1000.0,
+            "error": 0.7,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 780.0,
+            "error": 0.3,
+            "cost": 7.0
+          },
+          {
+            "id": "c3",
+            "depth": 1080.0,
+            "error": 0.7,
+            "cost": 12.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_09",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 227.0,
+            "vmin": 1772.0,
+            "vmax": 2872.0
+          },
+          {
+            "top": 227.0,
+            "bottom": 731.0,
+            "vmin": 2701.0,
+            "vmax": 3416.0
+          },
+          {
+            "top": 731.0,
+            "bottom": 1200.0,
+            "vmin": 1486.0,
+            "vmax": 2282.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200.0,
+            "time": 112.32167756045415,
+            "error": 0.05
+          },
+          {
+            "depth": 240.0,
+            "time": 131.2417115116831,
+            "error": 0.2
+          },
+          {
+            "depth": 260.0,
+            "time": 137.21749418105472,
+            "error": 0.0
+          },
+          {
+            "depth": 400.0,
+            "time": 178.30020687068333,
+            "error": 3.0
+          },
+          {
+            "depth": 920.0,
+            "time": 372.48581657276617,
+            "error": 1.0
+          },
+          {
+            "depth": 1000.0,
+            "time": 414.8077481854088,
+            "error": 3.0
+          }
+        ],
+        "target": 1200.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1200.0,
+            "error": 0.05,
+            "cost": 9.0
+          },
+          {
+            "id": "c1",
+            "depth": 180.0,
+            "error": 0.05,
+            "cost": 2.0
+          },
+          {
+            "id": "c2",
+            "depth": 580.0,
+            "error": 0.05,
+            "cost": 11.0
+          },
+          {
+            "id": "c3",
+            "depth": 300.0,
+            "error": 2.0,
+            "cost": 10.0
+          }
+        ],
+        "budget": 13.0
+      }
+    },
+    {
+      "name": "seeded_10",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 353.0,
+            "vmin": 1382.0,
+            "vmax": 1974.0
+          },
+          {
+            "top": 353.0,
+            "bottom": 696.0,
+            "vmin": 4085.0,
+            "vmax": 4946.0
+          },
+          {
+            "top": 696.0,
+            "bottom": 1200.0,
+            "vmin": 3513.0,
+            "vmax": 4405.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 660.0,
+            "time": 262.1482904584048,
+            "error": 0.05
+          },
+          {
+            "depth": 800.0,
+            "time": 298.3103113344569,
+            "error": 0.0
+          },
+          {
+            "depth": 820.0,
+            "time": 303.46567841060823,
+            "error": 1.0
+          },
+          {
+            "depth": 840.0,
+            "time": 309.38833522218573,
+            "error": 0.05
+          },
+          {
+            "depth": 1100.0,
+            "time": 379.96125092380186,
+            "error": 3.0
+          }
+        ],
+        "target": 620.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 180.0,
+            "error": 0.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c1",
+            "depth": 1040.0,
+            "error": 0.7,
+            "cost": 6.0
+          },
+          {
+            "id": "c2",
+            "depth": 220.0,
+            "error": 0.3,
+            "cost": 6.0
+          },
+          {
+            "id": "c3",
+            "depth": 880.0,
+            "error": 5.0,
+            "cost": 13.0
+          }
+        ],
+        "budget": 15.0
+      }
+    },
+    {
+      "name": "seeded_11",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 333.0,
+            "vmin": 2043.0,
+            "vmax": 2827.0
+          },
+          {
+            "top": 333.0,
+            "bottom": 724.0,
+            "vmin": 2343.0,
+            "vmax": 2551.0
+          },
+          {
+            "top": 724.0,
+            "bottom": 1200.0,
+            "vmin": 3590.0,
+            "vmax": 4119.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 100.0,
+            "time": 38.67304920864299,
+            "error": 0.0
+          },
+          {
+            "depth": 180.0,
+            "time": 68.88753446797084,
+            "error": 1.0
+          },
+          {
+            "depth": 340.0,
+            "time": 132.17693018571137,
+            "error": 3.0
+          },
+          {
+            "depth": 500.0,
+            "time": 195.1051545264003,
+            "error": 0.05
+          },
+          {
+            "depth": 540.0,
+            "time": 210.39578136072691,
+            "error": 3.0
+          },
+          {
+            "depth": 720.0,
+            "time": 282.3442781613974,
+            "error": 0.2
+          },
+          {
+            "depth": 820.0,
+            "time": 308.2237887447673,
+            "error": 1.0
+          },
+          {
+            "depth": 960.0,
+            "time": 344.49483099932144,
+            "error": 0.2
+          }
+        ],
+        "target": 220.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 100.0,
+            "error": 0.05,
+            "cost": 14.0
+          },
+          {
+            "id": "c1",
+            "depth": 360.0,
+            "error": 2.0,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 220.0,
+            "error": 0.7,
+            "cost": 2.0
+          },
+          {
+            "id": "c3",
+            "depth": 960.0,
+            "error": 0.3,
+            "cost": 0.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_12",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 236.0,
+            "vmin": 1627.0,
+            "vmax": 2500.0
+          },
+          {
+            "top": 236.0,
+            "bottom": 817.0,
+            "vmin": 3109.0,
+            "vmax": 4341.0
+          },
+          {
+            "top": 817.0,
+            "bottom": 1200.0,
+            "vmin": 2213.0,
+            "vmax": 3280.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 120.0,
+            "time": 56.87548100876498,
+            "error": 1.0
+          },
+          {
+            "depth": 480.0,
+            "time": 178.86575606205687,
+            "error": 0.05
+          },
+          {
+            "depth": 500.0,
+            "time": 185.5996715504831,
+            "error": 3.0
+          },
+          {
+            "depth": 540.0,
+            "time": 195.13175730751357,
+            "error": 0.2
+          },
+          {
+            "depth": 780.0,
+            "time": 260.76998237279184,
+            "error": 0.2
+          },
+          {
+            "depth": 860.0,
+            "time": 284.92736482609314,
+            "error": 0.05
+          },
+          {
+            "depth": 920.0,
+            "time": 304.3153523135521,
+            "error": 1.0
+          },
+          {
+            "depth": 1060.0,
+            "time": 351.1126026201523,
+            "error": 0.05
+          }
+        ],
+        "target": 400.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 400.0,
+            "error": 5.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c1",
+            "depth": 800.0,
+            "error": 5.0,
+            "cost": 14.0
+          },
+          {
+            "id": "c2",
+            "depth": 100.0,
+            "error": 0.7,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 820.0,
+            "error": 0.05,
+            "cost": 11.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_13",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 262.0,
+            "vmin": 2743.0,
+            "vmax": 3054.0
+          },
+          {
+            "top": 262.0,
+            "bottom": 789.0,
+            "vmin": 3098.0,
+            "vmax": 4073.0
+          },
+          {
+            "top": 789.0,
+            "bottom": 1200.0,
+            "vmin": 4172.0,
+            "vmax": 4368.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200.0,
+            "time": 66.84400894614294,
+            "error": 0.2
+          },
+          {
+            "depth": 220.0,
+            "time": 73.53533116377658,
+            "error": 0.2
+          },
+          {
+            "depth": 340.0,
+            "time": 110.14969072651552,
+            "error": 1.0
+          },
+          {
+            "depth": 360.0,
+            "time": 117.37784202850722,
+            "error": 3.0
+          },
+          {
+            "depth": 800.0,
+            "time": 240.58874022965534,
+            "error": 1.0
+          },
+          {
+            "depth": 1000.0,
+            "time": 287.62691808961057,
+            "error": 0.05
+          },
+          {
+            "depth": 1100.0,
+            "time": 311.4379770373404,
+            "error": 0.2
+          }
+        ],
+        "target": 200.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 460.0,
+            "error": 0.3,
+            "cost": 12.0
+          },
+          {
+            "id": "c1",
+            "depth": 120.0,
+            "error": 5.0,
+            "cost": 2.0
+          },
+          {
+            "id": "c2",
+            "depth": 780.0,
+            "error": 0.7,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 100.0,
+            "error": 2.0,
+            "cost": 9.0
+          }
+        ],
+        "budget": 2.0
+      }
+    },
+    {
+      "name": "seeded_14",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 354.0,
+            "vmin": 2321.0,
+            "vmax": 2630.0
+          },
+          {
+            "top": 354.0,
+            "bottom": 687.0,
+            "vmin": 3562.0,
+            "vmax": 3903.0
+          },
+          {
+            "top": 687.0,
+            "bottom": 1200.0,
+            "vmin": 2652.0,
+            "vmax": 3100.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 100.0,
+            "time": 40.21849993020896,
+            "error": 0.05
+          },
+          {
+            "depth": 320.0,
+            "time": 127.76288530621545,
+            "error": 3.0
+          },
+          {
+            "depth": 420.0,
+            "time": 160.62332477162695,
+            "error": 1.0
+          },
+          {
+            "depth": 560.0,
+            "time": 198.57412988115178,
+            "error": 1.0
+          },
+          {
+            "depth": 700.0,
+            "time": 236.9676182084699,
+            "error": 0.05
+          },
+          {
+            "depth": 740.0,
+            "time": 252.08873668135342,
+            "error": 0.2
+          },
+          {
+            "depth": 980.0,
+            "time": 341.9683262271248,
+            "error": 3.0
+          },
+          {
+            "depth": 1060.0,
+            "time": 372.020345969692,
+            "error": 1.0
+          },
+          {
+            "depth": 100.0,
+            "time": 40.28805621337255,
+            "error": 0.3
+          }
+        ],
+        "target": 240.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1000.0,
+            "error": 0.05,
+            "cost": 0.0
+          },
+          {
+            "id": "c1",
+            "depth": 840.0,
+            "error": 5.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c2",
+            "depth": 460.0,
+            "error": 0.05,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 1080.0,
+            "error": 0.3,
+            "cost": 5.0
+          }
+        ],
+        "budget": 5.0
+      }
+    },
+    {
+      "name": "seeded_15",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 363.0,
+            "vmin": 3987.0,
+            "vmax": 4431.0
+          },
+          {
+            "top": 363.0,
+            "bottom": 711.0,
+            "vmin": 2535.0,
+            "vmax": 2659.0
+          },
+          {
+            "top": 711.0,
+            "bottom": 1200.0,
+            "vmin": 1770.0,
+            "vmax": 2376.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200.0,
+            "time": 47.167051387058585,
+            "error": 3.0
+          },
+          {
+            "depth": 520.0,
+            "time": 143.79260776703435,
+            "error": 0.2
+          },
+          {
+            "depth": 760.0,
+            "time": 242.8595868951121,
+            "error": 1.0
+          },
+          {
+            "depth": 1060.0,
+            "time": 403.67017277740814,
+            "error": 0.05
+          }
+        ],
+        "target": 580.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 580.0,
+            "error": 0.0,
+            "cost": 9.0
+          },
+          {
+            "id": "c1",
+            "depth": 0.0,
+            "error": 0.3,
+            "cost": 11.0
+          },
+          {
+            "id": "c2",
+            "depth": 1160.0,
+            "error": 2.0,
+            "cost": 1.0
+          },
+          {
+            "id": "c3",
+            "depth": 960.0,
+            "error": 0.3,
+            "cost": 12.0
+          }
+        ],
+        "budget": 13.0
+      }
+    },
+    {
+      "name": "seeded_16",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 369.0,
+            "vmin": 1474.0,
+            "vmax": 2482.0
+          },
+          {
+            "top": 369.0,
+            "bottom": 838.0,
+            "vmin": 3139.0,
+            "vmax": 4549.0
+          },
+          {
+            "top": 838.0,
+            "bottom": 1200.0,
+            "vmin": 4194.0,
+            "vmax": 5489.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 95.75075592295097,
+            "error": 0.05
+          },
+          {
+            "depth": 620.0,
+            "time": 268.3685311893776,
+            "error": 1.0
+          },
+          {
+            "depth": 640.0,
+            "time": 273.2964878353178,
+            "error": 1.0
+          },
+          {
+            "depth": 760.0,
+            "time": 308.2208555281846,
+            "error": 0.2
+          },
+          {
+            "depth": 780.0,
+            "time": 313.66658463431827,
+            "error": 1.0
+          },
+          {
+            "depth": 920.0,
+            "time": 345.4317792815973,
+            "error": 1.0
+          },
+          {
+            "depth": 1000.0,
+            "time": 360.9434486968046,
+            "error": 0.0
+          },
+          {
+            "depth": 1040.0,
+            "time": 368.43785187057966,
+            "error": 0.2
+          }
+        ],
+        "target": 220.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 260.0,
+            "error": 0.3,
+            "cost": 3.0
+          },
+          {
+            "id": "c1",
+            "depth": 960.0,
+            "error": 0.05,
+            "cost": 10.0
+          },
+          {
+            "id": "c2",
+            "depth": 440.0,
+            "error": 5.0,
+            "cost": 9.0
+          },
+          {
+            "id": "c3",
+            "depth": 580.0,
+            "error": 0.7,
+            "cost": 14.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_17",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 319.0,
+            "vmin": 3193.0,
+            "vmax": 4187.0
+          },
+          {
+            "top": 319.0,
+            "bottom": 739.0,
+            "vmin": 2234.0,
+            "vmax": 3318.0
+          },
+          {
+            "top": 739.0,
+            "bottom": 1200.0,
+            "vmin": 1864.0,
+            "vmax": 2344.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 80.0,
+            "time": 17.341127614056187,
+            "error": 3.0
+          },
+          {
+            "depth": 220.0,
+            "time": 51.98871991804193,
+            "error": 3.0
+          },
+          {
+            "depth": 540.0,
+            "time": 146.0180039112639,
+            "error": 0.05
+          },
+          {
+            "depth": 740.0,
+            "time": 209.33213993515824,
+            "error": 0.05
+          },
+          {
+            "depth": 800.0,
+            "time": 241.54397986616087,
+            "error": 1.0
+          }
+        ],
+        "target": 0.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 360.0,
+            "error": 0.3,
+            "cost": 14.0
+          },
+          {
+            "id": "c1",
+            "depth": 1060.0,
+            "error": 0.05,
+            "cost": 14.0
+          },
+          {
+            "id": "c2",
+            "depth": 1200.0,
+            "error": 0.3,
+            "cost": 12.0
+          },
+          {
+            "id": "c3",
+            "depth": 400.0,
+            "error": 5.0,
+            "cost": 0.0
+          }
+        ],
+        "budget": 9.0
+      }
+    },
+    {
+      "name": "seeded_18",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 284.0,
+            "vmin": 1898.0,
+            "vmax": 3259.0
+          },
+          {
+            "top": 284.0,
+            "bottom": 830.0,
+            "vmin": 3045.0,
+            "vmax": 4328.0
+          },
+          {
+            "top": 830.0,
+            "bottom": 1200.0,
+            "vmin": 1666.0,
+            "vmax": 3068.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 280.0,
+            "time": 117.45667613292201,
+            "error": 1.0
+          },
+          {
+            "depth": 880.0,
+            "time": 296.2230501710865,
+            "error": 0.05
+          }
+        ],
+        "target": 1200.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1200.0,
+            "error": 2.0,
+            "cost": 14.0
+          },
+          {
+            "id": "c1",
+            "depth": 120.0,
+            "error": 0.7,
+            "cost": 4.0
+          },
+          {
+            "id": "c2",
+            "depth": 860.0,
+            "error": 2.0,
+            "cost": 10.0
+          },
+          {
+            "id": "c3",
+            "depth": 360.0,
+            "error": 0.7,
+            "cost": 10.0
+          }
+        ],
+        "budget": 10.0
+      }
+    },
+    {
+      "name": "seeded_19",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 345.0,
+            "vmin": 3792.0,
+            "vmax": 3976.0
+          },
+          {
+            "top": 345.0,
+            "bottom": 751.0,
+            "vmin": 3375.0,
+            "vmax": 4057.0
+          },
+          {
+            "top": 751.0,
+            "bottom": 1200.0,
+            "vmin": 2354.0,
+            "vmax": 3471.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 500.0,
+            "time": 127.00261405058849,
+            "error": 0.05
+          },
+          {
+            "depth": 560.0,
+            "time": 142.0998188594714,
+            "error": 0.2
+          },
+          {
+            "depth": 720.0,
+            "time": 183.04788337865722,
+            "error": 1.0
+          },
+          {
+            "depth": 820.0,
+            "time": 210.55181552772453,
+            "error": 0.0
+          },
+          {
+            "depth": 960.0,
+            "time": 251.6995109315537,
+            "error": 1.0
+          }
+        ],
+        "target": 380.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 120.0,
+            "error": 5.0,
+            "cost": 12.0
+          },
+          {
+            "id": "c1",
+            "depth": 220.0,
+            "error": 0.7,
+            "cost": 0.0
+          },
+          {
+            "id": "c2",
+            "depth": 360.0,
+            "error": 2.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c3",
+            "depth": 760.0,
+            "error": 0.05,
+            "cost": 8.0
+          }
+        ],
+        "budget": 7.0
+      }
+    },
+    {
+      "name": "seeded_20",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 282.0,
+            "vmin": 1442.0,
+            "vmax": 1608.0
+          },
+          {
+            "top": 282.0,
+            "bottom": 683.0,
+            "vmin": 2336.0,
+            "vmax": 3738.0
+          },
+          {
+            "top": 683.0,
+            "bottom": 1200.0,
+            "vmin": 2795.0,
+            "vmax": 3361.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 300.0,
+            "time": 201.65077820279626,
+            "error": 0.05
+          },
+          {
+            "depth": 320.0,
+            "time": 209.32198745139252,
+            "error": 1.0
+          },
+          {
+            "depth": 460.0,
+            "time": 259.6877714362371,
+            "error": 0.0
+          },
+          {
+            "depth": 640.0,
+            "time": 325.17755012294907,
+            "error": 1.0
+          },
+          {
+            "depth": 720.0,
+            "time": 351.6610610583792,
+            "error": 3.0
+          }
+        ],
+        "target": 820.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 820.0,
+            "error": 0.0,
+            "cost": 10.0
+          },
+          {
+            "id": "c1",
+            "depth": 520.0,
+            "error": 2.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c2",
+            "depth": 1100.0,
+            "error": 0.3,
+            "cost": 2.0
+          },
+          {
+            "id": "c3",
+            "depth": 580.0,
+            "error": 2.0,
+            "cost": 7.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_21",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 378.0,
+            "vmin": 1546.0,
+            "vmax": 2569.0
+          },
+          {
+            "top": 378.0,
+            "bottom": 741.0,
+            "vmin": 3244.0,
+            "vmax": 4702.0
+          },
+          {
+            "top": 741.0,
+            "bottom": 1200.0,
+            "vmin": 2540.0,
+            "vmax": 3352.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 160.0,
+            "time": 78.46059066241926,
+            "error": 1.0
+          },
+          {
+            "depth": 720.0,
+            "time": 268.00499550111834,
+            "error": 0.0
+          },
+          {
+            "depth": 820.0,
+            "time": 297.44579834673425,
+            "error": 0.2
+          },
+          {
+            "depth": 880.0,
+            "time": 313.6412521951426,
+            "error": 3.0
+          },
+          {
+            "depth": 900.0,
+            "time": 321.8592582311971,
+            "error": 0.2
+          },
+          {
+            "depth": 160.0,
+            "time": 78.57390933073678,
+            "error": 0.3
+          }
+        ],
+        "target": 1180.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1180.0,
+            "error": 2.0,
+            "cost": 12.0
+          },
+          {
+            "id": "c1",
+            "depth": 20.0,
+            "error": 0.7,
+            "cost": 11.0
+          },
+          {
+            "id": "c2",
+            "depth": 800.0,
+            "error": 0.3,
+            "cost": 5.0
+          },
+          {
+            "id": "c3",
+            "depth": 440.0,
+            "error": 0.05,
+            "cost": 10.0
+          }
+        ],
+        "budget": 10.0
+      }
+    },
+    {
+      "name": "seeded_22",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 268.0,
+            "vmin": 1597.0,
+            "vmax": 1887.0
+          },
+          {
+            "top": 268.0,
+            "bottom": 669.0,
+            "vmin": 2130.0,
+            "vmax": 3291.0
+          },
+          {
+            "top": 669.0,
+            "bottom": 1200.0,
+            "vmin": 3442.0,
+            "vmax": 4449.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 280.0,
+            "time": 156.36999980126592,
+            "error": 0.0
+          },
+          {
+            "depth": 440.0,
+            "time": 208.89691516375095,
+            "error": 0.2
+          },
+          {
+            "depth": 560.0,
+            "time": 248.16064432544724,
+            "error": 0.05
+          },
+          {
+            "depth": 640.0,
+            "time": 273.9251798610259,
+            "error": 1.0
+          },
+          {
+            "depth": 820.0,
+            "time": 326.5065223346739,
+            "error": 0.2
+          },
+          {
+            "depth": 880.0,
+            "time": 343.6992682960842,
+            "error": 1.0
+          },
+          {
+            "depth": 900.0,
+            "time": 349.86270311689105,
+            "error": 1.0
+          },
+          {
+            "depth": 980.0,
+            "time": 373.7239194735068,
+            "error": 3.0
+          }
+        ],
+        "target": 260.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 60.0,
+            "error": 0.05,
+            "cost": 2.0
+          },
+          {
+            "id": "c1",
+            "depth": 1040.0,
+            "error": 0.7,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 400.0,
+            "error": 0.05,
+            "cost": 14.0
+          },
+          {
+            "id": "c3",
+            "depth": 580.0,
+            "error": 5.0,
+            "cost": 14.0
+          }
+        ],
+        "budget": 14.0
+      }
+    },
+    {
+      "name": "seeded_23",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 291.0,
+            "vmin": 4191.0,
+            "vmax": 4703.0
+          },
+          {
+            "top": 291.0,
+            "bottom": 685.0,
+            "vmin": 2211.0,
+            "vmax": 2675.0
+          },
+          {
+            "top": 685.0,
+            "bottom": 1200.0,
+            "vmin": 2336.0,
+            "vmax": 3060.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 240.0,
+            "time": 54.02822731521818,
+            "error": 0.05
+          },
+          {
+            "depth": 940.0,
+            "time": 343.44973074767137,
+            "error": 1.0
+          }
+        ],
+        "target": 60.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 320.0,
+            "error": 0.7,
+            "cost": 9.0
+          },
+          {
+            "id": "c1",
+            "depth": 420.0,
+            "error": 5.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c2",
+            "depth": 980.0,
+            "error": 0.3,
+            "cost": 13.0
+          },
+          {
+            "id": "c3",
+            "depth": 900.0,
+            "error": 0.3,
+            "cost": 13.0
+          }
+        ],
+        "budget": 3.0
+      }
+    },
+    {
+      "name": "seeded_24",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 377.0,
+            "vmin": 2706.0,
+            "vmax": 3586.0
+          },
+          {
+            "top": 377.0,
+            "bottom": 758.0,
+            "vmin": 3754.0,
+            "vmax": 5103.0
+          },
+          {
+            "top": 758.0,
+            "bottom": 1200.0,
+            "vmin": 2660.0,
+            "vmax": 2816.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 80.0,
+            "time": 23.26173360099761,
+            "error": 0.05
+          },
+          {
+            "depth": 660.0,
+            "time": 176.6786867957047,
+            "error": 3.0
+          },
+          {
+            "depth": 720.0,
+            "time": 194.0900193402847,
+            "error": 3.0
+          },
+          {
+            "depth": 780.0,
+            "time": 210.35431161005505,
+            "error": 0.2
+          },
+          {
+            "depth": 1020.0,
+            "time": 295.1820502733775,
+            "error": 3.0
+          },
+          {
+            "depth": 1040.0,
+            "time": 303.39551600907083,
+            "error": 3.0
+          }
+        ],
+        "target": 1120.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1120.0,
+            "error": 5.0,
+            "cost": 7.0
+          },
+          {
+            "id": "c1",
+            "depth": 1060.0,
+            "error": 0.7,
+            "cost": 0.0
+          },
+          {
+            "id": "c2",
+            "depth": 360.0,
+            "error": 0.7,
+            "cost": 1.0
+          },
+          {
+            "id": "c3",
+            "depth": 500.0,
+            "error": 0.3,
+            "cost": 0.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_25",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 201.0,
+            "vmin": 3892.0,
+            "vmax": 4805.0
+          },
+          {
+            "top": 201.0,
+            "bottom": 790.0,
+            "vmin": 2467.0,
+            "vmax": 3276.0
+          },
+          {
+            "top": 790.0,
+            "bottom": 1200.0,
+            "vmin": 2902.0,
+            "vmax": 3785.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 540.0,
+            "time": 162.04855101789258,
+            "error": 1.0
+          },
+          {
+            "depth": 680.0,
+            "time": 209.41386279824448,
+            "error": 1.0
+          },
+          {
+            "depth": 720.0,
+            "time": 223.10249607946142,
+            "error": 1.0
+          },
+          {
+            "depth": 740.0,
+            "time": 231.9424139629602,
+            "error": 3.0
+          },
+          {
+            "depth": 1120.0,
+            "time": 346.90706333583387,
+            "error": 3.0
+          }
+        ],
+        "target": 920.0,
+        "goal": 30.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 720.0,
+            "error": 0.0,
+            "cost": 6.0
+          },
+          {
+            "id": "c1",
+            "depth": 580.0,
+            "error": 0.7,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 820.0,
+            "error": 0.05,
+            "cost": 8.0
+          },
+          {
+            "id": "c3",
+            "depth": 740.0,
+            "error": 0.05,
+            "cost": 2.0
+          }
+        ],
+        "budget": 5.0
+      }
+    },
+    {
+      "name": "seeded_26",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 229.0,
+            "vmin": 4071.0,
+            "vmax": 4787.0
+          },
+          {
+            "top": 229.0,
+            "bottom": 659.0,
+            "vmin": 3674.0,
+            "vmax": 3842.0
+          },
+          {
+            "top": 659.0,
+            "bottom": 1200.0,
+            "vmin": 2658.0,
+            "vmax": 2849.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 160.0,
+            "time": 37.38865491137593,
+            "error": 1.0
+          },
+          {
+            "depth": 240.0,
+            "time": 56.72597391994379,
+            "error": 0.05
+          },
+          {
+            "depth": 440.0,
+            "time": 109.40525866885662,
+            "error": 1.0
+          },
+          {
+            "depth": 580.0,
+            "time": 147.20916771256768,
+            "error": 1.0
+          },
+          {
+            "depth": 660.0,
+            "time": 167.8586706868197,
+            "error": 0.2
+          },
+          {
+            "depth": 1000.0,
+            "time": 292.6765765931529,
+            "error": 1.0
+          }
+        ],
+        "target": 160.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1120.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c1",
+            "depth": 740.0,
+            "error": 0.05,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 1100.0,
+            "error": 5.0,
+            "cost": 1.0
+          },
+          {
+            "id": "c3",
+            "depth": 760.0,
+            "error": 0.7,
+            "cost": 3.0
+          }
+        ],
+        "budget": 6.0
+      }
+    },
+    {
+      "name": "seeded_27",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 396.0,
+            "vmin": 3400.0,
+            "vmax": 4451.0
+          },
+          {
+            "top": 396.0,
+            "bottom": 701.0,
+            "vmin": 1542.0,
+            "vmax": 1783.0
+          },
+          {
+            "top": 701.0,
+            "bottom": 1200.0,
+            "vmin": 1503.0,
+            "vmax": 1652.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 160.0,
+            "time": 35.80609299533527,
+            "error": 3.0
+          },
+          {
+            "depth": 220.0,
+            "time": 50.38950364496869,
+            "error": 3.0
+          },
+          {
+            "depth": 240.0,
+            "time": 54.59072683152719,
+            "error": 1.0
+          },
+          {
+            "depth": 260.0,
+            "time": 60.814803668996426,
+            "error": 3.0
+          },
+          {
+            "depth": 400.0,
+            "time": 92.62794871398197,
+            "error": 1.0
+          },
+          {
+            "depth": 580.0,
+            "time": 208.33763570042188,
+            "error": 0.05
+          },
+          {
+            "depth": 700.0,
+            "time": 285.5251865482396,
+            "error": 0.0
+          },
+          {
+            "depth": 920.0,
+            "time": 422.30446160998906,
+            "error": 3.0
+          }
+        ],
+        "target": 1200.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1200.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c1",
+            "depth": 760.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c2",
+            "depth": 1120.0,
+            "error": 0.7,
+            "cost": 3.0
+          },
+          {
+            "id": "c3",
+            "depth": 1000.0,
+            "error": 5.0,
+            "cost": 6.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_28",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 253.0,
+            "vmin": 3880.0,
+            "vmax": 4567.0
+          },
+          {
+            "top": 253.0,
+            "bottom": 783.0,
+            "vmin": 3609.0,
+            "vmax": 4906.0
+          },
+          {
+            "top": 783.0,
+            "bottom": 1200.0,
+            "vmin": 3696.0,
+            "vmax": 4220.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 280.0,
+            "time": 66.59796492393845,
+            "error": 0.2
+          },
+          {
+            "depth": 320.0,
+            "time": 76.69571174676372,
+            "error": 1.0
+          },
+          {
+            "depth": 460.0,
+            "time": 114.64153746587782,
+            "error": 0.2
+          },
+          {
+            "depth": 540.0,
+            "time": 136.06596860118827,
+            "error": 0.2
+          },
+          {
+            "depth": 920.0,
+            "time": 235.68840527432795,
+            "error": 0.2
+          },
+          {
+            "depth": 280.0,
+            "time": 66.73567517447937,
+            "error": 0.3
+          }
+        ],
+        "target": 260.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 300.0,
+            "error": 0.7,
+            "cost": 13.0
+          },
+          {
+            "id": "c1",
+            "depth": 640.0,
+            "error": 2.0,
+            "cost": 10.0
+          },
+          {
+            "id": "c2",
+            "depth": 1000.0,
+            "error": 5.0,
+            "cost": 2.0
+          },
+          {
+            "id": "c3",
+            "depth": 1100.0,
+            "error": 0.05,
+            "cost": 0.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_29",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 285.0,
+            "vmin": 1574.0,
+            "vmax": 2754.0
+          },
+          {
+            "top": 285.0,
+            "bottom": 673.0,
+            "vmin": 3294.0,
+            "vmax": 4100.0
+          },
+          {
+            "top": 673.0,
+            "bottom": 1200.0,
+            "vmin": 3142.0,
+            "vmax": 3868.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 69.02532621394468,
+            "error": 3.0
+          },
+          {
+            "depth": 280.0,
+            "time": 105.1961451901136,
+            "error": 0.05
+          },
+          {
+            "depth": 340.0,
+            "time": 121.8550753394934,
+            "error": 1.0
+          },
+          {
+            "depth": 520.0,
+            "time": 168.2078405684661,
+            "error": 0.05
+          },
+          {
+            "depth": 560.0,
+            "time": 178.57118622620965,
+            "error": 0.0
+          },
+          {
+            "depth": 580.0,
+            "time": 183.00996927391498,
+            "error": 1.0
+          },
+          {
+            "depth": 740.0,
+            "time": 225.5522735999582,
+            "error": 0.2
+          },
+          {
+            "depth": 820.0,
+            "time": 246.6708894060475,
+            "error": 1.0
+          }
+        ],
+        "target": 1000.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1160.0,
+            "error": 0.3,
+            "cost": 3.0
+          },
+          {
+            "id": "c1",
+            "depth": 140.0,
+            "error": 0.05,
+            "cost": 0.0
+          },
+          {
+            "id": "c2",
+            "depth": 520.0,
+            "error": 2.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c3",
+            "depth": 460.0,
+            "error": 5.0,
+            "cost": 5.0
+          }
+        ],
+        "budget": 7.0
+      }
+    },
+    {
+      "name": "seeded_30",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 203.0,
+            "vmin": 2566.0,
+            "vmax": 3768.0
+          },
+          {
+            "top": 203.0,
+            "bottom": 812.0,
+            "vmin": 2106.0,
+            "vmax": 2802.0
+          },
+          {
+            "top": 812.0,
+            "bottom": 1200.0,
+            "vmin": 1876.0,
+            "vmax": 3117.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 80.0,
+            "time": 26.018224080241062,
+            "error": 1.0
+          },
+          {
+            "depth": 100.0,
+            "time": 32.86293975630483,
+            "error": 0.05
+          },
+          {
+            "depth": 320.0,
+            "time": 118.55588249658975,
+            "error": 0.2
+          },
+          {
+            "depth": 380.0,
+            "time": 145.2787699192902,
+            "error": 0.0
+          },
+          {
+            "depth": 460.0,
+            "time": 180.82214326581615,
+            "error": 0.2
+          },
+          {
+            "depth": 480.0,
+            "time": 189.05375115896376,
+            "error": 1.0
+          },
+          {
+            "depth": 640.0,
+            "time": 260.50681310189464,
+            "error": 1.0
+          }
+        ],
+        "target": 700.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 700.0,
+            "error": 0.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c1",
+            "depth": 840.0,
+            "error": 5.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 940.0,
+            "error": 0.7,
+            "cost": 10.0
+          },
+          {
+            "id": "c3",
+            "depth": 960.0,
+            "error": 0.05,
+            "cost": 5.0
+          }
+        ],
+        "budget": 0.0
+      }
+    },
+    {
+      "name": "seeded_31",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 237.0,
+            "vmin": 2756.0,
+            "vmax": 3409.0
+          },
+          {
+            "top": 237.0,
+            "bottom": 653.0,
+            "vmin": 3496.0,
+            "vmax": 3984.0
+          },
+          {
+            "top": 653.0,
+            "bottom": 1200.0,
+            "vmin": 2299.0,
+            "vmax": 3085.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 460.0,
+            "time": 142.76174295478324,
+            "error": 3.0
+          },
+          {
+            "depth": 560.0,
+            "time": 168.3382376212503,
+            "error": 3.0
+          },
+          {
+            "depth": 880.0,
+            "time": 281.6079905047783,
+            "error": 0.0
+          },
+          {
+            "depth": 1020.0,
+            "time": 332.54347431037377,
+            "error": 3.0
+          }
+        ],
+        "target": 600.0,
+        "goal": 30.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1140.0,
+            "error": 2.0,
+            "cost": 6.0
+          },
+          {
+            "id": "c1",
+            "depth": 1080.0,
+            "error": 0.3,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 360.0,
+            "error": 0.3,
+            "cost": 5.0
+          },
+          {
+            "id": "c3",
+            "depth": 20.0,
+            "error": 2.0,
+            "cost": 10.0
+          }
+        ],
+        "budget": 3.0
+      }
+    },
+    {
+      "name": "seeded_32",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 370.0,
+            "vmin": 2633.0,
+            "vmax": 4067.0
+          },
+          {
+            "top": 370.0,
+            "bottom": 832.0,
+            "vmin": 4199.0,
+            "vmax": 5594.0
+          },
+          {
+            "top": 832.0,
+            "bottom": 1200.0,
+            "vmin": 3852.0,
+            "vmax": 4477.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 100.0,
+            "time": 37.05833726329818,
+            "error": 1.0
+          },
+          {
+            "depth": 320.0,
+            "time": 120.48822123607279,
+            "error": 0.0
+          },
+          {
+            "depth": 540.0,
+            "time": 173.37513799310744,
+            "error": 0.2
+          },
+          {
+            "depth": 620.0,
+            "time": 189.5469833014058,
+            "error": 0.05
+          },
+          {
+            "depth": 640.0,
+            "time": 193.61326969447032,
+            "error": 1.0
+          },
+          {
+            "depth": 880.0,
+            "time": 243.47743721013927,
+            "error": 1.0
+          }
+        ],
+        "target": 460.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1060.0,
+            "error": 0.05,
+            "cost": 8.0
+          },
+          {
+            "id": "c1",
+            "depth": 60.0,
+            "error": 0.05,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 240.0,
+            "error": 0.7,
+            "cost": 12.0
+          },
+          {
+            "id": "c3",
+            "depth": 140.0,
+            "error": 0.05,
+            "cost": 12.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_33",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 351.0,
+            "vmin": 2112.0,
+            "vmax": 3315.0
+          },
+          {
+            "top": 351.0,
+            "bottom": 658.0,
+            "vmin": 3171.0,
+            "vmax": 4207.0
+          },
+          {
+            "top": 658.0,
+            "bottom": 1200.0,
+            "vmin": 3308.0,
+            "vmax": 4765.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 55.779041511890306,
+            "error": 0.0
+          },
+          {
+            "depth": 560.0,
+            "time": 162.5136122192608,
+            "error": 0.05
+          },
+          {
+            "depth": 800.0,
+            "time": 221.8783976557541,
+            "error": 1.0
+          },
+          {
+            "depth": 880.0,
+            "time": 239.0394403846644,
+            "error": 3.0
+          },
+          {
+            "depth": 1020.0,
+            "time": 272.9307977961994,
+            "error": 0.2
+          }
+        ],
+        "target": 820.0,
+        "goal": 30.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 820.0,
+            "error": 5.0,
+            "cost": 13.0
+          },
+          {
+            "id": "c1",
+            "depth": 680.0,
+            "error": 0.3,
+            "cost": 14.0
+          },
+          {
+            "id": "c2",
+            "depth": 900.0,
+            "error": 2.0,
+            "cost": 5.0
+          },
+          {
+            "id": "c3",
+            "depth": 800.0,
+            "error": 2.0,
+            "cost": 3.0
+          }
+        ],
+        "budget": 7.0
+      }
+    },
+    {
+      "name": "seeded_34",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 316.0,
+            "vmin": 1403.0,
+            "vmax": 2595.0
+          },
+          {
+            "top": 316.0,
+            "bottom": 813.0,
+            "vmin": 3219.0,
+            "vmax": 3638.0
+          },
+          {
+            "top": 813.0,
+            "bottom": 1200.0,
+            "vmin": 3166.0,
+            "vmax": 4110.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 280.0,
+            "time": 109.45509991586523,
+            "error": 0.2
+          },
+          {
+            "depth": 340.0,
+            "time": 130.81542314663895,
+            "error": 0.05
+          },
+          {
+            "depth": 400.0,
+            "time": 148.68176754832405,
+            "error": 0.2
+          },
+          {
+            "depth": 420.0,
+            "time": 154.6613159002243,
+            "error": 0.05
+          },
+          {
+            "depth": 520.0,
+            "time": 184.4771374013509,
+            "error": 1.0
+          },
+          {
+            "depth": 620.0,
+            "time": 214.23119478397504,
+            "error": 1.0
+          },
+          {
+            "depth": 680.0,
+            "time": 232.24189195028254,
+            "error": 0.05
+          },
+          {
+            "depth": 740.0,
+            "time": 252.01712672824644,
+            "error": 3.0
+          }
+        ],
+        "target": 0.0,
+        "goal": 1.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 200.0,
+            "error": 2.0,
+            "cost": 7.0
+          },
+          {
+            "id": "c1",
+            "depth": 300.0,
+            "error": 5.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c2",
+            "depth": 920.0,
+            "error": 2.0,
+            "cost": 0.0
+          },
+          {
+            "id": "c3",
+            "depth": 1020.0,
+            "error": 0.3,
+            "cost": 5.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_35",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 393.0,
+            "vmin": 4011.0,
+            "vmax": 4748.0
+          },
+          {
+            "top": 393.0,
+            "bottom": 813.0,
+            "vmin": 2198.0,
+            "vmax": 3615.0
+          },
+          {
+            "top": 813.0,
+            "bottom": 1200.0,
+            "vmin": 2769.0,
+            "vmax": 4240.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 100.0,
+            "time": 22.889163934032403,
+            "error": 1.0
+          },
+          {
+            "depth": 180.0,
+            "time": 42.082023239651406,
+            "error": 1.0
+          },
+          {
+            "depth": 220.0,
+            "time": 51.945130890546736,
+            "error": 0.05
+          },
+          {
+            "depth": 340.0,
+            "time": 80.34113956689043,
+            "error": 1.0
+          },
+          {
+            "depth": 400.0,
+            "time": 95.80737126235213,
+            "error": 0.05
+          },
+          {
+            "depth": 520.0,
+            "time": 147.97288193962163,
+            "error": 0.2
+          },
+          {
+            "depth": 700.0,
+            "time": 226.99030696298615,
+            "error": 1.0
+          },
+          {
+            "depth": 860.0,
+            "time": 289.4824238209738,
+            "error": 0.05
+          },
+          {
+            "depth": 100.0,
+            "time": 23.695576187276995,
+            "error": 0.3
+          }
+        ],
+        "target": 1040.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 60.0,
+            "error": 0.0,
+            "cost": 7.0
+          },
+          {
+            "id": "c1",
+            "depth": 960.0,
+            "error": 5.0,
+            "cost": 14.0
+          },
+          {
+            "id": "c2",
+            "depth": 1160.0,
+            "error": 2.0,
+            "cost": 6.0
+          },
+          {
+            "id": "c3",
+            "depth": 1040.0,
+            "error": 0.7,
+            "cost": 9.0
+          }
+        ],
+        "budget": 5.0
+      }
+    },
+    {
+      "name": "seeded_36",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 349.0,
+            "vmin": 4017.0,
+            "vmax": 4893.0
+          },
+          {
+            "top": 349.0,
+            "bottom": 716.0,
+            "vmin": 1572.0,
+            "vmax": 2189.0
+          },
+          {
+            "top": 716.0,
+            "bottom": 1200.0,
+            "vmin": 2711.0,
+            "vmax": 3172.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 41.39119047034085,
+            "error": 0.2
+          },
+          {
+            "depth": 240.0,
+            "time": 55.365016324961,
+            "error": 0.2
+          },
+          {
+            "depth": 340.0,
+            "time": 78.33873191590307,
+            "error": 0.05
+          }
+        ],
+        "target": 1200.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1200.0,
+            "error": 0.7,
+            "cost": 0.0
+          },
+          {
+            "id": "c1",
+            "depth": 40.0,
+            "error": 0.7,
+            "cost": 14.0
+          },
+          {
+            "id": "c2",
+            "depth": 20.0,
+            "error": 2.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 120.0,
+            "error": 0.7,
+            "cost": 2.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_37",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 290.0,
+            "vmin": 2552.0,
+            "vmax": 3396.0
+          },
+          {
+            "top": 290.0,
+            "bottom": 791.0,
+            "vmin": 3382.0,
+            "vmax": 4579.0
+          },
+          {
+            "top": 791.0,
+            "bottom": 1200.0,
+            "vmin": 3877.0,
+            "vmax": 5086.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 340.0,
+            "time": 101.41005967263598,
+            "error": 3.0
+          },
+          {
+            "depth": 460.0,
+            "time": 132.18590706749023,
+            "error": 0.05
+          },
+          {
+            "depth": 480.0,
+            "time": 137.1913062832033,
+            "error": 0.05
+          },
+          {
+            "depth": 560.0,
+            "time": 157.44249166762484,
+            "error": 1.0
+          },
+          {
+            "depth": 620.0,
+            "time": 172.41789565610262,
+            "error": 0.2
+          },
+          {
+            "depth": 640.0,
+            "time": 177.38240766541608,
+            "error": 0.05
+          },
+          {
+            "depth": 740.0,
+            "time": 202.57055680430523,
+            "error": 0.2
+          }
+        ],
+        "target": 20.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1020.0,
+            "error": 0.7,
+            "cost": 3.0
+          },
+          {
+            "id": "c1",
+            "depth": 260.0,
+            "error": 2.0,
+            "cost": 1.0
+          },
+          {
+            "id": "c2",
+            "depth": 80.0,
+            "error": 5.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c3",
+            "depth": 520.0,
+            "error": 0.7,
+            "cost": 11.0
+          }
+        ],
+        "budget": 11.0
+      }
+    },
+    {
+      "name": "seeded_38",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 307.0,
+            "vmin": 2731.0,
+            "vmax": 4091.0
+          },
+          {
+            "top": 307.0,
+            "bottom": 672.0,
+            "vmin": 3507.0,
+            "vmax": 4458.0
+          },
+          {
+            "top": 672.0,
+            "bottom": 1200.0,
+            "vmin": 2205.0,
+            "vmax": 3642.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 240.0,
+            "time": 75.2820424999317,
+            "error": 0.05
+          },
+          {
+            "depth": 620.0,
+            "time": 172.3520853208677,
+            "error": 1.0
+          },
+          {
+            "depth": 920.0,
+            "time": 278.42107764082283,
+            "error": 1.0
+          }
+        ],
+        "target": 980.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 740.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c1",
+            "depth": 940.0,
+            "error": 5.0,
+            "cost": 0.0
+          },
+          {
+            "id": "c2",
+            "depth": 900.0,
+            "error": 2.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c3",
+            "depth": 20.0,
+            "error": 0.3,
+            "cost": 7.0
+          }
+        ],
+        "budget": 14.0
+      }
+    },
+    {
+      "name": "seeded_39",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 380.0,
+            "vmin": 3678.0,
+            "vmax": 4849.0
+          },
+          {
+            "top": 380.0,
+            "bottom": 759.0,
+            "vmin": 1593.0,
+            "vmax": 2343.0
+          },
+          {
+            "top": 759.0,
+            "bottom": 1200.0,
+            "vmin": 2696.0,
+            "vmax": 3835.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 120.0,
+            "time": 28.719941386339592,
+            "error": 3.0
+          },
+          {
+            "depth": 160.0,
+            "time": 37.376188002593864,
+            "error": 0.2
+          },
+          {
+            "depth": 260.0,
+            "time": 60.26203695772244,
+            "error": 1.0
+          },
+          {
+            "depth": 500.0,
+            "time": 140.86837395807078,
+            "error": 1.0
+          },
+          {
+            "depth": 660.0,
+            "time": 210.6748249977382,
+            "error": 1.0
+          },
+          {
+            "depth": 840.0,
+            "time": 277.03487879575255,
+            "error": 0.0
+          },
+          {
+            "depth": 980.0,
+            "time": 316.77099092968126,
+            "error": 1.0
+          },
+          {
+            "depth": 1120.0,
+            "time": 355.06819528033486,
+            "error": 0.2
+          }
+        ],
+        "target": 120.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 120.0,
+            "error": 0.7,
+            "cost": 9.0
+          },
+          {
+            "id": "c1",
+            "depth": 320.0,
+            "error": 5.0,
+            "cost": 7.0
+          },
+          {
+            "id": "c2",
+            "depth": 160.0,
+            "error": 2.0,
+            "cost": 14.0
+          },
+          {
+            "id": "c3",
+            "depth": 1120.0,
+            "error": 0.3,
+            "cost": 4.0
+          }
+        ],
+        "budget": 3.0
+      }
+    },
+    {
+      "name": "seeded_40",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 371.0,
+            "vmin": 1783.0,
+            "vmax": 2641.0
+          },
+          {
+            "top": 371.0,
+            "bottom": 697.0,
+            "vmin": 1794.0,
+            "vmax": 2209.0
+          },
+          {
+            "top": 697.0,
+            "bottom": 1200.0,
+            "vmin": 4058.0,
+            "vmax": 5310.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 120.0,
+            "time": 54.79174040544321,
+            "error": 1.0
+          },
+          {
+            "depth": 140.0,
+            "time": 63.98306523013169,
+            "error": 0.2
+          },
+          {
+            "depth": 180.0,
+            "time": 82.12107685892684,
+            "error": 0.2
+          },
+          {
+            "depth": 660.0,
+            "time": 309.21445699929325,
+            "error": 3.0
+          },
+          {
+            "depth": 800.0,
+            "time": 349.24523240277756,
+            "error": 0.0
+          },
+          {
+            "depth": 880.0,
+            "time": 368.32004368672295,
+            "error": 3.0
+          }
+        ],
+        "target": 700.0,
+        "goal": 30.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 540.0,
+            "error": 0.0,
+            "cost": 13.0
+          },
+          {
+            "id": "c1",
+            "depth": 1060.0,
+            "error": 2.0,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 920.0,
+            "error": 0.3,
+            "cost": 13.0
+          },
+          {
+            "id": "c3",
+            "depth": 720.0,
+            "error": 5.0,
+            "cost": 2.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_41",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 252.0,
+            "vmin": 2017.0,
+            "vmax": 3426.0
+          },
+          {
+            "top": 252.0,
+            "bottom": 714.0,
+            "vmin": 1466.0,
+            "vmax": 2852.0
+          },
+          {
+            "top": 714.0,
+            "bottom": 1200.0,
+            "vmin": 1500.0,
+            "vmax": 2894.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 160.0,
+            "time": 64.70590458548051,
+            "error": 0.2
+          },
+          {
+            "depth": 340.0,
+            "time": 144.53488185305665,
+            "error": 1.0
+          },
+          {
+            "depth": 360.0,
+            "time": 152.82557522744062,
+            "error": 3.0
+          },
+          {
+            "depth": 460.0,
+            "time": 203.0627782780481,
+            "error": 0.0
+          },
+          {
+            "depth": 1000.0,
+            "time": 428.81000343667074,
+            "error": 0.05
+          }
+        ],
+        "target": 1100.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 720.0,
+            "error": 0.3,
+            "cost": 3.0
+          },
+          {
+            "id": "c1",
+            "depth": 380.0,
+            "error": 0.3,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 560.0,
+            "error": 0.7,
+            "cost": 9.0
+          },
+          {
+            "id": "c3",
+            "depth": 300.0,
+            "error": 0.3,
+            "cost": 6.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_42",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 286.0,
+            "vmin": 4054.0,
+            "vmax": 5069.0
+          },
+          {
+            "top": 286.0,
+            "bottom": 681.0,
+            "vmin": 1562.0,
+            "vmax": 1878.0
+          },
+          {
+            "top": 681.0,
+            "bottom": 1200.0,
+            "vmin": 1606.0,
+            "vmax": 2331.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 540.0,
+            "time": 204.59367732220656,
+            "error": 3.0
+          },
+          {
+            "depth": 620.0,
+            "time": 250.41466819425835,
+            "error": 0.05
+          },
+          {
+            "depth": 640.0,
+            "time": 261.3776873625054,
+            "error": 0.0
+          },
+          {
+            "depth": 540.0,
+            "time": 206.8268955587573,
+            "error": 0.3
+          }
+        ],
+        "target": 860.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 860.0,
+            "error": 0.05,
+            "cost": 10.0
+          },
+          {
+            "id": "c1",
+            "depth": 960.0,
+            "error": 0.7,
+            "cost": 6.0
+          },
+          {
+            "id": "c2",
+            "depth": 540.0,
+            "error": 0.7,
+            "cost": 13.0
+          },
+          {
+            "id": "c3",
+            "depth": 1180.0,
+            "error": 5.0,
+            "cost": 4.0
+          }
+        ],
+        "budget": 8.0
+      }
+    },
+    {
+      "name": "seeded_43",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 203.0,
+            "vmin": 1858.0,
+            "vmax": 2785.0
+          },
+          {
+            "top": 203.0,
+            "bottom": 709.0,
+            "vmin": 3106.0,
+            "vmax": 3721.0
+          },
+          {
+            "top": 709.0,
+            "bottom": 1200.0,
+            "vmin": 2312.0,
+            "vmax": 3057.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 260.0,
+            "time": 96.83489831615374,
+            "error": 3.0
+          },
+          {
+            "depth": 320.0,
+            "time": 115.99224996348312,
+            "error": 0.0
+          },
+          {
+            "depth": 940.0,
+            "time": 317.42451827104327,
+            "error": 0.2
+          }
+        ],
+        "target": 1100.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1080.0,
+            "error": 0.05,
+            "cost": 11.0
+          },
+          {
+            "id": "c1",
+            "depth": 820.0,
+            "error": 0.7,
+            "cost": 7.0
+          },
+          {
+            "id": "c2",
+            "depth": 200.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c3",
+            "depth": 280.0,
+            "error": 0.3,
+            "cost": 10.0
+          }
+        ],
+        "budget": 13.0
+      }
+    },
+    {
+      "name": "seeded_44",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 269.0,
+            "vmin": 3158.0,
+            "vmax": 4611.0
+          },
+          {
+            "top": 269.0,
+            "bottom": 704.0,
+            "vmin": 1772.0,
+            "vmax": 1958.0
+          },
+          {
+            "top": 704.0,
+            "bottom": 1200.0,
+            "vmin": 3427.0,
+            "vmax": 4498.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 260.0,
+            "time": 65.80749973117106,
+            "error": 0.0
+          },
+          {
+            "depth": 560.0,
+            "time": 224.8139529409358,
+            "error": 3.0
+          },
+          {
+            "depth": 640.0,
+            "time": 270.2096843070956,
+            "error": 3.0
+          },
+          {
+            "depth": 800.0,
+            "time": 324.4805053465867,
+            "error": 3.0
+          },
+          {
+            "depth": 840.0,
+            "time": 336.67228508064125,
+            "error": 1.0
+          }
+        ],
+        "target": 860.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 960.0,
+            "error": 2.0,
+            "cost": 5.0
+          },
+          {
+            "id": "c1",
+            "depth": 240.0,
+            "error": 0.05,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 800.0,
+            "error": 0.7,
+            "cost": 2.0
+          },
+          {
+            "id": "c3",
+            "depth": 60.0,
+            "error": 0.7,
+            "cost": 9.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_45",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 294.0,
+            "vmin": 2138.0,
+            "vmax": 2375.0
+          },
+          {
+            "top": 294.0,
+            "bottom": 803.0,
+            "vmin": 1390.0,
+            "vmax": 2680.0
+          },
+          {
+            "top": 803.0,
+            "bottom": 1200.0,
+            "vmin": 2059.0,
+            "vmax": 2977.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 300.0,
+            "time": 126.39103197542082,
+            "error": 1.0
+          },
+          {
+            "depth": 400.0,
+            "time": 167.2426068624196,
+            "error": 0.2
+          },
+          {
+            "depth": 480.0,
+            "time": 199.7655161830298,
+            "error": 0.2
+          },
+          {
+            "depth": 560.0,
+            "time": 232.2696544087961,
+            "error": 0.2
+          },
+          {
+            "depth": 600.0,
+            "time": 248.51784633229806,
+            "error": 0.05
+          },
+          {
+            "depth": 720.0,
+            "time": 297.25733345520996,
+            "error": 0.05
+          },
+          {
+            "depth": 860.0,
+            "time": 352.3514711977185,
+            "error": 1.0
+          },
+          {
+            "depth": 1020.0,
+            "time": 408.7002504467405,
+            "error": 3.0
+          }
+        ],
+        "target": 1200.0,
+        "goal": 1.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1200.0,
+            "error": 0.0,
+            "cost": 5.0
+          },
+          {
+            "id": "c1",
+            "depth": 700.0,
+            "error": 0.3,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 700.0,
+            "error": 0.7,
+            "cost": 9.0
+          },
+          {
+            "id": "c3",
+            "depth": 1060.0,
+            "error": 0.05,
+            "cost": 10.0
+          }
+        ],
+        "budget": 12.0
+      }
+    },
+    {
+      "name": "seeded_46",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 283.0,
+            "vmin": 1312.0,
+            "vmax": 2557.0
+          },
+          {
+            "top": 283.0,
+            "bottom": 845.0,
+            "vmin": 1987.0,
+            "vmax": 3321.0
+          },
+          {
+            "top": 845.0,
+            "bottom": 1200.0,
+            "vmin": 2541.0,
+            "vmax": 3604.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 280.0,
+            "time": 127.10640160394306,
+            "error": 1.0
+          },
+          {
+            "depth": 760.0,
+            "time": 293.7675369297621,
+            "error": 1.0
+          },
+          {
+            "depth": 800.0,
+            "time": 306.7482592017945,
+            "error": 0.2
+          },
+          {
+            "depth": 820.0,
+            "time": 313.81690002603636,
+            "error": 0.2
+          }
+        ],
+        "target": 560.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 200.0,
+            "error": 5.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c1",
+            "depth": 1200.0,
+            "error": 0.7,
+            "cost": 10.0
+          },
+          {
+            "id": "c2",
+            "depth": 80.0,
+            "error": 5.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 740.0,
+            "error": 0.05,
+            "cost": 8.0
+          }
+        ],
+        "budget": 11.0
+      }
+    },
+    {
+      "name": "seeded_47",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 362.0,
+            "vmin": 1647.0,
+            "vmax": 2589.0
+          },
+          {
+            "top": 362.0,
+            "bottom": 796.0,
+            "vmin": 2633.0,
+            "vmax": 2804.0
+          },
+          {
+            "top": 796.0,
+            "bottom": 1200.0,
+            "vmin": 2609.0,
+            "vmax": 3574.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 260.0,
+            "time": 140.23478576497575,
+            "error": 0.2
+          },
+          {
+            "depth": 900.0,
+            "time": 390.05297034358875,
+            "error": 0.2
+          },
+          {
+            "depth": 940.0,
+            "time": 404.0987389679473,
+            "error": 3.0
+          },
+          {
+            "depth": 1100.0,
+            "time": 458.26534115531126,
+            "error": 3.0
+          }
+        ],
+        "target": 440.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 320.0,
+            "error": 2.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c1",
+            "depth": 760.0,
+            "error": 0.3,
+            "cost": 7.0
+          },
+          {
+            "id": "c2",
+            "depth": 940.0,
+            "error": 0.7,
+            "cost": 10.0
+          },
+          {
+            "id": "c3",
+            "depth": 620.0,
+            "error": 5.0,
+            "cost": 7.0
+          }
+        ],
+        "budget": 3.0
+      }
+    },
+    {
+      "name": "seeded_48",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 234.0,
+            "vmin": 3914.0,
+            "vmax": 4871.0
+          },
+          {
+            "top": 234.0,
+            "bottom": 767.0,
+            "vmin": 3217.0,
+            "vmax": 4131.0
+          },
+          {
+            "top": 767.0,
+            "bottom": 1200.0,
+            "vmin": 2367.0,
+            "vmax": 3288.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 260.0,
+            "time": 58.62523153339716,
+            "error": 3.0
+          },
+          {
+            "depth": 320.0,
+            "time": 76.7457353757035,
+            "error": 1.0
+          },
+          {
+            "depth": 860.0,
+            "time": 244.78405189858734,
+            "error": 1.0
+          }
+        ],
+        "target": 260.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 260.0,
+            "error": 0.05,
+            "cost": 2.0
+          },
+          {
+            "id": "c1",
+            "depth": 180.0,
+            "error": 2.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c2",
+            "depth": 500.0,
+            "error": 5.0,
+            "cost": 9.0
+          },
+          {
+            "id": "c3",
+            "depth": 660.0,
+            "error": 0.05,
+            "cost": 10.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_49",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 274.0,
+            "vmin": 4015.0,
+            "vmax": 4386.0
+          },
+          {
+            "top": 274.0,
+            "bottom": 742.0,
+            "vmin": 1436.0,
+            "vmax": 2650.0
+          },
+          {
+            "top": 742.0,
+            "bottom": 1200.0,
+            "vmin": 2185.0,
+            "vmax": 3547.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 160.0,
+            "time": 36.66895210614657,
+            "error": 0.05
+          },
+          {
+            "depth": 180.0,
+            "time": 41.28469758253435,
+            "error": 0.2
+          },
+          {
+            "depth": 400.0,
+            "time": 138.99876872789525,
+            "error": 0.2
+          },
+          {
+            "depth": 680.0,
+            "time": 308.37599084774826,
+            "error": 0.05
+          },
+          {
+            "depth": 160.0,
+            "time": 36.76371502574583,
+            "error": 0.3
+          }
+        ],
+        "target": 280.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 840.0,
+            "error": 5.0,
+            "cost": 13.0
+          },
+          {
+            "id": "c1",
+            "depth": 180.0,
+            "error": 2.0,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 620.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c3",
+            "depth": 20.0,
+            "error": 0.3,
+            "cost": 1.0
+          }
+        ],
+        "budget": 2.0
+      }
+    },
+    {
+      "name": "seeded_50",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 329.0,
+            "vmin": 2372.0,
+            "vmax": 3226.0
+          },
+          {
+            "top": 329.0,
+            "bottom": 817.0,
+            "vmin": 3069.0,
+            "vmax": 4304.0
+          },
+          {
+            "top": 817.0,
+            "bottom": 1200.0,
+            "vmin": 2107.0,
+            "vmax": 3332.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 280.0,
+            "time": 97.51344065062479,
+            "error": 0.05
+          },
+          {
+            "depth": 340.0,
+            "time": 117.20249661415126,
+            "error": 0.2
+          },
+          {
+            "depth": 440.0,
+            "time": 142.23320698228588,
+            "error": 0.05
+          },
+          {
+            "depth": 560.0,
+            "time": 174.11387633039672,
+            "error": 3.0
+          },
+          {
+            "depth": 940.0,
+            "time": 285.85554638869144,
+            "error": 0.05
+          }
+        ],
+        "target": 300.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 700.0,
+            "error": 0.0,
+            "cost": 5.0
+          },
+          {
+            "id": "c1",
+            "depth": 80.0,
+            "error": 0.05,
+            "cost": 8.0
+          },
+          {
+            "id": "c2",
+            "depth": 1060.0,
+            "error": 0.05,
+            "cost": 10.0
+          },
+          {
+            "id": "c3",
+            "depth": 80.0,
+            "error": 5.0,
+            "cost": 0.0
+          }
+        ],
+        "budget": 3.0
+      }
+    },
+    {
+      "name": "seeded_51",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 320.0,
+            "vmin": 3178.0,
+            "vmax": 3416.0
+          },
+          {
+            "top": 320.0,
+            "bottom": 659.0,
+            "vmin": 1415.0,
+            "vmax": 2534.0
+          },
+          {
+            "top": 659.0,
+            "bottom": 1200.0,
+            "vmin": 1651.0,
+            "vmax": 2202.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 240.0,
+            "time": 75.56732431879294,
+            "error": 3.0
+          },
+          {
+            "depth": 1040.0,
+            "time": 494.3799437475378,
+            "error": 0.2
+          }
+        ],
+        "target": 0.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 0.0,
+            "error": 0.7,
+            "cost": 2.0
+          },
+          {
+            "id": "c1",
+            "depth": 840.0,
+            "error": 0.7,
+            "cost": 7.0
+          },
+          {
+            "id": "c2",
+            "depth": 800.0,
+            "error": 5.0,
+            "cost": 2.0
+          },
+          {
+            "id": "c3",
+            "depth": 420.0,
+            "error": 0.7,
+            "cost": 7.0
+          }
+        ],
+        "budget": 10.0
+      }
+    },
+    {
+      "name": "seeded_52",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 311.0,
+            "vmin": 2648.0,
+            "vmax": 3454.0
+          },
+          {
+            "top": 311.0,
+            "bottom": 650.0,
+            "vmin": 2026.0,
+            "vmax": 2461.0
+          },
+          {
+            "top": 650.0,
+            "bottom": 1200.0,
+            "vmin": 2637.0,
+            "vmax": 3907.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 80.0,
+            "time": 27.62758142254343,
+            "error": 3.0
+          },
+          {
+            "depth": 140.0,
+            "time": 50.672133327701516,
+            "error": 0.2
+          },
+          {
+            "depth": 540.0,
+            "time": 208.97877944265298,
+            "error": 0.05
+          },
+          {
+            "depth": 1000.0,
+            "time": 352.52850683098285,
+            "error": 0.0
+          }
+        ],
+        "target": 80.0,
+        "goal": 10.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1180.0,
+            "error": 2.0,
+            "cost": 14.0
+          },
+          {
+            "id": "c1",
+            "depth": 400.0,
+            "error": 0.7,
+            "cost": 6.0
+          },
+          {
+            "id": "c2",
+            "depth": 1060.0,
+            "error": 5.0,
+            "cost": 3.0
+          },
+          {
+            "id": "c3",
+            "depth": 900.0,
+            "error": 0.3,
+            "cost": 2.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_53",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 354.0,
+            "vmin": 1512.0,
+            "vmax": 1826.0
+          },
+          {
+            "top": 354.0,
+            "bottom": 845.0,
+            "vmin": 1497.0,
+            "vmax": 2550.0
+          },
+          {
+            "top": 845.0,
+            "bottom": 1200.0,
+            "vmin": 3553.0,
+            "vmax": 3973.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 240.0,
+            "time": 141.11698873736518,
+            "error": 0.05
+          },
+          {
+            "depth": 280.0,
+            "time": 163.09003902579695,
+            "error": 3.0
+          },
+          {
+            "depth": 660.0,
+            "time": 351.4163478460571,
+            "error": 0.0
+          }
+        ],
+        "target": 540.0,
+        "goal": 0.1,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 80.0,
+            "error": 0.05,
+            "cost": 5.0
+          },
+          {
+            "id": "c1",
+            "depth": 660.0,
+            "error": 2.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c2",
+            "depth": 360.0,
+            "error": 0.3,
+            "cost": 1.0
+          },
+          {
+            "id": "c3",
+            "depth": 920.0,
+            "error": 0.7,
+            "cost": 13.0
+          }
+        ],
+        "budget": 9.0
+      }
+    },
+    {
+      "name": "seeded_54",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 231.0,
+            "vmin": 2903.0,
+            "vmax": 3945.0
+          },
+          {
+            "top": 231.0,
+            "bottom": 727.0,
+            "vmin": 3936.0,
+            "vmax": 4323.0
+          },
+          {
+            "top": 727.0,
+            "bottom": 1200.0,
+            "vmin": 3809.0,
+            "vmax": 4655.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 580.0,
+            "time": 163.81869867678552,
+            "error": 3.0
+          },
+          {
+            "depth": 1020.0,
+            "time": 269.6603790411774,
+            "error": 0.0
+          }
+        ],
+        "target": 1200.0,
+        "goal": 1.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 1200.0,
+            "error": 5.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c1",
+            "depth": 560.0,
+            "error": 5.0,
+            "cost": 1.0
+          },
+          {
+            "id": "c2",
+            "depth": 400.0,
+            "error": 0.05,
+            "cost": 4.0
+          },
+          {
+            "id": "c3",
+            "depth": 200.0,
+            "error": 0.7,
+            "cost": 10.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "seeded_55",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 328.0,
+            "vmin": 3148.0,
+            "vmax": 3874.0
+          },
+          {
+            "top": 328.0,
+            "bottom": 757.0,
+            "vmin": 1840.0,
+            "vmax": 2613.0
+          },
+          {
+            "top": 757.0,
+            "bottom": 1200.0,
+            "vmin": 2229.0,
+            "vmax": 2537.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 220.0,
+            "time": 63.47416139007755,
+            "error": 0.0
+          },
+          {
+            "depth": 860.0,
+            "time": 311.76609838516623,
+            "error": 3.0
+          },
+          {
+            "depth": 880.0,
+            "time": 319.94839279210686,
+            "error": 0.2
+          }
+        ],
+        "target": 140.0,
+        "goal": 30.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 900.0,
+            "error": 0.0,
+            "cost": 11.0
+          },
+          {
+            "id": "c1",
+            "depth": 380.0,
+            "error": 2.0,
+            "cost": 1.0
+          },
+          {
+            "id": "c2",
+            "depth": 640.0,
+            "error": 5.0,
+            "cost": 13.0
+          },
+          {
+            "id": "c3",
+            "depth": 960.0,
+            "error": 0.05,
+            "cost": 13.0
+          }
+        ],
+        "budget": 6.0
+      }
+    },
+    {
+      "name": "seeded_56",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 227.0,
+            "vmin": 3830.0,
+            "vmax": 5204.0
+          },
+          {
+            "top": 227.0,
+            "bottom": 690.0,
+            "vmin": 1984.0,
+            "vmax": 3455.0
+          },
+          {
+            "top": 690.0,
+            "bottom": 1200.0,
+            "vmin": 3338.0,
+            "vmax": 4209.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 160.0,
+            "time": 41.408768704569475,
+            "error": 0.2
+          },
+          {
+            "depth": 180.0,
+            "time": 46.574049901569396,
+            "error": 1.0
+          },
+          {
+            "depth": 760.0,
+            "time": 277.35290633454366,
+            "error": 1.0
+          },
+          {
+            "depth": 800.0,
+            "time": 286.43535299360536,
+            "error": 3.0
+          },
+          {
+            "depth": 860.0,
+            "time": 303.4428036643311,
+            "error": 0.2
+          },
+          {
+            "depth": 900.0,
+            "time": 314.1243389286657,
+            "error": 0.05
+          },
+          {
+            "depth": 160.0,
+            "time": 41.35380331594402,
+            "error": 0.3
+          }
+        ],
+        "target": 640.0,
+        "goal": 3.0,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 220.0,
+            "error": 0.7,
+            "cost": 10.0
+          },
+          {
+            "id": "c1",
+            "depth": 860.0,
+            "error": 0.05,
+            "cost": 13.0
+          },
+          {
+            "id": "c2",
+            "depth": 940.0,
+            "error": 0.3,
+            "cost": 0.0
+          },
+          {
+            "id": "c3",
+            "depth": 100.0,
+            "error": 0.3,
+            "cost": 10.0
+          }
+        ],
+        "budget": null
+      }
+    },
+    {
+      "name": "seeded_57",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 340.0,
+            "vmin": 2288.0,
+            "vmax": 3468.0
+          },
+          {
+            "top": 340.0,
+            "bottom": 752.0,
+            "vmin": 2059.0,
+            "vmax": 3088.0
+          },
+          {
+            "top": 752.0,
+            "bottom": 1200.0,
+            "vmin": 3937.0,
+            "vmax": 4569.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 80.0,
+            "time": 23.785887429905973,
+            "error": 1.0
+          },
+          {
+            "depth": 560.0,
+            "time": 206.00297036118187,
+            "error": 0.2
+          },
+          {
+            "depth": 860.0,
+            "time": 322.1193796401404,
+            "error": 0.05
+          },
+          {
+            "depth": 920.0,
+            "time": 336.7675781620235,
+            "error": 0.05
+          },
+          {
+            "depth": 1020.0,
+            "time": 361.07172526850053,
+            "error": 0.05
+          }
+        ],
+        "target": 180.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 180.0,
+            "error": 5.0,
+            "cost": 4.0
+          },
+          {
+            "id": "c1",
+            "depth": 780.0,
+            "error": 0.05,
+            "cost": 5.0
+          },
+          {
+            "id": "c2",
+            "depth": 640.0,
+            "error": 0.05,
+            "cost": 13.0
+          },
+          {
+            "id": "c3",
+            "depth": 20.0,
+            "error": 0.05,
+            "cost": 3.0
+          }
+        ],
+        "budget": 8.0
+      }
+    },
+    {
+      "name": "seeded_58",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 365.0,
+            "vmin": 1301.0,
+            "vmax": 1427.0
+          },
+          {
+            "top": 365.0,
+            "bottom": 848.0,
+            "vmin": 2025.0,
+            "vmax": 2431.0
+          },
+          {
+            "top": 848.0,
+            "bottom": 1200.0,
+            "vmin": 3504.0,
+            "vmax": 3936.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 480.0,
+            "time": 307.9386825529487,
+            "error": 3.0
+          },
+          {
+            "depth": 680.0,
+            "time": 395.1869601571116,
+            "error": 1.0
+          },
+          {
+            "depth": 980.0,
+            "time": 503.3019667193785,
+            "error": 3.0
+          },
+          {
+            "depth": 1120.0,
+            "time": 538.0871731615821,
+            "error": 1.0
+          }
+        ],
+        "target": 600.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 640.0,
+            "error": 0.7,
+            "cost": 0.0
+          },
+          {
+            "id": "c1",
+            "depth": 1100.0,
+            "error": 2.0,
+            "cost": 12.0
+          },
+          {
+            "id": "c2",
+            "depth": 260.0,
+            "error": 0.05,
+            "cost": 6.0
+          },
+          {
+            "id": "c3",
+            "depth": 40.0,
+            "error": 0.3,
+            "cost": 12.0
+          }
+        ],
+        "budget": 12.0
+      }
+    },
+    {
+      "name": "seeded_59",
+      "input": {
+        "profile": [
+          {
+            "top": 0.0,
+            "bottom": 363.0,
+            "vmin": 3028.0,
+            "vmax": 4197.0
+          },
+          {
+            "top": 363.0,
+            "bottom": 826.0,
+            "vmin": 2657.0,
+            "vmax": 3582.0
+          },
+          {
+            "top": 826.0,
+            "bottom": 1200.0,
+            "vmin": 3406.0,
+            "vmax": 3631.0
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 180.0,
+            "time": 53.651513854485685,
+            "error": 3.0
+          },
+          {
+            "depth": 260.0,
+            "time": 78.36933186349972,
+            "error": 1.0
+          },
+          {
+            "depth": 360.0,
+            "time": 109.19811709113537,
+            "error": 0.2
+          },
+          {
+            "depth": 560.0,
+            "time": 165.69981274293005,
+            "error": 3.0
+          },
+          {
+            "depth": 640.0,
+            "time": 189.7316503481372,
+            "error": 0.05
+          },
+          {
+            "depth": 720.0,
+            "time": 212.1416932120807,
+            "error": 1.0
+          },
+          {
+            "depth": 1100.0,
+            "time": 320.8712237131285,
+            "error": 0.05
+          }
+        ],
+        "target": 420.0,
+        "goal": 0.5,
+        "candidates": [
+          {
+            "id": "c0",
+            "depth": 200.0,
+            "error": 0.05,
+            "cost": 14.0
+          },
+          {
+            "id": "c1",
+            "depth": 1140.0,
+            "error": 0.3,
+            "cost": 3.0
+          },
+          {
+            "id": "c2",
+            "depth": 340.0,
+            "error": 0.3,
+            "cost": 14.0
+          },
+          {
+            "id": "c3",
+            "depth": 880.0,
+            "error": 0.3,
+            "cost": 4.0
+          }
+        ],
+        "budget": 1.0
+      }
+    },
+    {
+      "name": "single_candidate_cost_accuracy",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "extrapolation",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          }
+        ],
+        "target": 1000,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_measurements",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "known_exact_speed",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 2000,
+            "vmax": 2000
+          }
+        ],
+        "measurements": [],
+        "target": 675,
+        "goal": 0,
+        "candidates": [
+          {
+            "id": "zero",
+            "depth": 0,
+            "error": 0,
+            "cost": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "duplicate_depth_feasible",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100.8,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "surface_reading_feasible",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          },
+          {
+            "depth": 0,
+            "time": 0.4,
+            "error": 0.5
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "declared_capacity_limits",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 50,
+            "vmin": 1800,
+            "vmax": 2200
+          },
+          {
+            "top": 50,
+            "bottom": 100,
+            "vmin": 1850,
+            "vmax": 2250
+          },
+          {
+            "top": 100,
+            "bottom": 150,
+            "vmin": 1900,
+            "vmax": 2300
+          },
+          {
+            "top": 150,
+            "bottom": 200,
+            "vmin": 1950,
+            "vmax": 2350
+          },
+          {
+            "top": 200,
+            "bottom": 250,
+            "vmin": 2000,
+            "vmax": 2400
+          },
+          {
+            "top": 250,
+            "bottom": 300,
+            "vmin": 2050,
+            "vmax": 2450
+          },
+          {
+            "top": 300,
+            "bottom": 350,
+            "vmin": 2100,
+            "vmax": 2500
+          },
+          {
+            "top": 350,
+            "bottom": 400,
+            "vmin": 2150,
+            "vmax": 2550
+          },
+          {
+            "top": 400,
+            "bottom": 450,
+            "vmin": 2200,
+            "vmax": 2600
+          },
+          {
+            "top": 450,
+            "bottom": 500,
+            "vmin": 2250,
+            "vmax": 2650
+          },
+          {
+            "top": 500,
+            "bottom": 550,
+            "vmin": 2300,
+            "vmax": 2700
+          },
+          {
+            "top": 550,
+            "bottom": 600,
+            "vmin": 2350,
+            "vmax": 2750
+          },
+          {
+            "top": 600,
+            "bottom": 650,
+            "vmin": 2400,
+            "vmax": 2800
+          },
+          {
+            "top": 650,
+            "bottom": 700,
+            "vmin": 2450,
+            "vmax": 2850
+          },
+          {
+            "top": 700,
+            "bottom": 750,
+            "vmin": 2500,
+            "vmax": 2900
+          },
+          {
+            "top": 750,
+            "bottom": 800,
+            "vmin": 2550,
+            "vmax": 2950
+          },
+          {
+            "top": 800,
+            "bottom": 850,
+            "vmin": 2600,
+            "vmax": 3000
+          },
+          {
+            "top": 850,
+            "bottom": 900,
+            "vmin": 2650,
+            "vmax": 3050
+          },
+          {
+            "top": 900,
+            "bottom": 950,
+            "vmin": 2700,
+            "vmax": 3100
+          },
+          {
+            "top": 950,
+            "bottom": 1000,
+            "vmin": 2750,
+            "vmax": 3150
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 10,
+            "time": 5.0,
+            "error": 0.2
+          },
+          {
+            "depth": 20,
+            "time": 10.0,
+            "error": 0.2
+          },
+          {
+            "depth": 30,
+            "time": 15.0,
+            "error": 0.2
+          },
+          {
+            "depth": 40,
+            "time": 20.0,
+            "error": 0.2
+          },
+          {
+            "depth": 50,
+            "time": 25.0,
+            "error": 0.2
+          },
+          {
+            "depth": 60,
+            "time": 29.878048780487806,
+            "error": 0.2
+          },
+          {
+            "depth": 70,
+            "time": 34.75609756097561,
+            "error": 0.2
+          },
+          {
+            "depth": 80,
+            "time": 39.63414634146341,
+            "error": 0.2
+          },
+          {
+            "depth": 90,
+            "time": 44.51219512195122,
+            "error": 0.2
+          },
+          {
+            "depth": 100,
+            "time": 49.390243902439025,
+            "error": 0.2
+          },
+          {
+            "depth": 110,
+            "time": 54.152148664343784,
+            "error": 0.2
+          },
+          {
+            "depth": 120,
+            "time": 58.91405342624855,
+            "error": 0.2
+          },
+          {
+            "depth": 130,
+            "time": 63.67595818815331,
+            "error": 0.2
+          },
+          {
+            "depth": 140,
+            "time": 68.43786295005808,
+            "error": 0.2
+          },
+          {
+            "depth": 150,
+            "time": 73.19976771196283,
+            "error": 0.2
+          },
+          {
+            "depth": 160,
+            "time": 77.8509305026605,
+            "error": 0.2
+          },
+          {
+            "depth": 170,
+            "time": 82.50209329335819,
+            "error": 0.2
+          },
+          {
+            "depth": 180,
+            "time": 87.15325608405585,
+            "error": 0.2
+          },
+          {
+            "depth": 190,
+            "time": 91.80441887475354,
+            "error": 0.2
+          },
+          {
+            "depth": 200,
+            "time": 96.4555816654512,
+            "error": 0.2
+          },
+          {
+            "depth": 210,
+            "time": 101.00103621090575,
+            "error": 0.2
+          },
+          {
+            "depth": 220,
+            "time": 105.5464907563603,
+            "error": 0.2
+          },
+          {
+            "depth": 230,
+            "time": 110.09194530181485,
+            "error": 0.2
+          },
+          {
+            "depth": 240,
+            "time": 114.63739984726939,
+            "error": 0.2
+          },
+          {
+            "depth": 250,
+            "time": 119.18285439272393,
+            "error": 0.2
+          },
+          {
+            "depth": 260,
+            "time": 123.62729883716838,
+            "error": 0.2
+          },
+          {
+            "depth": 270,
+            "time": 128.0717432816128,
+            "error": 0.2
+          },
+          {
+            "depth": 280,
+            "time": 132.51618772605727,
+            "error": 0.2
+          },
+          {
+            "depth": 290,
+            "time": 136.9606321705017,
+            "error": 0.2
+          },
+          {
+            "depth": 300,
+            "time": 141.40507661494615,
+            "error": 0.2
+          },
+          {
+            "depth": 310,
+            "time": 145.75290270190268,
+            "error": 0.2
+          },
+          {
+            "depth": 320,
+            "time": 150.1007287888592,
+            "error": 0.2
+          },
+          {
+            "depth": 330,
+            "time": 154.44855487581572,
+            "error": 0.2
+          },
+          {
+            "depth": 340,
+            "time": 158.79638096277225,
+            "error": 0.2
+          },
+          {
+            "depth": 350,
+            "time": 163.14420704972878,
+            "error": 0.2
+          },
+          {
+            "depth": 360,
+            "time": 167.39952619866494,
+            "error": 0.2
+          },
+          {
+            "depth": 370,
+            "time": 171.6548453476011,
+            "error": 0.2
+          },
+          {
+            "depth": 380,
+            "time": 175.91016449653728,
+            "error": 0.2
+          },
+          {
+            "depth": 390,
+            "time": 180.16548364547344,
+            "error": 0.2
+          },
+          {
+            "depth": 400,
+            "time": 184.4208027944096,
+            "error": 0.2
+          },
+          {
+            "depth": 410,
+            "time": 188.58746946107627,
+            "error": 0.2
+          },
+          {
+            "depth": 420,
+            "time": 192.75413612774295,
+            "error": 0.2
+          },
+          {
+            "depth": 430,
+            "time": 196.9208027944096,
+            "error": 0.2
+          },
+          {
+            "depth": 440,
+            "time": 201.0874694610763,
+            "error": 0.2
+          },
+          {
+            "depth": 450,
+            "time": 205.25413612774295,
+            "error": 0.2
+          },
+          {
+            "depth": 460,
+            "time": 209.33576878080416,
+            "error": 0.2
+          },
+          {
+            "depth": 470,
+            "time": 213.4174014338654,
+            "error": 0.2
+          },
+          {
+            "depth": 480,
+            "time": 217.49903408692663,
+            "error": 0.2
+          },
+          {
+            "depth": 490,
+            "time": 221.58066673998783,
+            "error": 0.2
+          },
+          {
+            "depth": 500,
+            "time": 225.66229939304907,
+            "error": 0.2
+          },
+          {
+            "depth": 510,
+            "time": 229.66229939304907,
+            "error": 0.2
+          },
+          {
+            "depth": 520,
+            "time": 233.66229939304907,
+            "error": 0.2
+          },
+          {
+            "depth": 530,
+            "time": 237.66229939304907,
+            "error": 0.2
+          },
+          {
+            "depth": 540,
+            "time": 241.66229939304907,
+            "error": 0.2
+          },
+          {
+            "depth": 550,
+            "time": 245.66229939304907,
+            "error": 0.2
+          },
+          {
+            "depth": 560,
+            "time": 249.58386802050003,
+            "error": 0.2
+          },
+          {
+            "depth": 570,
+            "time": 253.50543664795103,
+            "error": 0.2
+          },
+          {
+            "depth": 580,
+            "time": 257.427005275402,
+            "error": 0.2
+          },
+          {
+            "depth": 590,
+            "time": 261.348573902853,
+            "error": 0.2
+          },
+          {
+            "depth": 600,
+            "time": 265.270142530304,
+            "error": 0.2
+          },
+          {
+            "depth": 610,
+            "time": 269.1162963764578,
+            "error": 0.2
+          },
+          {
+            "depth": 620,
+            "time": 272.96245022261166,
+            "error": 0.2
+          },
+          {
+            "depth": 630,
+            "time": 276.80860406876553,
+            "error": 0.2
+          },
+          {
+            "depth": 640,
+            "time": 280.65475791491934,
+            "error": 0.2
+          },
+          {
+            "depth": 650,
+            "time": 284.5009117610732,
+            "error": 0.2
+          },
+          {
+            "depth": 660,
+            "time": 288.27449666673357,
+            "error": 0.2
+          },
+          {
+            "depth": 670,
+            "time": 292.048081572394,
+            "error": 0.2
+          },
+          {
+            "depth": 680,
+            "time": 295.82166647805434,
+            "error": 0.2
+          },
+          {
+            "depth": 690,
+            "time": 299.5952513837147,
+            "error": 0.2
+          },
+          {
+            "depth": 700,
+            "time": 303.3688362893751,
+            "error": 0.2
+          },
+          {
+            "depth": 710,
+            "time": 307.0725399930788,
+            "error": 0.2
+          },
+          {
+            "depth": 720,
+            "time": 310.7762436967825,
+            "error": 0.2
+          },
+          {
+            "depth": 730,
+            "time": 314.4799474004862,
+            "error": 0.2
+          },
+          {
+            "depth": 740,
+            "time": 318.1836511041899,
+            "error": 0.2
+          },
+          {
+            "depth": 750,
+            "time": 321.8873548078936,
+            "error": 0.2
+          },
+          {
+            "depth": 760,
+            "time": 325.52371844425727,
+            "error": 0.2
+          },
+          {
+            "depth": 770,
+            "time": 329.1600820806209,
+            "error": 0.2
+          },
+          {
+            "depth": 780,
+            "time": 332.7964457169845,
+            "error": 0.2
+          },
+          {
+            "depth": 790,
+            "time": 336.43280935334815,
+            "error": 0.2
+          },
+          {
+            "depth": 800,
+            "time": 340.0691729897118,
+            "error": 0.2
+          },
+          {
+            "depth": 810,
+            "time": 343.6406015611404,
+            "error": 0.2
+          },
+          {
+            "depth": 820,
+            "time": 347.21203013256894,
+            "error": 0.2
+          },
+          {
+            "depth": 830,
+            "time": 350.7834587039975,
+            "error": 0.2
+          },
+          {
+            "depth": 840,
+            "time": 354.35488727542605,
+            "error": 0.2
+          },
+          {
+            "depth": 850,
+            "time": 357.92631584685466,
+            "error": 0.2
+          },
+          {
+            "depth": 860,
+            "time": 361.4350877766792,
+            "error": 0.2
+          },
+          {
+            "depth": 870,
+            "time": 364.94385970650376,
+            "error": 0.2
+          },
+          {
+            "depth": 880,
+            "time": 368.4526316363283,
+            "error": 0.2
+          },
+          {
+            "depth": 890,
+            "time": 371.9614035661529,
+            "error": 0.2
+          },
+          {
+            "depth": 900,
+            "time": 375.47017549597746,
+            "error": 0.2
+          },
+          {
+            "depth": 910,
+            "time": 378.9184513580464,
+            "error": 0.2
+          },
+          {
+            "depth": 920,
+            "time": 382.36672722011537,
+            "error": 0.2
+          },
+          {
+            "depth": 930,
+            "time": 385.8150030821844,
+            "error": 0.2
+          },
+          {
+            "depth": 940,
+            "time": 389.26327894425333,
+            "error": 0.2
+          },
+          {
+            "depth": 950,
+            "time": 392.7115548063223,
+            "error": 0.2
+          },
+          {
+            "depth": 960,
+            "time": 396.10138531479686,
+            "error": 0.2
+          },
+          {
+            "depth": 970,
+            "time": 399.49121582327143,
+            "error": 0.2
+          },
+          {
+            "depth": 980,
+            "time": 402.881046331746,
+            "error": 0.2
+          },
+          {
+            "depth": 990,
+            "time": 406.2708768402206,
+            "error": 0.2
+          },
+          {
+            "depth": 1000,
+            "time": 409.66070734869515,
+            "error": 0.2
+          }
+        ],
+        "target": 605,
+        "goal": 0.3,
+        "budget": 8,
+        "candidates": [
+          {
+            "id": "limit_0",
+            "depth": 120,
+            "error": 0.5,
+            "cost": 1
+          },
+          {
+            "id": "limit_1",
+            "depth": 170,
+            "error": 0.05,
+            "cost": 2
+          },
+          {
+            "id": "limit_2",
+            "depth": 220,
+            "error": 0.5,
+            "cost": 3
+          },
+          {
+            "id": "limit_3",
+            "depth": 270,
+            "error": 0.05,
+            "cost": 4
+          },
+          {
+            "id": "limit_4",
+            "depth": 320,
+            "error": 0.5,
+            "cost": 5
+          },
+          {
+            "id": "limit_5",
+            "depth": 370,
+            "error": 0.05,
+            "cost": 6
+          },
+          {
+            "id": "limit_6",
+            "depth": 420,
+            "error": 0.5,
+            "cost": 7
+          },
+          {
+            "id": "limit_7",
+            "depth": 470,
+            "error": 0.05,
+            "cost": 8
+          },
+          {
+            "id": "limit_8",
+            "depth": 520,
+            "error": 0.5,
+            "cost": 9
+          },
+          {
+            "id": "limit_9",
+            "depth": 570,
+            "error": 0.05,
+            "cost": 10
+          },
+          {
+            "id": "limit_10",
+            "depth": 620,
+            "error": 0.5,
+            "cost": 11
+          },
+          {
+            "id": "limit_11",
+            "depth": 670,
+            "error": 0.05,
+            "cost": 12
+          },
+          {
+            "id": "limit_12",
+            "depth": 720,
+            "error": 0.5,
+            "cost": 13
+          },
+          {
+            "id": "limit_13",
+            "depth": 770,
+            "error": 0.05,
+            "cost": 14
+          },
+          {
+            "id": "limit_14",
+            "depth": 820,
+            "error": 0.5,
+            "cost": 15
+          },
+          {
+            "id": "limit_15",
+            "depth": 870,
+            "error": 0.05,
+            "cost": 16
+          }
+        ]
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "negative_velocity",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": -1,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "zero_velocity",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 0,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "reversed_velocity_bounds",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 3000,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "missing_surface_coverage",
+      "input": {
+        "profile": [
+          {
+            "top": 1,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "zero_thickness_layer",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 0,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "layer_gap",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 400,
+            "vmin": 1800,
+            "vmax": 2200
+          },
+          {
+            "top": 401,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "layer_overlap",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 500,
+            "vmin": 1800,
+            "vmax": 2200
+          },
+          {
+            "top": 400,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "negative_measurement_error",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": -1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "negative_time",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": -1,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "missing_time",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "numeric_string_rejected",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": "500",
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "target_beyond_profile",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 1001,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "negative_target",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": -1,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "negative_goal",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": -1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "candidate_outside_profile",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 1001,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "negative_candidate_cost",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": -1
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "negative_budget",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": -1,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "duplicate_candidate_id",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "at_target",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "measurement_cap",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "candidate_cap",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "0",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "1",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "2",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "3",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "4",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "5",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "6",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "7",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "8",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "9",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "10",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "11",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "12",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "13",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "14",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "15",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          },
+          {
+            "id": "16",
+            "depth": 500,
+            "error": 1,
+            "cost": 1
+          }
+        ]
+      },
+      "inconsistent": false
+    },
+    {
+      "name": "infeasible_time",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 1,
+            "error": 0
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": true
+    },
+    {
+      "name": "infeasible_duplicate",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          },
+          {
+            "depth": 200,
+            "time": 150,
+            "error": 0
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": true
+    },
+    {
+      "name": "infeasible_surface",
+      "input": {
+        "profile": [
+          {
+            "top": 0,
+            "bottom": 1000,
+            "vmin": 1800,
+            "vmax": 2200
+          }
+        ],
+        "measurements": [
+          {
+            "depth": 200,
+            "time": 100,
+            "error": 1
+          },
+          {
+            "depth": 800,
+            "time": 400,
+            "error": 1
+          },
+          {
+            "depth": 0,
+            "time": 1,
+            "error": 0
+          }
+        ],
+        "target": 500,
+        "goal": 1,
+        "budget": 100,
+        "candidates": [
+          {
+            "id": "at_target",
+            "depth": 500,
+            "error": 0.5,
+            "cost": 100
+          },
+          {
+            "id": "cheap",
+            "depth": 520,
+            "error": 0.1,
+            "cost": 20
+          },
+          {
+            "id": "precise_expensive",
+            "depth": 500,
+            "error": 0.01,
+            "cost": 101
+          },
+          {
+            "id": "free_noisy",
+            "depth": 500,
+            "error": 50,
+            "cost": 0
+          }
+        ]
+      },
+      "inconsistent": true
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#12364b">
+  <meta name="description" content="earthQ — حاسبة عربية لحدود زمن الوصول في الآبار، ومقارنة قياس إضافي حسب الدقة والتكلفة، ضمن نموذج رأسي متغير مع العمق.">
+  <meta name="referrer" content="no-referrer">
+  <title>earthQ | هل قياساتك كافية؟</title>
+  <style>:root{--ink:#183448;--muted:#5b6d7b;--navy:#12364b;--teal:#0d796b;--teal-soft:#e6f5f0;--line:#dce5eb;--surface:#fff;--bg:#f3f6f9;--amber:#8c5917;--amber-soft:#fff3dc;--red:#a12c3d;--red-soft:#fff0f1;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:16px;line-height:1.65}button,input,select{font:inherit}button,a,input,summary{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #349bd2;outline-offset:3px}input:focus{border-color:var(--teal)}[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip-link{position:fixed;top:-60px;right:20px;padding:10px 20px;background:white;z-index:100}.skip-link:focus{top:12px}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,3.2vw,46px);letter-spacing:-1px;line-height:1.35;font-weight:750}h2{font-size:19px;line-height:1.5}h3{font-size:16px}bdi{unicode-bidi:isolate}.topbar{max-width:1328px;margin:auto;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);gap:20px}.brand{display:flex;align-items:center;gap:12px}.brand-icon{width:44px;height:44px;color:var(--teal)}.brand strong{font-size:25px;font-weight:750;display:block;line-height:1.25;letter-spacing:-.6px}.brand strong span{font-size:14px;font-weight:500;color:#80909c;letter-spacing:0}.brand small{display:block;font-size:12px;color:var(--muted)}.top-actions{display:flex;gap:25px;align-items:center}.text-link{color:var(--muted);font-size:14px}.text-btn{border:0;background:transparent;color:var(--teal);padding:6px 0;font-size:14px;font-weight:650;line-height:1.6}.text-btn:hover{text-decoration:underline}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:10px;padding:10px 18px;min-height:44px;border:1px solid transparent;font-weight:650;line-height:1.5;transition:background .16s,box-shadow .16s}.btn.primary{background:var(--teal);color:#fff}.btn.primary:hover{background:#096254;box-shadow:0 3px 10px #0d796b22}.btn.secondary{background:white;color:var(--ink);border-color:var(--line)}.btn.secondary:hover{background:#f0f6f8}.btn.small{min-height:36px;padding:7px 12px;font-size:14px}main{max-width:1328px;padding:0 28px;margin:auto}.intro{display:flex;justify-content:space-between;align-items:center;gap:35px;padding:38px 0 28px}.eyebrow{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:10px}.dot{width:7px;height:7px;border-radius:50%;background:var(--teal);display:inline-block}.lead{max-width:700px;margin-top:11px;font-size:17px;color:var(--muted);line-height:1.9}.privacy-note{display:flex;gap:10px;align-items:center;color:var(--teal);flex-shrink:0;font-size:14px}.privacy-note small{display:block;color:var(--muted);font-size:12px}.example-strip{background:#eaf1f7;border:1px solid #d9e5ee;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 18px;margin-bottom:24px}.example-strip div{display:flex;gap:14px;align-items:center;font-size:14px}.example-strip strong{white-space:nowrap}.example-strip span{color:var(--muted)}.workspace{display:grid;grid-template-columns:minmax(360px,.85fr) minmax(0,1.3fr);align-items:start;gap:24px}.inputs-column,.results-column{min-width:0}.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:18px;box-shadow:0 2px 3px #0d334704}.panel-heading{display:flex;align-items:flex-start;gap:12px;margin-bottom:20px}.panel-heading p{font-size:13px;color:var(--muted);margin-top:3px}.step{background:#edf3f6;color:var(--navy);width:29px;height:29px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;flex-shrink:0}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-size:14px;font-weight:600}.unit{color:var(--muted);font-weight:400;font-size:12px;margin-inline-start:5px;white-space:nowrap}input[type=number],input[type=text]{width:100%;border:1px solid #cad8e1;border-radius:9px;padding:10px 12px;color:var(--ink);background:#fff;font-size:16px;font-weight:500;height:46px;margin-top:7px;font-variant-numeric:tabular-nums;appearance:textfield}input[type=number]::-webkit-inner-spin-button{opacity:.35}input::placeholder{color:#738390;font-size:12px}.budget-field{margin-top:16px}.field-hint{font-size:12px;line-height:1.8;color:var(--muted);margin-top:9px}.table-scroll{width:100%;overflow-x:auto;overscroll-behavior-inline:contain}table{width:100%;border-collapse:collapse;text-align:right}th{font-size:12px;font-weight:600;color:var(--muted);padding:0 6px 10px;white-space:nowrap}td{padding:7px 6px;border-top:1px solid #edf1f4;font-size:14px;font-variant-numeric:tabular-nums}th:first-child,td:first-child{padding-right:0}th:last-child,td:last-child{padding-left:0}.input-table td{border:0;padding:4px 4px}.input-table th{padding-left:4px;padding-right:4px}.input-table input{margin:0;padding:8px 9px;min-width:65px;height:42px;font-size:14px}.input-table .icon-btn{width:30px;height:38px}.icon-btn{border:0;background:transparent;display:inline-flex;justify-content:center;align-items:center;color:#778690;border-radius:8px;font-size:24px;line-height:1;width:34px;height:34px}.icon-btn:hover{background:var(--red-soft);color:var(--red)}.row-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}.inline-help{margin-top:15px;font-size:13px;color:var(--muted)}summary{cursor:pointer;font-weight:600;color:var(--ink)}.inline-help summary{font-size:13px}.inline-help p{margin-top:12px;line-height:1.9}.inline-help code{display:block;font-size:13px;background:var(--bg);padding:8px 10px;border-radius:6px;margin-top:8px;overflow-wrap:anywhere;text-align:left}.section-summary{display:flex;align-items:center;gap:12px;list-style:none}.section-summary::-webkit-details-marker{display:none}.section-summary strong{font-size:18px;display:block}.section-summary small{font-size:12px;font-weight:400;color:var(--muted);display:block;margin-top:2px}.chevron{margin-inline-start:auto;font-size:24px;color:var(--muted);transition:transform .2s}details[open] .chevron{transform:rotate(180deg)}.detail-body{padding-top:8px}.profile-row{margin-top:14px;padding:14px;background:#f7f9fb;border:1px solid #e5ecf1;border-radius:10px}.item-heading{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:7px}.profile-row .field-grid{gap:10px;margin-top:8px}.profile-row label{font-size:12px}.profile-row input{font-size:14px;height:40px;margin-top:4px;padding:8px}.candidate-row{border-top:1px solid #e9eef2;padding:14px 0 12px}.candidate-row:first-child{padding-top:0;border-top:0}.candidate-row .field-grid{grid-template-columns:1fr 1fr 1fr;gap:9px}.candidate-row label{font-size:12px}.candidate-row input[type=number]{height:40px;font-size:14px;padding:8px;margin-top:5px}.availability{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:13px;font-weight:500}.availability input{accent-color:var(--teal);width:16px;height:16px;margin:0}.candidate-row.unavailable .field-grid{opacity:.55}.calculate-bar{position:sticky;bottom:12px;z-index:4;display:flex;align-items:center;gap:12px;background:#f3f6f9ee;backdrop-filter:blur(8px);border:1px solid #d9e3e9;border-radius:13px;padding:12px;margin-bottom:18px}.calculate-bar .btn{min-width:145px}.calculate-bar span{font-size:12px;color:var(--muted);line-height:1.6}.result-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}.result-heading .eyebrow{margin:0}.status-pill{display:inline-flex;align-items:center;gap:6px;border-radius:7px;padding:5px 9px;font-size:12px;font-weight:650;line-height:1.4}.status-pill.pass{background:var(--teal-soft);color:#0b6d5e}.status-pill.fail{background:var(--amber-soft);color:var(--amber)}.status-pill.neutral{background:#eef3f6;color:#556b7c}.status-pill.uncertain{background:#fff3dc;color:#88550e}.current-panel{border-top:3px solid var(--navy);padding-top:20px}.result-title{font-weight:600;color:var(--ink);font-size:18px}.time-range{display:flex;align-items:baseline;justify-content:center;gap:13px;margin:22px 0 4px;font-size:clamp(30px,3vw,43px);font-weight:750;letter-spacing:-1px;font-variant-numeric:tabular-nums;color:var(--navy)}.time-range small{font-size:16px;font-weight:500;letter-spacing:0;color:var(--muted)}.range-dash{font-size:25px;color:#93a4af;font-weight:400}.range-caption{text-align:center;color:var(--muted);font-size:12px;margin-bottom:22px}.metric-grid{display:grid;grid-template-columns:1.25fr 1fr .75fr;gap:14px;border-top:1px solid var(--line);padding-top:18px}.metric-grid div+div{border-right:1px solid var(--line);padding-right:18px}.metric-grid span{display:block;font-size:11px;color:var(--muted);line-height:1.7}.metric-grid strong{display:block;text-align:right;font-size:23px;font-weight:650;letter-spacing:-.6px;margin-top:5px;color:var(--navy)}.scope-note{font-size:12px;background:#f1f5f8;border-radius:9px;padding:12px 14px;color:#536d7d;margin-top:20px;line-height:1.8}.chart-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.chart-heading h2{font-size:16px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:5px}.swatch{display:inline-block;width:9px;height:9px;border-radius:3px}.swatch.band{background:#b6dcd8;border:1px solid #7ebcb7}.swatch.observation{border-radius:50%;background:var(--navy)}.chart-wrap{width:100%;margin-top:12px;direction:ltr}.chart-wrap svg{display:block;width:100%;height:auto;max-height:390px;overflow:visible}.chart-caption{font-size:11px;color:var(--muted);margin-top:8px}.recommendation-panel{background:linear-gradient(145deg,#f4fcf8,#fff);border-color:#b9dbcf}.recommendation-panel h2{font-size:24px;color:#0e6557;line-height:1.5}.recommendation-copy{font-size:14px;color:var(--ink);margin-top:8px;line-height:1.9}.recommendation-metrics{display:grid;grid-template-columns:1.4fr .8fr .9fr;gap:10px;margin:20px 0 15px;padding:16px;background:#ffffffb8;border-radius:10px;border:1px solid #d9ece5}.recommendation-metrics span{display:block;color:var(--muted);font-size:11px}.recommendation-metrics strong{display:block;text-align:right;font-size:24px;margin-top:5px;line-height:1.3;font-weight:700;color:#166a5d}.choice-note{font-size:12px;line-height:1.85;color:#356456}.forecast-note{border-top:1px solid #d9ebe4;padding-top:12px;margin-top:14px;font-size:12px;color:#59776c}.comparison-table{min-width:440px;margin-top:15px}.comparison-table td{padding-top:13px;padding-bottom:13px;font-size:13px}.comparison-table .selected{background:#edf8f3}.comparison-table .selected td:first-child{padding-right:8px;border-radius:0 8px 8px 0}.comparison-table .selected td:last-child{padding-left:8px;border-radius:8px 0 0 8px}.comparison-table .muted-row{color:#84929c}.mini-label{font-size:10px;color:var(--teal);display:block;font-weight:600;white-space:nowrap}.comparison-table .status-pill{font-size:10px;padding:4px 7px;white-space:nowrap}.export-panel h2{font-size:16px}.export-panel p{font-size:12px;color:var(--muted);margin-top:3px}.export-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.export-actions .btn{font-size:13px;flex:1}.session-actions{display:flex;justify-content:space-between;margin-top:12px;gap:12px}.session-actions .text-btn{font-size:12px}.notice{padding:12px 16px;border:1px solid #b8daca;border-radius:10px;background:#eaf6ee;font-size:14px;margin-bottom:18px;color:#246247}.notice.warning{color:var(--amber);background:var(--amber-soft);border-color:#ecdab6}.notice.error{color:var(--red);background:var(--red-soft);border-color:#efc8cd}.error-panel{border-color:#efc8cd;background:#fff6f6}.error-panel h2{color:var(--red);margin-bottom:12px}.error-panel p{font-size:14px;line-height:1.9}.is-stale #resultContent{opacity:.55}.assumptions{margin-top:12px;padding:24px}.assumptions h2{font-size:18px;margin-bottom:18px}.assumption-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.assumption-grid h3{font-size:14px;margin-bottom:7px}.assumption-grid p{font-size:12px;color:var(--muted);line-height:1.9}.assumptions>.inline-help{border-top:1px solid var(--line);padding-top:14px;margin-top:20px}footer{max-width:1328px;margin:auto;padding:12px 28px 32px;display:flex;justify-content:space-between;gap:20px;color:#71828e;font-size:11px}dialog{border:1px solid var(--line);border-radius:20px;padding:26px;width:min(540px,calc(100% - 30px));color:var(--ink);box-shadow:0 24px 90px #0b304533;max-height:90dvh}dialog::backdrop{background:#0d2e4666;backdrop-filter:blur(3px)}.dialog-header{display:flex;justify-content:space-between;align-items:center}.dialog-header h2{font-size:24px}.help-steps{padding-right:24px;margin:22px 0}.help-steps li{padding-right:5px;margin-bottom:18px}.help-steps p{font-size:14px;color:var(--muted);margin-top:4px}.help-steps li::marker{color:var(--teal);font-weight:700}dialog>.btn{margin-top:20px;width:100%}
+@media(min-width:1450px){main,.topbar,footer{max-width:1380px}.workspace{grid-template-columns:minmax(400px,.85fr) minmax(0,1.3fr)}}
+@media(max-width:1050px){.privacy-note{display:none}.workspace{grid-template-columns:minmax(340px,1fr) minmax(0,1.3fr);gap:18px}.panel{padding:18px}.time-range{gap:9px;font-size:32px}.chart-heading{display:block}.legend{margin-top:7px}.metric-grid{gap:8px}.metric-grid div+div{padding-right:10px}.metric-grid strong{font-size:20px}.recommendation-metrics{padding:12px}.recommendation-metrics strong{font-size:21px}}
+@media(max-width:800px){.workspace{grid-template-columns:1fr}.results-column{display:contents}.inputs-column{order:2}.results-column>#staleNotice,.results-column>#errorBox,.results-column>#resultContent{order:1}#resultContent{display:contents}.current-panel{order:0}.chart-panel{order:4}.recommendation-panel{order:3}.comparisons-panel{order:5}.export-panel{order:6}.inputs-column{order:1}.results-column>#staleNotice,.results-column>#errorBox{order:-1}.workspace{gap:0}.panel{margin-bottom:16px}.calculate-bar{position:static}.current-panel{margin-bottom:20px}.intro{padding:28px 0 23px}.example-strip div{display:block}.example-strip span{display:block;margin-top:2px}.assumption-grid{grid-template-columns:1fr;gap:18px}footer{display:block}footer span{display:block}.field-grid{gap:16px}.time-range{font-size:39px}.metric-grid strong{font-size:23px}.recommendation-metrics strong{font-size:25px}.chart-heading{display:flex}.legend{margin-top:0}#calculator>.panel{padding:20px}.is-stale #resultContent>.panel{opacity:.55}}
+@media(max-width:480px){main{padding:0 14px}.topbar{padding:16px 16px;gap:12px}.brand strong{font-size:23px}.brand-icon{width:38px;height:38px}.brand{gap:9px}.top-actions{gap:15px}.top-actions .text-btn,.text-link{font-size:12px}.brand small{font-size:10px}.lead{font-size:15px;line-height:1.9}.intro{padding-top:25px}.eyebrow{font-size:11px}.example-strip{padding:12px;gap:9px}.example-strip div{font-size:12px}.example-strip .btn{font-size:12px;white-space:nowrap;padding:7px 9px}.panel{padding:18px 16px;border-radius:14px}.time-range{font-size:33px;gap:8px}.time-range small{font-size:14px}.result-title{font-size:16px}.metric-grid span{font-size:10px}.metric-grid strong{font-size:21px}.metric-grid{gap:7px}.status-pill{font-size:11px}.range-caption{font-size:11px}.chart-heading{display:block}.legend{margin-top:7px}.recommendation-panel h2{font-size:22px}.recommendation-metrics{grid-template-columns:1.35fr .7fr .9fr;padding:12px 10px;gap:8px}.recommendation-metrics strong{font-size:22px}.recommendation-metrics span{font-size:10px}.assumptions{padding:20px}.input-table input{min-width:57px;padding:8px 6px}.candidate-row .field-grid{gap:7px}.candidate-row label{font-size:11px}.candidate-row input[type=number]{padding:7px}.calculate-bar span{font-size:11px}.calculate-bar .btn{min-width:135px;font-size:15px}.comparison-table{min-width:410px}footer{padding:12px 18px 28px}}
+.mobile-edit,.print-meta{display:none}
+@media(max-width:800px){.recommendation-panel{order:1}.inputs-column{order:2}.mobile-edit{display:block;text-align:center;font-size:13px;margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{@page{size:A4;margin:13mm}html,body{background:white;font-size:11px;line-height:1.5}.topbar{padding:0 0 8px}.top-actions,.privacy-note,.example-strip,.row-actions,.text-btn,.icon-btn,.calculate-bar,.export-panel,.session-actions,dialog,.inline-help,.skip-link,#notice,.chevron,.scope-note,#staleNotice{display:none!important}main{padding:0}.intro{padding:15px 0}.intro h1{font-size:26px}.lead{font-size:12px;margin-top:5px}.workspace{display:block}.panel{break-inside:avoid;margin-bottom:12px;padding:12px;border-radius:8px;box-shadow:none}.inputs-column{margin-top:12px}input[type=number]{border:0;background:transparent;padding:0;margin-top:2px;height:23px;font-size:12px}.field-grid{gap:10px}.budget-field{margin-top:7px}.panel-heading{margin-bottom:8px}.panel-heading h2,h2{font-size:15px}.candidate-row{padding:5px 0}.candidate-row .field-grid{gap:10px}.candidate-row input[type=number]{height:20px;padding:0}.candidate-row .item-heading{margin:0}.profile-row{padding:8px;margin-top:8px}.profile-row input{height:20px;font-size:12px}details:not([open])>.detail-body{display:block}summary{list-style:none}.current-panel{border-top-width:2px}.time-range{font-size:27px;margin-top:12px}.metric-grid strong{font-size:20px}.chart-wrap svg{max-height:260px}.recommendation-panel{background:#f5fbf8}.recommendation-panel h2{font-size:20px}.recommendation-copy{font-size:12px}.recommendation-metrics{margin:10px 0;padding:10px}.recommendation-metrics strong{font-size:20px}.assumptions{margin-top:10px}.assumption-grid{gap:15px}.assumption-grid p{font-size:10px}footer{padding:8px 0;font-size:9px}.input-table td{padding-top:2px;padding-bottom:2px}a{color:inherit}.availability input{width:12px;height:12px}}
+@media print{.print-meta{display:block;font-size:11px;padding:8px 0;color:#526b7c}.mobile-edit{display:none!important}.is-stale #resultContent{display:none!important}.is-stale #staleNotice{display:block!important;border:2px solid #8c5917;padding:14px}body:has(.is-stale) .print-meta::after{content:' — النتائج القديمة غير معتمدة للطباعة.'}}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">انتقل إلى الحاسبة</a>
+  <header class="topbar">
+    <div class="brand" aria-label="earthQ، أدوات قياسات الآبار">
+      <svg class="brand-icon" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="13" fill="currentColor"/><path d="M7 23h7l3-9 5 18 5-21 3 12h7" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><strong dir="ltr">earthQ<span> / 114</span></strong><small>أدوات قياسات الآبار</small></div>
+    </div>
+    <nav class="top-actions" aria-label="روابط الأداة">
+      <button class="text-btn" id="helpButton" type="button">دليل الاستخدام</button>
+      <a class="text-link" href="https://github.com/shaikhamalkawi-ux/earthq" target="_blank" rel="noopener noreferrer" dir="ltr">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> حاسبة هندسية تجريبية · نموذج رأسي 1D</p>
+        <h1>هل قياساتك كافية؟</h1>
+        <p class="lead">اعرف حدود زمن الوصول عند عمق محدد، واختر قياسًا إضافيًا يناسب الدقة المطلوبة والميزانية.</p>
+      </div>
+      <div class="privacy-note"><svg width="20" height="23" viewBox="0 0 20 23" aria-hidden="true"><path d="M10 1 2 4v6c0 5 3 8 8 11 5-3 8-6 8-11V4Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m6 11 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>الحسابات على جهازك<small>لا تُرسل بيانات البئر إلى خادم</small></span></div>
+    </section>
+
+    <p class="print-meta" id="printMeta"></p>
+
+    <div class="example-strip">
+      <div><strong id="dataSource">مثال تعليمي جاهز</strong><span id="sourceDetail">ابدأ بالنتيجة، ثم جرّب تغيير العمق أو دقة الجهاز.</span></div>
+      <button type="button" id="resetExample" class="btn small secondary">إعادة المثال</button>
+    </div>
+    <div id="notice" class="notice" role="status" hidden></div>
+
+    <div class="workspace" id="workspace">
+      <section class="inputs-column" aria-label="مدخلات الحساب">
+        <form id="calculator" novalidate>
+          <section class="panel target-panel">
+            <div class="panel-heading"><span class="step">1</span><div><h2>حدّد هدفك</h2><p>الأزمنة أحادية الاتجاه وبالملّي ثانية.</p></div></div>
+            <div class="field-grid">
+              <label>عمق الهدف <span class="unit">m</span><input id="target" name="target" type="number" step="any" min="0" required inputmode="decimal" dir="ltr" value="1100"></label>
+              <label>الخطأ المقبول <span class="unit">± ms</span><input id="goal" name="goal" type="number" step="any" min="0" required inputmode="decimal" dir="ltr" value="3.5"></label>
+            </div>
+            <label class="budget-field">ميزانية القياس الإضافي <span class="unit">وحدة تكلفة</span><input id="budget" name="budget" type="number" step="any" min="0" inputmode="decimal" dir="ltr" value="200" placeholder="اتركها فارغة دون حد للميزانية"></label>
+            <p class="field-hint">التكاليف في المثال افتراضية. استخدم وحدة موحّدة لتكاليفك الفعلية.</p>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading"><span class="step">2</span><div><h2>أدخل قياسات البئر</h2><p>قراءات من بئر واحد، منسوبة إلى <bdi>T(0) = 0</bdi>.</p></div></div>
+            <div class="table-scroll"><table class="input-table measurements-table"><thead><tr><th scope="col">العمق <bdi>m</bdi></th><th scope="col">الزمن <bdi>ms</bdi></th><th scope="col">حد الخطأ <bdi>± ms</bdi></th><th scope="col"><span class="sr-only">حذف</span></th></tr></thead><tbody id="measurementRows"></tbody></table></div>
+            <div class="row-actions"><button type="button" class="text-btn" id="addMeasurement">+ إضافة قراءة</button><button type="button" class="btn small secondary" id="importCsvButton">استيراد CSV</button></div>
+            <input type="file" id="csvFile" accept=".csv,.txt,text/csv" hidden>
+            <details class="inline-help"><summary>تنسيق الملف والوحدات</summary><p>ملف لبئر واحد، بحد أقصى 100 قراءة. الأعمدة المطلوبة:</p><code dir="ltr">depth_m,time_ms,error_ms</code><p>العمق بالمتر، والزمن وحد الخطأ بالملّي ثانية. حوّل الزمن ثنائي الاتجاه إلى أحادي الاتجاه قبل الإدخال، مع تحويل حد الخطأ أيضًا. راجع تصحيح الإزاحة ومرجع الزمن.</p><button type="button" class="text-btn" id="downloadCsv">تنزيل ملف المثال CSV</button></details>
+          </section>
+
+          <section class="panel">
+            <details id="profileDetails">
+              <summary class="section-summary"><span class="step">3</span><span><strong>حدود سرعة الطبقات</strong><small id="profileSummary">سرعات متغيرة مع العمق</small></span><span class="chevron" aria-hidden="true">⌄</span></summary>
+              <div class="detail-body"><p class="field-hint">أدخل حدودًا جيولوجية مبررة. يجب أن تغطي الطبقات الأعماق كلها، دون فجوات أو تداخل.</p><div id="profileRows" class="profile-rows"></div><button type="button" class="text-btn" id="addLayer">+ إضافة طبقة</button><p class="field-hint">السرعة داخل كل طبقة يمكن أن تتغير ضمن الحدود المدخلة. لا يُفرض تدرّج أو نعومة إضافية.</p></div>
+            </details>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading"><span class="step">4</span><div><h2>قارن خيارات القياس التالي</h2><p>كل خيار يمثل قياسًا واحدًا. ألغِ تفعيل المواقع غير المتاحة.</p></div></div>
+            <div id="candidateRows" class="candidate-rows"></div>
+            <button type="button" class="text-btn" id="addCandidate">+ إضافة خيار</button>
+          </section>
+
+          <div class="calculate-bar"><button type="submit" class="btn primary" id="calculateButton">احسب وقارن</button><span id="calculateHint">يمكنك تعديل أي قيمة ثم إعادة الحساب.</span></div>
+        </form>
+      </section>
+
+      <section class="results-column" aria-label="النتائج" id="results">
+        <div id="staleNotice" class="notice warning" hidden>تغيّرت المدخلات. اضغط «احسب وقارن» لتحديث النتائج قبل استخدامها.</div>
+        <div id="errorBox" class="panel error-panel" role="alert" hidden><h2>تعذّر حساب نتيجة موثوقة</h2><p id="errorText"></p><p class="field-hint" id="errorAdvice"></p></div>
+        <div id="resultContent">
+          <section class="panel current-panel">
+            <div class="result-heading"><p class="eyebrow">القياسات الحالية</p><span id="currentStatus" class="status-pill neutral">جارٍ الحساب</span></div>
+            <h2 class="result-title">نطاق زمن الوصول عند <bdi id="targetLabel">1100 m</bdi></h2>
+            <div class="time-range" dir="ltr"><span id="lowerTime">—</span><span class="range-dash">–</span><span id="upperTime">—</span><small>ms</small></div>
+            <p class="range-caption">نطاق تسمح به القياسات والافتراضات المدخلة. الحدّان مقرّبان للخارج للعرض.</p>
+            <div class="metric-grid"><div><span>أقصى خطأ حول المنتصف</span><strong dir="ltr" id="currentHalfwidth">—</strong></div><div><span>الهدف المطلوب</span><strong dir="ltr" id="goalLabel">± 3.5 ms</strong></div><div><span>قراءات مستخدمة</span><strong id="readingCount">3</strong></div></div>
+            <div class="scope-note">نتيجة مشروطة بصحة حدود السرعة وأخطاء القياس؛ لا تمثل احتمال ثقة إحصائيًا أو تحققًا ميدانيًا.</div>
+            <a class="mobile-edit" href="#calculator">تعديل مدخلات الحساب</a>
+          </section>
+
+          <section class="panel chart-panel">
+            <div class="chart-heading"><h2>كيف يتغيّر الغموض مع العمق؟</h2><div class="legend"><span><i class="swatch band"></i>النطاق المسموح</span><span><i class="swatch observation"></i>القياسات</span></div></div>
+            <div id="profileChart" class="chart-wrap" role="img" aria-label="رسم حدود زمن الوصول مع العمق"></div>
+            <p class="chart-caption">الشريط الأخضر عند عمق الهدف. ازدياد عرض النطاق يعني غموضًا أكبر في الزمن.</p>
+          </section>
+
+          <section class="panel recommendation-panel" id="recommendationPanel">
+            <div class="result-heading"><p class="eyebrow">قرار القياس الإضافي</p><span class="status-pill neutral" id="designStatus"></span></div>
+            <h2 id="recommendationTitle">جارٍ مقارنة الخيارات</h2>
+            <p id="recommendationText" class="recommendation-copy"></p>
+            <div class="recommendation-metrics" id="recommendationMetrics"><div><span>الخطأ بعد القياس، في أسوأ حالة</span><strong id="nextHalfwidth" dir="ltr">—</strong></div><div><span>التكلفة</span><strong id="nextCost">—</strong></div><div><span>انخفاض الغموض</span><strong id="reduction" dir="ltr">—</strong></div></div>
+            <p id="choiceExplanation" class="choice-note"></p>
+            <div class="forecast-note">القراءة الجديدة لم تُؤخذ بعد. نحسب أكبر غموض يمكن أن يبقى بعد أي قراءة متوافقة مع النموذج وحد خطأ الجهاز.</div>
+          </section>
+
+          <section class="panel comparisons-panel">
+            <h2>مقارنة جميع الخيارات</h2><p class="field-hint">الاختيار الأقل تكلفة لتحقيق الهدف، من قائمة القياسات الفردية المتاحة.</p>
+            <div class="table-scroll"><table class="comparison-table"><thead><tr><th scope="col">العمق <bdi>m</bdi></th><th scope="col">دقة الجهاز<br><bdi>± ms</bdi></th><th scope="col">التكلفة</th><th scope="col">الخطأ المتبقي<br><bdi>± ms</bdi></th><th scope="col">النتيجة</th></tr></thead><tbody id="comparisonRows"></tbody></table></div>
+            <p class="field-hint" id="comparisonNote"></p>
+          </section>
+
+          <section class="panel export-panel"><div><h2>احتفظ بالنتيجة</h2><p>الملف يحفظ المدخلات والافتراضات والنتائج معًا.</p></div><div class="export-actions"><button class="btn secondary" type="button" id="saveSession">حفظ الحساب JSON</button><button class="btn secondary" type="button" id="printReport">طباعة / PDF</button></div><div class="session-actions"><button type="button" class="text-btn" id="openSession">فتح حساب محفوظ</button><button type="button" class="text-btn" id="copyLink">نسخ رابط الأداة</button></div><input type="file" id="sessionFile" accept=".json,application/json" hidden></section>
+        </div>
+      </section>
+    </div>
+
+    <section class="assumptions panel" id="assumptions">
+      <h2>متى يصح استخدام هذه الحاسبة؟</h2>
+      <div class="assumption-grid"><div><h3>بئر واحد ومسار رأسي</h3><p>تُحسب الأزمنة بتكامل البطء مع العمق، مع سطح مرجعي ثابت <bdi>T(0)=0</bdi>. أدخل قياسات مصححة إلى هذا المسار والمرجع.</p></div><div><h3>حدود صريحة، لا نسب ثقة</h3><p>حد الخطأ يعني أن الخطأ الحقيقي لا يتجاوز القيمة المدخلة. يجب أن تشمل الحدود جميع مصادر الخطأ التي تريد تغطيتها.</p></div><div><h3>قرار محدد النطاق</h3><p>المقارنة تخص إضافة قياس واحد من قائمتك. لا تحل تصميم عدة أجهزة معًا، ولا الانتشار ثنائي أو ثلاثي الأبعاد أو تغيّر المسارات.</p></div></div>
+      <details class="inline-help"><summary>الطريقة الحسابية وحالة البحث</summary><p>تُحوّل حدود السرعة والقياس إلى قيود فروق على أزمنة الأعماق، وتُحسب الحدود بواسطة أقصر المسارات. هذه طريقة معروفة؛ لا تدّعي الواجهة أصالة رياضية جديدة. الحساب العددي يستخدم دقة الأعداد العشرية العائمة، وليس برهانًا حسابيًا بفواصل موجّهة.</p><p>هذه الحاسبة تطبيق ضيق للنموذج الرأسي. لا تمنح اعتمادًا ميدانيًا لنتائج earthQ ثنائية الأبعاد؛ انتقال الضمانات إلى نماذج فيزيائية أوسع ما يزال يحتاج إلى إثبات مستقل.</p><p>لا تُنمذج العلاقات المشتركة بين أخطاء الأجهزة صراحةً. نتائج الرسم حدود نقطية؛ حدّان عند عمقين مختلفين لا يلزم أن يتحققا في النموذج الجيولوجي نفسه.</p><p><a href="https://github.com/shaikhamalkawi-ux/earthq/blob/main/METHOD.md" target="_blank" rel="noopener noreferrer">اقرأ الصياغة الرياضية والاشتقاق</a> · <a href="https://github.com/shaikhamalkawi-ux/earthq/tree/main/verification" target="_blank" rel="noopener noreferrer">اطّلع على التحقق العددي المستقل</a></p></details>
+    </section>
+  </main>
+
+  <footer><span><bdi>earthQ</bdi> · حاسبة قياسات الآبار · نسخة الويب 1.0</span><span>مثال تعليمي قابل للتعديل — الاستخدام الهندسي مرتبط بصحة المدخلات.</span></footer>
+
+  <dialog id="helpDialog" aria-labelledby="helpTitle"><div class="dialog-header"><h2 id="helpTitle">ابدأ في دقيقة</h2><button type="button" class="icon-btn" id="closeHelp" aria-label="إغلاق دليل الاستخدام">×</button></div><ol class="help-steps"><li><strong>اقرأ المثال الجاهز.</strong><p>الهدف عند عمق 1100 m، والخطأ المقبول ±3.5 ms. جميع الأرقام والتكاليف في المثال تعليمية.</p></li><li><strong>عدّل المدخلات لتناسب البئر.</strong><p>أدخل قراءاتك وحدود سرعة الطبقات، ثم مواقع القياس الممكنة ودقة أجهزتها وتكاليفها.</p></li><li><strong>اضغط «احسب وقارن».</strong><p>سترى نطاق الزمن الحالي، وهل يكفي للهدف، وأرخص خيار من قائمتك يحقق الدقة ضمن الميزانية إن وُجد.</p></li></ol><div class="scope-note">«±» هو حد خطأ مفترض. لا تدخل الانحراف المعياري أو نسبة 95% باعتبارهما حدًا أقصى دون مبرر مناسب.</div><button class="btn primary" type="button" id="startUsing">العودة إلى الحاسبة</button></dialog>
+  <noscript><div class="notice error">تحتاج الحاسبة إلى JavaScript. فعّله في المتصفح لإجراء الحسابات.</div></noscript>
+  <script>/* earthQ Checkshot — dependency-free, deterministic 1D bounded-error calculator.
+ * The mathematics is exact in real arithmetic; this implementation uses IEEE-754
+ * numbers. See METHOD.md for assumptions, derivation, and numerical limitations.
+ */
+(function (root, factory) {
+  'use strict';
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  if (root) root.EarthQEngine = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  const VERSION = '1.0.0';
+  const LIMITS = Object.freeze({ measurements: 100, layers: 20, candidates: 16 });
+  class InputError extends Error {
+    constructor(code, message, field, details) {
+      super(message); this.code = code; this.field = field || null;
+      this.details = details || null;
+    }
+  }
+  function fail(code, message, field, details) { throw new InputError(code, message, field, details); }
+  function finite(value, field, minimum, strict) {
+    if (typeof value !== 'number' || !Number.isFinite(value))
+      fail('INVALID_NUMBER', 'Enter a finite number.', field);
+    if (minimum !== undefined && (strict ? value <= minimum : value < minimum))
+      fail('OUT_OF_RANGE', strict ? 'The value must be greater than ' + minimum + '.' : 'The value must be at least ' + minimum + '.', field);
+    return value;
+  }
+  function array(value, field, maximum, minimum) {
+    if (!Array.isArray(value)) fail('INVALID_ARRAY', 'Expected a list of rows.', field);
+    if (value.length < minimum) fail('MISSING_ROWS', 'Add at least ' + minimum + ' row(s).', field);
+    if (value.length > maximum) fail('TOO_MANY_ROWS', 'At most ' + maximum + ' rows are supported; no rows were discarded.', field, { maximum });
+  }
+  function normalize(input) {
+    if (!input || typeof input !== 'object' || Array.isArray(input)) fail('INVALID_INPUT', 'Expected a project object.', null);
+    array(input.profile, 'profile', LIMITS.layers, 1);
+    array(input.measurements, 'measurements', LIMITS.measurements, 0);
+    array(input.candidates === undefined ? [] : input.candidates, 'candidates', LIMITS.candidates, 0);
+    const profile = input.profile.map((row, i) => {
+      if (!row || typeof row !== 'object') fail('INVALID_ROW', 'Expected a layer row.', 'profile.' + i);
+      const p = { top: finite(row.top, 'profile.' + i + '.top', 0), bottom: finite(row.bottom, 'profile.' + i + '.bottom', 0),
+        vmin: finite(row.vmin, 'profile.' + i + '.vmin', 0, true), vmax: finite(row.vmax, 'profile.' + i + '.vmax', 0, true), originalIndex: i };
+      if (p.bottom <= p.top) fail('INVALID_LAYER', 'Layer bottom must be deeper than its top.', 'profile.' + i + '.bottom');
+      if (p.vmin > p.vmax) fail('INVALID_SPEED_BOUNDS', 'Minimum speed must not exceed maximum speed.', 'profile.' + i);
+      return p;
+    }).sort((a, b) => a.top - b.top);
+    if (profile[0].top !== 0) fail('PROFILE_START', 'The speed profile must start at depth 0 m.', 'profile');
+    for (let i = 1; i < profile.length; i++) {
+      if (profile[i].top !== profile[i - 1].bottom)
+        fail('PROFILE_GAP_OR_OVERLAP', 'Layers must join exactly, without gaps or overlaps.', 'profile', { previousBottom: profile[i - 1].bottom, nextTop: profile[i].top });
+    }
+    const maxDepth = profile[profile.length - 1].bottom;
+    const target = finite(input.target, 'target', 0);
+    if (target > maxDepth) fail('DEPTH_OUTSIDE_PROFILE', 'The target is deeper than the speed profile.', 'target', { maxDepth });
+    const goal = finite(input.goal, 'goal', 0);
+    const budget = input.budget === undefined || input.budget === null ? null : finite(input.budget, 'budget', 0);
+    const measurements = input.measurements.map((row, i) => {
+      if (!row || typeof row !== 'object') fail('INVALID_ROW', 'Expected a measurement row.', 'measurements.' + i);
+      const p = { depth: finite(row.depth, 'measurements.' + i + '.depth', 0), time: finite(row.time, 'measurements.' + i + '.time', 0),
+        error: finite(row.error, 'measurements.' + i + '.error', 0), index: i };
+      if (p.depth > maxDepth) fail('DEPTH_OUTSIDE_PROFILE', 'A measurement is deeper than the speed profile.', 'measurements.' + i + '.depth', { maxDepth });
+      return p;
+    });
+    const ids = new Set();
+    const candidates = (input.candidates || []).map((row, i) => {
+      if (!row || typeof row !== 'object') fail('INVALID_ROW', 'Expected a candidate row.', 'candidates.' + i);
+      const id = row.id === undefined ? 'C' + (i + 1) : String(row.id).trim();
+      if (!id || ids.has(id)) fail('INVALID_CANDIDATE_ID', 'Candidate identifiers must be nonempty and unique.', 'candidates.' + i + '.id');
+      ids.add(id);
+      const p = { id, depth: finite(row.depth, 'candidates.' + i + '.depth', 0), error: finite(row.error, 'candidates.' + i + '.error', 0),
+        cost: finite(row.cost, 'candidates.' + i + '.cost', 0), index: i };
+      if (p.depth > maxDepth) fail('DEPTH_OUTSIDE_PROFILE', 'A proposed measurement is deeper than the speed profile.', 'candidates.' + i + '.depth', { maxDepth });
+      return p;
+    });
+    return { profile, measurements, candidates, target, goal, budget, maxDepth };
+  }
+  function integration(profile, a, b) {
+    let lower = 0, upper = 0;
+    for (const layer of profile) {
+      const length = Math.max(0, Math.min(b, layer.bottom) - Math.max(a, layer.top));
+      if (length > 0) {
+        lower += length * (1000 / layer.vmax);
+        upper += length * (1000 / layer.vmin);
+      }
+    }
+    if (!Number.isFinite(lower) || !Number.isFinite(upper))
+      fail('NUMERICAL_RANGE', 'These depths or speeds exceed the numerical range. Check units and values.', 'profile');
+    return { lower, upper };
+  }
+  function goalStatus(halfwidth, goal, tolerance) {
+    if (halfwidth < goal - tolerance) return { pass: true, status: 'meets' };
+    if (halfwidth > goal + tolerance) return { pass: false, status: 'exceeds' };
+    return { pass: false, status: 'borderline' };
+  }
+  function conflictDetail(model, tolerance) {
+    const observations = [{ depth: 0, time: 0, error: 0, index: -1 }].concat(model.measurements).sort((a, b) => a.depth - b.depth);
+    for (let i = 0; i < observations.length; i++) {
+      for (let j = i + 1; j < observations.length; j++) {
+        const a = observations[i], b = observations[j];
+        const bounds = integration(model.profile, a.depth, b.depth);
+        const observedLower = (b.time - b.error) - (a.time + a.error);
+        const observedUpper = (b.time + b.error) - (a.time - a.error);
+        if (observedLower > bounds.upper + tolerance || observedUpper < bounds.lower - tolerance)
+          return { firstMeasurementIndex: a.index, secondMeasurementIndex: b.index,
+            firstDepth: a.depth, secondDepth: b.depth,
+            allowedDifference: [bounds.lower, bounds.upper], observedDifference: [observedLower, observedUpper], datumIndex: -1 };
+      }
+    }
+    return null;
+  }
+  function compute(model) {
+    const depths = Array.from(new Set([0, model.target].concat(model.measurements.map(x => x.depth), model.candidates.map(x => x.depth)))).sort((a, b) => a - b);
+    const n = depths.length, index = new Map(depths.map((z, i) => [z, i]));
+    const dist = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_, j) => i === j ? 0 : Infinity));
+    let timeScale = Math.max(1, integration(model.profile, 0, model.maxDepth).upper);
+    for (const m of model.measurements) timeScale = Math.max(timeScale, m.time + m.error);
+    if (!Number.isFinite(timeScale)) fail('NUMERICAL_RANGE', 'A time or error exceeds the numerical range.', 'measurements');
+    const tolerance = Math.max(1e-9, 64 * Number.EPSILON * (n + 1) * timeScale);
+    for (let i = 0; i < n - 1; i++) {
+      const bound = integration(model.profile, depths[i], depths[i + 1]);
+      dist[i][i + 1] = bound.upper;
+      dist[i + 1][i] = -bound.lower;
+    }
+    for (const m of model.measurements) {
+      const i = index.get(m.depth);
+      dist[0][i] = Math.min(dist[0][i], m.time + m.error);
+      dist[i][0] = Math.min(dist[i][0], -m.time + m.error);
+    }
+    for (let k = 0; k < n; k++) {
+      for (let i = 0; i < n; i++) {
+        if (!Number.isFinite(dist[i][k])) continue;
+        const dik = dist[i][k];
+        for (let j = 0; j < n; j++) {
+          const alt = dik + dist[k][j];
+          if (alt < dist[i][j]) dist[i][j] = alt;
+        }
+      }
+      if (dist.some((row, i) => row[i] < -tolerance))
+        fail('INCONSISTENT_MODEL', 'No vertical speed profile satisfies all readings, error bounds, and geological bounds together.', 'measurements', conflictDetail(model, tolerance));
+    }
+    const negativeDiagonalWithinTolerance = dist.some((row, i) => row[i] < 0);
+    let roundoffAdjusted = false;
+    function boundsAtNode(i) {
+      let lower = -dist[i][0], upper = dist[0][i];
+      if (!Number.isFinite(lower) || !Number.isFinite(upper)) fail('NUMERICAL_RANGE', 'The computed bounds exceed the numerical range.', null);
+      if (lower > upper) {
+        if (lower - upper > tolerance) fail('INCONSISTENT_MODEL', 'No speed profile satisfies all constraints.', 'measurements', conflictDetail(model, tolerance));
+        const midpoint = (lower + upper) / 2; lower = midpoint; upper = midpoint; roundoffAdjusted = true;
+      }
+      if (Object.is(lower, -0)) lower = 0;
+      if (Object.is(upper, -0)) upper = 0;
+      return { lower, upper };
+    }
+    const targetIndex = index.get(model.target);
+    const current = boundsAtNode(targetIndex);
+    current.width = current.upper - current.lower;
+    current.halfwidth = current.width / 2;
+    current.midpoint = (current.lower + current.upper) / 2;
+    Object.assign(current, goalStatus(current.halfwidth, model.goal, tolerance));
+    const evaluated = model.candidates.map(c => {
+      const i = index.get(c.depth);
+      // The helpful cross-copy path goes target_B -> c_B -> c_A -> target_A.
+      // The other possible shortest path passes through the common fixed datum.
+      const rawWidth = Math.min(current.width, dist[targetIndex][i] + 2 * c.error + dist[i][targetIndex]);
+      if (!Number.isFinite(rawWidth) || rawWidth < -tolerance)
+        fail('NUMERICAL_RANGE', 'Could not resolve the candidate bound reliably.', 'candidates.' + c.index);
+      const width = Math.max(0, rawWidth), halfwidth = width / 2;
+      return Object.assign({}, c, { width, halfwidth, reduction: current.width - width,
+        reductionPct: current.width > tolerance ? 100 * (current.width - width) / current.width : 0,
+        affordable: model.budget === null || c.cost <= model.budget }, goalStatus(halfwidth, model.goal, tolerance));
+    });
+    function compareIds(a, b) { return a.id < b.id ? -1 : a.id > b.id ? 1 : 0; }
+    function widthOrder(a, b) {
+      return Math.abs(a.width - b.width) > tolerance ? a.width - b.width : a.cost - b.cost || compareIds(a, b);
+    }
+    const sorted = evaluated.slice().sort(widthOrder);
+    sorted.forEach((c, i) => { c.rank = i + 1; });
+    const affordable = sorted.filter(c => c.affordable);
+    const goalMeeting = affordable.filter(c => c.pass).sort((a, b) => a.cost - b.cost || widthOrder(a, b));
+    const nodeBounds = depths.map((z, i) => boundsAtNode(i));
+    const curveDepths = Array.from(new Set(depths.concat(model.profile.flatMap(p => [p.top, p.bottom]), Array.from({ length: 61 }, (_, i) => model.maxDepth * i / 60)))).sort((a, b) => a - b);
+    const curve = curveDepths.map(z => {
+      if (index.has(z)) return Object.assign({ depth: z }, nodeBounds[index.get(z)]);
+      let lower = -Infinity, upper = Infinity;
+      for (let i = 0; i < n; i++) {
+        if (z >= depths[i]) {
+          const b = integration(model.profile, depths[i], z);
+          lower = Math.max(lower, nodeBounds[i].lower + b.lower);
+          upper = Math.min(upper, nodeBounds[i].upper + b.upper);
+        } else {
+          const b = integration(model.profile, z, depths[i]);
+          lower = Math.max(lower, nodeBounds[i].lower - b.upper);
+          upper = Math.min(upper, nodeBounds[i].upper - b.lower);
+        }
+      }
+      if (lower > upper && lower - upper <= tolerance) { lower = upper = (lower + upper) / 2; roundoffAdjusted = true; }
+      return { depth: z, lower, upper };
+    });
+    const feasibilityStatus = negativeDiagonalWithinTolerance || roundoffAdjusted ? 'numerical-boundary' : 'feasible';
+    // A tiny inconsistency may be a genuine contradiction or floating-point
+    // cancellation. Do not promote either interpretation into a PASS.
+    if (feasibilityStatus === 'numerical-boundary') {
+      current.pass = false; current.status = 'borderline';
+      for (const c of sorted) { c.pass = false; c.status = 'borderline'; }
+    }
+    return { ok: true, current, candidates: sorted, best: affordable[0] || null,
+      cheapestMeetingGoal: feasibilityStatus === 'feasible' ? (goalMeeting[0] || null) : null,
+      noAdditionalMeasurementNeeded: current.pass, curve,
+      meta: { version: VERSION, model: 'vertical-1d-bounded-slowness', timeUnit: 'ms', depthUnit: 'm', speedUnit: 'm/s',
+        timeConvention: 'one-way', target: model.target, goal: model.goal, budget: model.budget,
+        numericalTolerance_ms: tolerance, roundoffAdjusted, feasibilityStatus,
+        negativeDiagonalWithinTolerance, measurementCount: model.measurements.length,
+        layerCount: model.profile.length, candidateCount: model.candidates.length,
+        prospectiveScope: 'one-new-measurement', guarantee: 'conditional-model-bound-numerically-evaluated',
+        maxDepth: model.maxDepth, nodeCount: n } };
+  }
+  function solve(input) {
+    try { return compute(normalize(input)); }
+    catch (error) {
+      if (error instanceof InputError) return { ok: false, error: { code: error.code, message: error.message, field: error.field, details: error.details } };
+      throw error;
+    }
+  }
+  return Object.freeze({ version: VERSION, limits: LIMITS, solve });
+});
+</script>
+  <script>(function(root,factory){'use strict';const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.EarthQIO=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+  'use strict';
+  function numeric(text,label){
+    const s=String(text).trim().replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-1632)).replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-1776)).replace(/٫/g,'.');
+    if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(s)||!Number.isFinite(Number(s)))throw Error('قيمة غير صالحة في '+label+'. استخدم رقمًا صريحًا دون وحدة أو فاصل آلاف.');
+    return Number(s);
+  }
+  function parseCSV(text){
+    if(typeof text!=='string'||text.length>1048576)throw Error('حجم ملف القياسات أكبر من الحد المسموح (1 MB).');
+    const clean=text.replace(/^\uFEFF/,'').trim();
+    if(!clean)throw Error('ملف القياسات فارغ.');
+    const first=clean.split(/\r?\n/)[0];
+    const delimiter=first.includes('\t')?'\t':first.includes(';')?';':',';
+    const rows=[];let row=[],field='',quoted=false,closed=false;
+    for(let i=0;i<clean.length;i++){
+      const c=clean[i];
+      if(quoted){if(c==='"'){if(clean[i+1]==='"'){field+='"';i++;}else{quoted=false;closed=true;}}else field+=c;continue;}
+      if(c==='"'){if(field.trim()||closed)throw Error('تنسيق الاقتباس غير صحيح في CSV.');quoted=true;continue;}
+      if(c===delimiter){row.push(field);field='';closed=false;continue;}
+      if(c==='\n'||c==='\r'){if(c==='\r'&&clean[i+1]==='\n')i++;row.push(field);if(row.some(x=>x.trim()))rows.push(row);row=[];field='';closed=false;continue;}
+      if(closed&&!/\s/.test(c))throw Error('تنسيق CSV غير صحيح بعد حقل مقتبس.');field+=c;
+    }
+    if(quoted)throw Error('يوجد اقتباس غير مغلق في CSV.');
+    row.push(field);if(row.some(x=>x.trim()))rows.push(row);
+    const expected=['depth_m','time_ms','error_ms'];
+    const headers=rows.shift().map(x=>x.trim().toLowerCase());
+    if(headers.length!==3||new Set(headers).size!==3||expected.some(x=>!headers.includes(x)))throw Error('الأعمدة المطلوبة لبئر واحد هي: depth_m,time_ms,error_ms. الزمن وحد الخطأ بالملّي ثانية.');
+    if(rows.length===0)throw Error('لا توجد قراءات أسفل عناوين الأعمدة.');
+    if(rows.length>100)throw Error('الحد الأقصى 100 قراءة. لم تُحذف أي قراءة أو تُختصر تلقائيًا.');
+    return rows.map((r,i)=>{
+      if(r.length!==3)throw Error('عدد أعمدة غير صحيح في الصف '+(i+2)+'.');
+      const values=expected.map(key=>numeric(r[headers.indexOf(key)],'الصف '+(i+2)+' / '+key));
+      if(values.some(x=>x<0))throw Error('القيم السالبة غير مقبولة في الصف '+(i+2)+'.');
+      return {depth:values[0],time:values[1],error:values[2]};
+    });
+  }
+  function validateSession(data){
+    if(!data||data.schema!=='earthq.session.v1'||!data.input||typeof data.input!=='object')throw Error('هذا ليس ملف حساب earthQ بصيغة مدعومة.');
+    const required={depthUnit:'m',timeUnit:'ms',speedUnit:'m/s',timeConvention:'one-way',datum:'T(0)=0',model:'1D vertical fixed path',errorMeaning:'deterministic absolute bounds; not standard deviations'};
+    if(!data.assumptions||typeof data.assumptions!=='object'||Object.entries(required).some(([key,value])=>data.assumptions[key]!==value))throw Error('وحدات الملف أو مرجع الزمن غير متوافقة. المطلوب m وms وm/s، وزمن أحادي الاتجاه وT(0)=0. لا يجري تحويل الوحدات تلقائيًا.');
+    const d=data.input;
+    for(const [key,min,max]of[['profile',1,20],['measurements',0,100],['candidates',0,16]])if(!Array.isArray(d[key])||d[key].length<min||d[key].length>max)throw Error('عدد صفوف غير صالح في '+key+'.');
+    const isNumber=x=>typeof x==='number'&&Number.isFinite(x);
+    if(!isNumber(d.target)||!isNumber(d.goal)||(d.budget!==null&&d.budget!==undefined&&!isNumber(d.budget)))throw Error('مدخلات الهدف أو الميزانية غير صالحة.');
+    const output={target:d.target,goal:d.goal,budget:d.budget??null};
+    for(const [key,fields]of[['profile',['top','bottom','vmin','vmax']],['measurements',['depth','time','error']],['candidates',['depth','error','cost']]]){
+      output[key]=d[key].map((row,i)=>{
+        if(!row||fields.some(k=>!isNumber(row[k])))throw Error('صف غير صالح في '+key+' / '+(i+1)+'.');
+        const r=Object.fromEntries(fields.map(k=>[k,row[k]]));
+        if(key==='candidates'){if(row.available!==undefined&&typeof row.available!=='boolean')throw Error('حالة توفر خيار القياس يجب أن تكون true أو false.');r.id='C'+(i+1);r.available=row.available!==false;}
+        return r;
+      });
+    }
+    return output;
+  }
+  return Object.freeze({numeric,parseCSV,validateSession});
+});
+</script>
+  <script>(function(){
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const EXAMPLE={target:1100,goal:3.5,budget:200,
+    profile:[{top:0,bottom:400,vmin:1800,vmax:2200},{top:400,bottom:900,vmin:2200,vmax:2800},{top:900,bottom:1500,vmin:2600,vmax:3400}],
+    measurements:[{depth:400,time:200,error:2},{depth:900,time:400,error:2},{depth:1400,time:566.667,error:2}],
+    candidates:[{id:'C1',depth:1000,error:.5,cost:80,available:true},{id:'C2',depth:1050,error:.75,cost:160,available:true},{id:'C3',depth:1100,error:4,cost:120,available:true},{id:'C4',depth:1080,error:.5,cost:320,available:true}]};
+  let lastInput=null,lastResult=null,dirty=false,source='example';
+  const fmt=(n,d=2)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0,useGrouping:false});
+  const up=(n,d=3)=>fmt(Math.ceil(n*10**d)/10**d,d);
+  const down=(n,d=2)=>fmt(Math.floor(n*10**d)/10**d,d);
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const numberInput=(field,value,label,min=0)=>`<input type="number" step="any" min="${min}" inputmode="decimal" dir="ltr" data-field="${field}" value="${Number.isFinite(value)?esc(value):''}" aria-label="${esc(label)}" required>`;
+  function notice(text,type='success'){$('notice').textContent=text;$('notice').className='notice '+(type==='error'?'error':type==='warning'?'warning':'');$('notice').hidden=false;}
+  function renderMeasurements(rows){
+    $('measurementRows').innerHTML=rows.map((r,i)=>`<tr data-row="measurement"><td>${numberInput('depth',r.depth,'عمق القراءة '+(i+1)+' بالمتر')}</td><td>${numberInput('time',r.time,'زمن القراءة '+(i+1)+' بالملّي ثانية')}</td><td>${numberInput('error',r.error,'حد خطأ القراءة '+(i+1)+' بالملّي ثانية')}</td><td><button class="icon-btn" type="button" data-remove="measurement" aria-label="حذف القراءة ${i+1}">×</button></td></tr>`).join('');
+  }
+  function renderProfile(rows){
+    $('profileRows').innerHTML=rows.map((r,i)=>`<div class="profile-row" data-row="profile"><div class="item-heading"><span>الطبقة ${i+1}</span><button class="icon-btn" type="button" data-remove="profile" aria-label="حذف الطبقة ${i+1}">×</button></div><div class="field-grid"><label>من عمق <bdi>m</bdi>${numberInput('top',r.top,'بداية الطبقة '+(i+1)+' بالمتر')}</label><label>إلى عمق <bdi>m</bdi>${numberInput('bottom',r.bottom,'نهاية الطبقة '+(i+1)+' بالمتر')}</label></div><div class="field-grid"><label>أقل سرعة <bdi>m/s</bdi>${numberInput('vmin',r.vmin,'أقل سرعة للطبقة '+(i+1))}</label><label>أعلى سرعة <bdi>m/s</bdi>${numberInput('vmax',r.vmax,'أعلى سرعة للطبقة '+(i+1))}</label></div></div>`).join('');
+    $('profileSummary').textContent=rows.length+' طبقات · افتح لمراجعة حدود السرعة';
+  }
+  function renderCandidates(rows){
+    $('candidateRows').innerHTML=rows.map((r,i)=>`<div class="candidate-row${r.available===false?' unavailable':''}" data-row="candidate" data-id="C${i+1}"><div class="item-heading"><label class="availability"><input type="checkbox" data-field="available" ${r.available===false?'':'checked'} aria-label="الخيار ${i+1} متاح">الخيار ${i+1} متاح</label><button class="icon-btn" type="button" data-remove="candidate" aria-label="حذف الخيار ${i+1}">×</button></div><div class="field-grid"><label>العمق <bdi>m</bdi>${numberInput('depth',r.depth,'عمق الخيار '+(i+1)+' بالمتر')}</label><label>دقة الجهاز <bdi>± ms</bdi>${numberInput('error',r.error,'حد خطأ جهاز الخيار '+(i+1))}</label><label>التكلفة${numberInput('cost',r.cost,'تكلفة الخيار '+(i+1))}</label></div></div>`).join('');
+  }
+  function rawRows(kind,fields){return Array.from(document.querySelectorAll('[data-row="'+kind+'"]'),row=>{
+    const obj={};for(const field of fields){const el=row.querySelector('[data-field="'+field+'"]');obj[field]=el.value.trim()===''?NaN:Number(el.value);}
+    if(kind==='candidate'){obj.available=row.querySelector('[data-field="available"]').checked;obj.id=row.dataset.id;}return obj;
+  });}
+  function inputFromForm(){return {target:$('target').value.trim()===''?NaN:Number($('target').value),goal:$('goal').value.trim()===''?NaN:Number($('goal').value),budget:$('budget').value.trim()===''?null:Number($('budget').value),profile:rawRows('profile',['top','bottom','vmin','vmax']),measurements:rawRows('measurement',['depth','time','error']),candidates:rawRows('candidate',['depth','error','cost'])};}
+  function setInput(data){$('target').value=data.target;$('goal').value=data.goal;$('budget').value=data.budget??'';renderMeasurements(data.measurements);renderProfile(data.profile);renderCandidates(data.candidates);}
+  function markDirty(){
+    dirty=true;$('staleNotice').hidden=!(lastResult&&lastResult.ok);$('results').classList.add('is-stale');$('calculateHint').textContent='تغيّرت المدخلات — أعد الحساب.';$('saveSession').disabled=true;$('printReport').disabled=true;
+    if(source==='example'){source='custom';$('dataSource').textContent='مدخلات معدّلة';$('sourceDetail').textContent='راجع الوحدات وحدود السرعة قبل استخدام النتيجة.';}
+  }
+  function fieldArabic(field){
+    if(!field)return '';
+    const p=field.split('.'),names={target:'عمق الهدف',goal:'الخطأ المقبول',budget:'الميزانية',profile:'الطبقات',measurements:'القراءات',candidates:'خيارات القياس'},f={depth:'العمق',time:'الزمن',error:'حد الخطأ',cost:'التكلفة',top:'بداية الطبقة',bottom:'نهاية الطبقة',vmin:'أقل سرعة',vmax:'أعلى سرعة'};
+    return (names[p[0]]||p[0])+(p[1]!==undefined?'، الصف '+(Number(p[1])+1):'')+(p[2]?'، '+(f[p[2]]||p[2]):'');
+  }
+  function showError(error){
+    lastResult=null;dirty=true;
+    const messages={INVALID_NUMBER:'أكمل جميع الحقول بأرقام صالحة.',OUT_OF_RANGE:'توجد قيمة خارج المجال المسموح. الأعماق والأخطاء والتكاليف لا تكون سالبة، والسرعات يجب أن تكون موجبة.',MISSING_ROWS:'أضف طبقة واحدة على الأقل تصف السرعة من السطح.',TOO_MANY_ROWS:'عدد الصفوف يتجاوز حد هذه الحاسبة: 100 قراءة، و20 طبقة، و16 خيار قياس.',INVALID_LAYER:'نهاية الطبقة يجب أن تكون أعمق من بدايتها.',INVALID_SPEED_BOUNDS:'أقل سرعة يجب ألا تتجاوز أعلى سرعة.',PROFILE_START:'يجب أن تبدأ أول طبقة من عمق 0 m.',PROFILE_GAP_OR_OVERLAP:'توجد فجوة أو تداخل بين الطبقات. يجب أن تبدأ كل طبقة عند نهاية السابقة تمامًا.',DEPTH_OUTSIDE_PROFILE:'هناك عمق خارج تغطية الطبقات. مدّد حدود النموذج الجيولوجي أو صحّح العمق.',INCONSISTENT_MODEL:'لا يوجد نموذج رأسي يحقق القياسات وحدود السرعة وأخطاء الأجهزة المدخلة معًا.',NUMERICAL_RANGE:'تعذّر حسم الحساب العددي. راجع الوحدات والقيم المدخلة.',INVALID_CANDIDATE_ID:'توجد خيارات مكررة أو غير صالحة.'};
+    let text=messages[error.code]||'المدخلات غير صالحة. راجع القيم ثم أعد الحساب.';if(error.field)text+=' الموضع: '+fieldArabic(error.field)+'.';
+    if(error.details&&error.code==='INCONSISTENT_MODEL'){const d=error.details;text+=' يظهر تعارض بين عمقي '+fmt(d.firstDepth)+' و'+fmt(d.secondDepth)+' m.';}
+    $('errorText').textContent=text;$('errorAdvice').textContent=error.code==='INCONSISTENT_MODEL'?'راجع مرجع الزمن، وتصحيح المسار، ووحدات القياس وحدود الخطأ. لا توسّع الحدود لمجرد الحصول على نتيجة مقبولة.':'لم تُحذف أو تُصحّح أي قيمة تلقائيًا.';
+    $('errorBox').hidden=false;$('resultContent').hidden=true;$('staleNotice').hidden=true;$('saveSession').disabled=true;$('printReport').disabled=true;
+    if(error.field&&error.field.startsWith('profile'))$('profileDetails').open=true;
+  }
+  function statusPill(el,text,cls){el.textContent=text;el.className='status-pill '+cls;}
+  function drawChart(result,input){
+    const W=620,H=350,p={l:61,r:22,t:34,b:42},maxZ=result.meta.maxDepth;
+    const maxTime=Math.max(...result.curve.map(x=>x.upper),1)*1.055;
+    const x=t=>p.l+(t/maxTime)*(W-p.l-p.r),y=z=>p.t+(z/maxZ)*(H-p.t-p.b);
+    const points=result.curve.map(r=>`${x(r.lower)},${y(r.depth)}`).concat(result.curve.slice().reverse().map(r=>`${x(r.upper)},${y(r.depth)}`)).join(' ');
+    let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="chartTitle chartDesc"><title id="chartTitle">حدود زمن الوصول مع العمق</title><desc id="chartDesc">النطاق عند عمق ${fmt(input.target)} متر من ${fmt(result.current.lower,4)} إلى ${fmt(result.current.upper,4)} ملّي ثانية. النقاط هي القراءات المدخلة.</desc>`;
+    svg+='<text x="61" y="16" fill="#657b89" font-size="12" font-family="Arial,sans-serif">Time (ms)</text><text x="6" y="325" fill="#657b89" font-size="11" font-family="Arial,sans-serif">Depth (m)</text>';
+    for(let i=0;i<=5;i++){const tx=maxTime*i/5,z=maxZ*i/5;svg+=`<line x1="${x(tx)}" x2="${x(tx)}" y1="${p.t}" y2="${H-p.b}" stroke="#e8eef3"/><text x="${x(tx)}" y="${H-p.b+21}" text-anchor="middle" fill="#6e818f" font-size="11" font-family="Arial,sans-serif">${fmt(tx,0)}</text><line x1="${p.l}" x2="${W-p.r}" y1="${y(z)}" y2="${y(z)}" stroke="#e8eef3"/><text x="${p.l-10}" y="${y(z)+4}" text-anchor="end" fill="#6e818f" font-size="11" font-family="Arial,sans-serif">${fmt(z,0)}</text>`;}
+    svg+=`<polygon points="${points}" fill="#b6dcd8" fill-opacity=".65" stroke="#72b2ab" stroke-width="1.3"/><line x1="${p.l}" x2="${W-p.r}" y1="${y(input.target)}" y2="${y(input.target)}" stroke="#128572" stroke-width="1" stroke-dasharray="5 5"/><line x1="${x(result.current.lower)}" x2="${x(result.current.upper)}" y1="${y(input.target)}" y2="${y(input.target)}" stroke="#0b7d69" stroke-width="7" stroke-linecap="round"><title>نطاق الهدف: ${fmt(result.current.lower,4)}–${fmt(result.current.upper,4)} ms</title></line>`;
+    for(const m of input.measurements){svg+=`<g><title>${fmt(m.depth)} m: ${fmt(m.time)} ± ${fmt(m.error)} ms</title><line x1="${x(Math.max(0,m.time-m.error))}" x2="${x(m.time+m.error)}" y1="${y(m.depth)}" y2="${y(m.depth)}" stroke="#12364b" stroke-width="2.5"/><circle cx="${x(m.time)}" cy="${y(m.depth)}" r="4" fill="#12364b" stroke="white" stroke-width="1.5"/></g>`;}
+    svg+='</svg>';$('profileChart').innerHTML=svg;
+  }
+  function renderResult(result,input){
+    $('errorBox').hidden=true;$('resultContent').hidden=false;
+    const {current}=result,boundary=result.meta.feasibilityStatus!=='feasible';
+    statusPill($('currentStatus'),boundary?'تعذّر حسم الاتساق العددي':current.pass?'تحقق الهدف ضمن النموذج':current.status==='borderline'?'على حد الدقة العددية':'يلزم تقليل الغموض',current.pass?'pass':current.status==='borderline'?'uncertain':'fail');
+    $('targetLabel').textContent=fmt(input.target)+' m';$('lowerTime').textContent=down(current.lower);$('upperTime').textContent=up(current.upper,2);
+    $('currentHalfwidth').textContent='± '+up(current.halfwidth)+' ms';$('goalLabel').textContent='± '+fmt(input.goal,3)+' ms';$('readingCount').textContent=input.measurements.length;
+    const choice=boundary?null:(result.cheapestMeetingGoal||result.best);
+    $('recommendationMetrics').hidden=!choice||current.pass;
+    if(boundary){statusPill($('designStatus'),'الحكم معلّق','uncertain');$('recommendationTitle').textContent='راجع الاتساق العددي للمدخلات';$('recommendationText').textContent='توجد فروق صغيرة قرب حدود الدقة العددية. نعرض القيم للفحص، ونعلّق توصية تحقيق الهدف.';$('choiceExplanation').textContent='لم يُعتمد أي خيار على أنه يحقق الهدف في هذه الحالة.';}
+    else if(current.pass){statusPill($('designStatus'),'الحدود الحالية تحقق الهدف','pass');$('recommendationTitle').textContent='لا يلزم قياس إضافي لهذا الهدف';$('recommendationText').textContent='أقصى خطأ حول منتصف النطاق هو ±'+up(current.halfwidth)+' ms، ويحقق الهدف ±'+fmt(input.goal,3)+' ms ضمن الافتراضات المدخلة.';$('choiceExplanation').textContent=input.measurements.length?'يمكنك دراسة تحسين إضافي في الجدول، أو حفظ النتيجة الحالية دون كلفة قياس جديدة.':'لم تُدخل قراءات؛ تعتمد هذه النتيجة بالكامل على حدود السرعة المفترضة.';}
+    else if(!choice){statusPill($('designStatus'),'لا يوجد خيار قابل للاختيار','neutral');$('recommendationTitle').textContent='أضف خيارًا متاحًا ضمن الميزانية';$('recommendationText').textContent=result.candidates.length?'الخيارات المتاحة تتجاوز الميزانية المدخلة. راجع التكاليف أو الميزانية.':'لم تُفعّل أي موقع قياس. أضف مواقع ممكنة وحدود دقة أجهزتها.';$('choiceExplanation').textContent='لا تُفترض إمكانية الوصول إلى أي عمق غير موجود ضمن قائمتك.';}
+    else{
+      const atThreshold=choice.status==='borderline';
+      statusPill($('designStatus'),choice.pass?'خيار يحقق الهدف':atThreshold?'على عتبة الهدف — الحكم معلّق':'الهدف غير متحقق بهذه الخيارات',choice.pass?'pass':atThreshold?'uncertain':'fail');
+      $('recommendationTitle').textContent=(choice.pass?'الاختيار المقترح: ':atThreshold?'خيار يحتاج مراجعة: ':'أكبر تقليل متاح: ')+'قياس عند '+fmt(choice.depth)+' m';
+      $('recommendationText').textContent=choice.pass?'هذا أرخص قياس فردي متاح من قائمتك تأكد حسابيًا تحقيقه للدقة المطلوبة ضمن الميزانية، باستخدام جهاز حد خطئه ±'+fmt(choice.error,3)+' ms.':atThreshold?'هذا الخيار قريب جدًا من حد الخطأ المطلوب، ضمن تسامح الحساب العددي. لا نصنّفه نجاحًا أو فشلًا محسومًا؛ راجع متطلب الدقة وحدود الجهاز قبل اعتماد القرار.':'لا يحقق أي خيار فردي متاح هدف ±'+fmt(input.goal,3)+' ms ضمن الميزانية. هذا الخيار يعطي أضيق نطاق متبقٍ بين الخيارات الممكنة.';
+      $('nextHalfwidth').textContent='± '+up(choice.halfwidth)+' ms';$('nextCost').textContent=fmt(choice.cost)+' وحدة';$('reduction').textContent=fmt(choice.reductionPct,1)+'%';
+      let explanation='التقييم يوازن دقة الجهاز والمسافة إلى الهدف وحدود السرعة.';
+      if(result.best&&result.best.id!==choice.id)explanation='لأضيق نطاق ممكن ضمن الميزانية: خيار '+fmt(result.best.depth)+' m يعطي ±'+up(result.best.halfwidth)+' ms بكلفة '+fmt(result.best.cost)+' وحدة. اخترنا الأرخص الذي يحقق هدفك.';
+      else{
+        const near=result.candidates.filter(c=>c.affordable).sort((a,b)=>Math.abs(a.depth-input.target)-Math.abs(b.depth-input.target))[0];
+        if(near&&near.id!==choice.id&&near.halfwidth>choice.halfwidth+result.meta.numericalTolerance_ms)explanation='الخيار الأقرب عند '+fmt(near.depth)+' m يترك خطأ ±'+up(near.halfwidth)+' ms بسبب دقته المدخلة. قرب الجهاز وحده لا يكفي للاختيار.';
+      }
+      if(choice.pass&&result.candidates.some(c=>c.affordable&&c.cost<choice.cost&&c.status==='borderline'))explanation+=' يوجد خيار أقل تكلفة على عتبة الدقة؛ الحكم عليه معلّق، ولذلك لم نعدّه خيارًا مؤكدًا.';
+      $('choiceExplanation').textContent=explanation;
+    }
+    const byId=new Map(result.candidates.map(c=>[c.id,c]));
+    $('comparisonRows').innerHTML=input.candidates.map(c=>{
+      const r=byId.get(c.id),selected=choice&&!current.pass&&choice.id===c.id;
+      let label='غير متاح',cls='neutral';if(r){if(!r.affordable)label='خارج الميزانية';else if(boundary||r.status==='borderline'){label='حكم معلّق';cls='uncertain';}else if(r.pass){label='يحقق الهدف';cls='pass';}else{label='لا يحقق الهدف';cls='fail';}}
+      return `<tr class="${selected?'selected':(!r||!r.affordable?'muted-row':'')}"><td><bdi>${fmt(c.depth)}</bdi>${selected?'<small class="mini-label">'+(r.status==='borderline'?'للمراجعة':'المقترح')+'</small>':''}</td><td><bdi>${fmt(c.error,3)}</bdi></td><td><bdi>${fmt(c.cost)}</bdi></td><td><bdi>${r?up(r.halfwidth):'—'}</bdi></td><td><span class="status-pill ${cls}">${label}</span></td></tr>`;
+    }).join('')||'<tr><td colspan="5">لم تُضف خيارات قياس.</td></tr>';
+    $('comparisonNote').textContent='حد الميزانية: '+(input.budget===null?'غير محدد':fmt(input.budget)+' وحدة')+'. «الخطأ المتبقي» نصف عرض نطاق الزمن في أسوأ قراءة مقبلة. حدود النتيجة مقربة للخارج للعرض؛ الحكم يستخدم القيم الكاملة.';
+    drawChart(result,input);
+    $('saveSession').disabled=false;$('printReport').disabled=false;
+  }
+  function calculate(scroll=false){
+    const input=inputFromForm();
+    if(input.candidates.some(c=>['depth','error','cost'].some(k=>!Number.isFinite(c[k])))){showError({code:'INVALID_NUMBER',field:'candidates'});return;}
+    const candidateCount=input.candidates.length;
+    if(candidateCount>16){showError({code:'TOO_MANY_ROWS',field:'candidates'});return;}
+    const t0=performance.now();let result;
+    try{result=EarthQEngine.solve({...input,candidates:input.candidates.filter(c=>c.available)});}catch(e){showError({code:'NUMERICAL_RANGE'});return;}
+    dirty=false;$('results').classList.remove('is-stale');$('staleNotice').hidden=true;lastInput=input;lastResult=result;
+    if(!result.ok){showError(result.error);$('calculateHint').textContent='صحّح المدخلات ثم أعد الحساب.';if(scroll)$('errorBox').scrollIntoView({behavior:'smooth',block:'center'});return;}
+    renderResult(result,input);$('calculateHint').textContent='تم تحديث الحساب · '+fmt(performance.now()-t0,0)+' ms';
+    if(scroll&&window.innerWidth<801)document.querySelector('.current-panel').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function download(name,text,type){const blob=new Blob([text],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);}
+  function exportSession(){
+    if(dirty||!lastResult?.ok)return;
+    const content={schema:'earthq.session.v1',app:'earthQ Checkshot',version:EarthQEngine.version,generatedAt:new Date().toISOString(),dataSource:source,input:lastInput,result:lastResult,assumptions:{model:'1D vertical fixed path',depthUnit:'m',timeUnit:'ms',timeConvention:'one-way',speedUnit:'m/s',datum:'T(0)=0',errorMeaning:'deterministic absolute bounds; not standard deviations',scope:'one additional measurement among listed available candidates',validation:'numerical implementation verification only; no field validation or novelty claim'}};
+    download('earthQ-calculation.json',JSON.stringify(content,null,2),'application/json;charset=utf-8');
+  }
+  $('calculator').addEventListener('submit',e=>{e.preventDefault();$('notice').hidden=true;calculate(true);});
+  $('calculator').addEventListener('input',e=>{markDirty();if(e.target.dataset.field==='available')e.target.closest('.candidate-row').classList.toggle('unavailable',!e.target.checked);});
+  $('calculator').addEventListener('click',e=>{
+    const button=e.target.closest('[data-remove]');if(!button)return;
+    const kind=button.dataset.remove;button.closest('[data-row]').remove();
+    if(kind==='measurement')renderMeasurements(rawRows('measurement',['depth','time','error']));
+    if(kind==='profile')renderProfile(rawRows('profile',['top','bottom','vmin','vmax']));
+    if(kind==='candidate')renderCandidates(rawRows('candidate',['depth','error','cost']));markDirty();
+  });
+  $('addMeasurement').addEventListener('click',()=>{const rows=rawRows('measurement',['depth','time','error']);if(rows.length>=100){notice('الحد الأقصى 100 قراءة.','warning');return;}rows.push({depth:'',time:'',error:''});renderMeasurements(rows);markDirty();$('measurementRows').lastElementChild.querySelector('input').focus();});
+  $('addLayer').addEventListener('click',()=>{const rows=rawRows('profile',['top','bottom','vmin','vmax']);if(rows.length>=20){notice('الحد الأقصى 20 طبقة.','warning');return;}rows.push({top:rows.at(-1)?.bottom||0,bottom:'',vmin:'',vmax:''});renderProfile(rows);markDirty();});
+  $('addCandidate').addEventListener('click',()=>{const rows=rawRows('candidate',['depth','error','cost']);if(rows.length>=16){notice('الحد الأقصى 16 خيارًا.','warning');return;}rows.push({depth:'',error:'',cost:'',available:true});renderCandidates(rows);markDirty();$('candidateRows').lastElementChild.querySelector('input[type=number]').focus();});
+  $('resetExample').addEventListener('click',()=>{setInput(structuredClone(EXAMPLE));source='example';$('dataSource').textContent='مثال تعليمي جاهز';$('sourceDetail').textContent='ابدأ بالنتيجة، ثم جرّب تغيير العمق أو دقة الجهاز.';$('notice').hidden=true;calculate();});
+  $('importCsvButton').addEventListener('click',()=>$('csvFile').click());
+  $('csvFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>1048576)throw Error('الحد الأقصى للملف 1 MB.');const rows=EarthQIO.parseCSV(await file.text());renderMeasurements(rows);source='csv';$('dataSource').textContent='قياسات مستوردة من CSV';$('sourceDetail').textContent='راجع الطبقات والهدف وخيارات القياس لهذا البئر.';markDirty();notice('تم استيراد '+rows.length+' قراءة. راجع حدود السرعة ثم اضغط «احسب وقارن».');}catch(error){notice(error.message,'error');}e.target.value='';});
+  $('downloadCsv').addEventListener('click',()=>download('earthQ-example-measurements.csv','depth_m,time_ms,error_ms\n'+EXAMPLE.measurements.map(m=>[m.depth,m.time,m.error].join(',')).join('\n')+'\n','text/csv;charset=utf-8'));
+  $('saveSession').addEventListener('click',exportSession);
+  $('printReport').addEventListener('click',()=>{if(!dirty&&lastResult?.ok)window.print();});
+  $('openSession').addEventListener('click',()=>$('sessionFile').click());
+  $('sessionFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>1048576)throw Error('الحد الأقصى لملف الحساب 1 MB.');const input=EarthQIO.validateSession(JSON.parse(await file.text()));setInput(input);source='session';$('dataSource').textContent='حساب مستورد';$('sourceDetail').textContent='أُعيد الحساب من المدخلات؛ لم تُعتمد النتائج المخزنة.';calculate();notice('تم فتح المدخلات وإعادة الحساب.');}catch(error){notice(error instanceof SyntaxError?'ملف JSON غير صالح.':error.message,'error');}e.target.value='';});
+  $('copyLink').addEventListener('click',async()=>{const url=location.protocol==='file:'?'https://shaikhamalkawi-ux.github.io/earthq/':location.origin+location.pathname;try{await navigator.clipboard.writeText(url);notice('تم نسخ رابط الأداة. الرابط لا يحتوي على بيانات البئر.');}catch(e){notice('رابط الأداة: '+url);}});
+  $('helpButton').addEventListener('click',()=>$('helpDialog').showModal());$('closeHelp').addEventListener('click',()=>$('helpDialog').close());$('startUsing').addEventListener('click',()=>$('helpDialog').close());$('helpDialog').addEventListener('click',e=>{if(e.target===$('helpDialog')){const r=$('helpDialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('helpDialog').close();}});
+  let profileWasOpen=false;
+  window.addEventListener('beforeprint',()=>{profileWasOpen=$('profileDetails').open;$('profileDetails').open=true;$('printMeta').textContent=$('dataSource').textContent+' · '+new Date().toISOString()+' · earthQ '+EarthQEngine.version;});
+  window.addEventListener('afterprint',()=>{$('profileDetails').open=profileWasOpen;});
+  setInput(structuredClone(EXAMPLE));calculate();
+})();
+</script>
+</body>
+</html>

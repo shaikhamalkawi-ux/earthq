@@ -1,0 +1,366 @@
+{
+  "passed": true,
+  "cases": 89,
+  "failures": [],
+  "scope": "Numeric parsing, CSV units/headers/row limits, JSON schema/units/roundtrip; browser UI is checked separately.",
+  "io_sha256": "718f8b06dbf42fdedd4848d02efd2f6b5c2c4da779725509606de812368ee297",
+  "engine_sha256": "4dfdd4e9b36f7397ed8741ce552fe12639c081ea9454e4e83e8ec96699d295f9",
+  "checks": [
+    {
+      "name": "numeric accepts explicit \"0\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \" 12.5 \"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"+12.5\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \".5\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"12.\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"1e3\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"1E-3\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"١٢٣٫٥\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"۱۲۳٫۵\"",
+      "passed": true
+    },
+    {
+      "name": "numeric accepts explicit \"-1\"",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous ",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous  ",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 1,000",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 1٬000",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 12,5",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 4 ms",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 0x10",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous Infinity",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous NaN",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 1e309",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous 1 2",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous --1",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous null",
+      "passed": true
+    },
+    {
+      "name": "numeric rejects ambiguous undefined",
+      "passed": true
+    },
+    {
+      "name": "CSV plain CSV",
+      "passed": true
+    },
+    {
+      "name": "CSV BOM and CRLF",
+      "passed": true
+    },
+    {
+      "name": "CSV semicolon",
+      "passed": true
+    },
+    {
+      "name": "CSV tab",
+      "passed": true
+    },
+    {
+      "name": "CSV reordered headers",
+      "passed": true
+    },
+    {
+      "name": "CSV quoted fields",
+      "passed": true
+    },
+    {
+      "name": "CSV case and spaces",
+      "passed": true
+    },
+    {
+      "name": "CSV Arabic digits",
+      "passed": true
+    },
+    {
+      "name": "CSV blank lines ignored",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects missing error column",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects wrong time unit",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects wrong depth unit",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects multiple-well schema",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects duplicate header",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects header only",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects empty file",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects empty numerical cell",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects extra cell",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects too few cells",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects negative depth",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects negative time",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects negative error",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects unclosed quote",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects characters after quote",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects decimal comma not guessed",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects formula text not executed",
+      "passed": true
+    },
+    {
+      "name": "CSV accepts exactly 100 rows",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects 101 rows without truncation",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects oversized text",
+      "passed": true
+    },
+    {
+      "name": "JSON roundtrip preserves inputs and unavailable options",
+      "passed": true
+    },
+    {
+      "name": "JSON parser does not mutate source object",
+      "passed": true
+    },
+    {
+      "name": "JSON stored results are ignored and must be recomputed",
+      "passed": true
+    },
+    {
+      "name": "JSON omitted budget maps to unlimited",
+      "passed": true
+    },
+    {
+      "name": "JSON absent availability defaults true",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability \"false\"",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability \"true\"",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability 0",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability 1",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability null",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability {}",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects nonboolean availability []",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory depthUnit",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared depthUnit",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory timeUnit",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared timeUnit",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory speedUnit",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared speedUnit",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory timeConvention",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared timeConvention",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory datum",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared datum",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory model",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared model",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects contradictory errorMeaning",
+      "passed": true
+    },
+    {
+      "name": "JSON requires declared errorMeaning",
+      "passed": true
+    },
+    {
+      "name": "JSON requires assumptions metadata",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects unknown schema version",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects missing input",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects number strings",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects missing measurement value",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects null profile row",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects over 100 readings",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects over 16 candidates",
+      "passed": true
+    },
+    {
+      "name": "JSON rejects over 20 layers",
+      "passed": true
+    },
+    {
+      "name": "JSON structural parsing does not bypass engine physics validation",
+      "passed": true
+    }
+  ]
+}

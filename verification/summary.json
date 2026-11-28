@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "seed": 1142026,
+  "random_scenarios": 60,
+  "engine_sha256": "4dfdd4e9b36f7397ed8741ce552fe12639c081ea9454e4e83e8ec96699d295f9",
+  "structured_scenarios": 7,
+  "valid_scenarios": 67,
+  "invalid_scenarios": 23,
+  "current_scalar_comparisons": 268,
+  "prospective_two_copy_lp_comparisons": 277,
+  "ranking_checks": 67,
+  "curve_endpoint_comparisons": 960,
+  "comparison_tolerance_ms": 2e-07,
+  "max_absolute_error_ms": 2.2737367544323206e-13,
+  "duration_seconds": 2.341211341001326,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scope": "Implementation agreement in a 1D bounded-slowness model; synthetic tests only; not field validation or interval-arithmetic certification.",
+  "errors": []
+}

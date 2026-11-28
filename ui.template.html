@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#12364b">
+  <meta name="description" content="earthQ — حاسبة عربية لحدود زمن الوصول في الآبار، ومقارنة قياس إضافي حسب الدقة والتكلفة، ضمن نموذج رأسي متغير مع العمق.">
+  <meta name="referrer" content="no-referrer">
+  <title>earthQ | هل قياساتك كافية؟</title>
+  <style>/* INLINE_STYLE */</style>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">انتقل إلى الحاسبة</a>
+  <header class="topbar">
+    <div class="brand" aria-label="earthQ، أدوات قياسات الآبار">
+      <svg class="brand-icon" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="13" fill="currentColor"/><path d="M7 23h7l3-9 5 18 5-21 3 12h7" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><strong dir="ltr">earthQ<span> / 114</span></strong><small>أدوات قياسات الآبار</small></div>
+    </div>
+    <nav class="top-actions" aria-label="روابط الأداة">
+      <button class="text-btn" id="helpButton" type="button">دليل الاستخدام</button>
+      <a class="text-link" href="https://github.com/shaikhamalkawi-ux/earthq" target="_blank" rel="noopener noreferrer" dir="ltr">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> حاسبة هندسية تجريبية · نموذج رأسي 1D</p>
+        <h1>هل قياساتك كافية؟</h1>
+        <p class="lead">اعرف حدود زمن الوصول عند عمق محدد، واختر قياسًا إضافيًا يناسب الدقة المطلوبة والميزانية.</p>
+      </div>
+      <div class="privacy-note"><svg width="20" height="23" viewBox="0 0 20 23" aria-hidden="true"><path d="M10 1 2 4v6c0 5 3 8 8 11 5-3 8-6 8-11V4Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m6 11 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>الحسابات على جهازك<small>لا تُرسل بيانات البئر إلى خادم</small></span></div>
+    </section>
+
+    <p class="print-meta" id="printMeta"></p>
+
+    <div class="example-strip">
+      <div><strong id="dataSource">مثال تعليمي جاهز</strong><span id="sourceDetail">ابدأ بالنتيجة، ثم جرّب تغيير العمق أو دقة الجهاز.</span></div>
+      <button type="button" id="resetExample" class="btn small secondary">إعادة المثال</button>
+    </div>
+    <div id="notice" class="notice" role="status" hidden></div>
+
+    <div class="workspace" id="workspace">
+      <section class="inputs-column" aria-label="مدخلات الحساب">
+        <form id="calculator" novalidate>
+          <section class="panel target-panel">
+            <div class="panel-heading"><span class="step">1</span><div><h2>حدّد هدفك</h2><p>الأزمنة أحادية الاتجاه وبالملّي ثانية.</p></div></div>
+            <div class="field-grid">
+              <label>عمق الهدف <span class="unit">m</span><input id="target" name="target" type="number" step="any" min="0" required inputmode="decimal" dir="ltr" value="1100"></label>
+              <label>الخطأ المقبول <span class="unit">± ms</span><input id="goal" name="goal" type="number" step="any" min="0" required inputmode="decimal" dir="ltr" value="3.5"></label>
+            </div>
+            <label class="budget-field">ميزانية القياس الإضافي <span class="unit">وحدة تكلفة</span><input id="budget" name="budget" type="number" step="any" min="0" inputmode="decimal" dir="ltr" value="200" placeholder="اتركها فارغة دون حد للميزانية"></label>
+            <p class="field-hint">التكاليف في المثال افتراضية. استخدم وحدة موحّدة لتكاليفك الفعلية.</p>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading"><span class="step">2</span><div><h2>أدخل قياسات البئر</h2><p>قراءات من بئر واحد، منسوبة إلى <bdi>T(0) = 0</bdi>.</p></div></div>
+            <div class="table-scroll"><table class="input-table measurements-table"><thead><tr><th scope="col">العمق <bdi>m</bdi></th><th scope="col">الزمن <bdi>ms</bdi></th><th scope="col">حد الخطأ <bdi>± ms</bdi></th><th scope="col"><span class="sr-only">حذف</span></th></tr></thead><tbody id="measurementRows"></tbody></table></div>
+            <div class="row-actions"><button type="button" class="text-btn" id="addMeasurement">+ إضافة قراءة</button><button type="button" class="btn small secondary" id="importCsvButton">استيراد CSV</button></div>
+            <input type="file" id="csvFile" accept=".csv,.txt,text/csv" hidden>
+            <details class="inline-help"><summary>تنسيق الملف والوحدات</summary><p>ملف لبئر واحد، بحد أقصى 100 قراءة. الأعمدة المطلوبة:</p><code dir="ltr">depth_m,time_ms,error_ms</code><p>العمق بالمتر، والزمن وحد الخطأ بالملّي ثانية. حوّل الزمن ثنائي الاتجاه إلى أحادي الاتجاه قبل الإدخال، مع تحويل حد الخطأ أيضًا. راجع تصحيح الإزاحة ومرجع الزمن.</p><button type="button" class="text-btn" id="downloadCsv">تنزيل ملف المثال CSV</button></details>
+          </section>
+
+          <section class="panel">
+            <details id="profileDetails">
+              <summary class="section-summary"><span class="step">3</span><span><strong>حدود سرعة الطبقات</strong><small id="profileSummary">سرعات متغيرة مع العمق</small></span><span class="chevron" aria-hidden="true">⌄</span></summary>
+              <div class="detail-body"><p class="field-hint">أدخل حدودًا جيولوجية مبررة. يجب أن تغطي الطبقات الأعماق كلها، دون فجوات أو تداخل.</p><div id="profileRows" class="profile-rows"></div><button type="button" class="text-btn" id="addLayer">+ إضافة طبقة</button><p class="field-hint">السرعة داخل كل طبقة يمكن أن تتغير ضمن الحدود المدخلة. لا يُفرض تدرّج أو نعومة إضافية.</p></div>
+            </details>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading"><span class="step">4</span><div><h2>قارن خيارات القياس التالي</h2><p>كل خيار يمثل قياسًا واحدًا. ألغِ تفعيل المواقع غير المتاحة.</p></div></div>
+            <div id="candidateRows" class="candidate-rows"></div>
+            <button type="button" class="text-btn" id="addCandidate">+ إضافة خيار</button>
+          </section>
+
+          <div class="calculate-bar"><button type="submit" class="btn primary" id="calculateButton">احسب وقارن</button><span id="calculateHint">يمكنك تعديل أي قيمة ثم إعادة الحساب.</span></div>
+        </form>
+      </section>
+
+      <section class="results-column" aria-label="النتائج" id="results">
+        <div id="staleNotice" class="notice warning" hidden>تغيّرت المدخلات. اضغط «احسب وقارن» لتحديث النتائج قبل استخدامها.</div>
+        <div id="errorBox" class="panel error-panel" role="alert" hidden><h2>تعذّر حساب نتيجة موثوقة</h2><p id="errorText"></p><p class="field-hint" id="errorAdvice"></p></div>
+        <div id="resultContent">
+          <section class="panel current-panel">
+            <div class="result-heading"><p class="eyebrow">القياسات الحالية</p><span id="currentStatus" class="status-pill neutral">جارٍ الحساب</span></div>
+            <h2 class="result-title">نطاق زمن الوصول عند <bdi id="targetLabel">1100 m</bdi></h2>
+            <div class="time-range" dir="ltr"><span id="lowerTime">—</span><span class="range-dash">–</span><span id="upperTime">—</span><small>ms</small></div>
+            <p class="range-caption">نطاق تسمح به القياسات والافتراضات المدخلة. الحدّان مقرّبان للخارج للعرض.</p>
+            <div class="metric-grid"><div><span>أقصى خطأ حول المنتصف</span><strong dir="ltr" id="currentHalfwidth">—</strong></div><div><span>الهدف المطلوب</span><strong dir="ltr" id="goalLabel">± 3.5 ms</strong></div><div><span>قراءات مستخدمة</span><strong id="readingCount">3</strong></div></div>
+            <div class="scope-note">نتيجة مشروطة بصحة حدود السرعة وأخطاء القياس؛ لا تمثل احتمال ثقة إحصائيًا أو تحققًا ميدانيًا.</div>
+            <a class="mobile-edit" href="#calculator">تعديل مدخلات الحساب</a>
+          </section>
+
+          <section class="panel chart-panel">
+            <div class="chart-heading"><h2>كيف يتغيّر الغموض مع العمق؟</h2><div class="legend"><span><i class="swatch band"></i>النطاق المسموح</span><span><i class="swatch observation"></i>القياسات</span></div></div>
+            <div id="profileChart" class="chart-wrap" role="img" aria-label="رسم حدود زمن الوصول مع العمق"></div>
+            <p class="chart-caption">الشريط الأخضر عند عمق الهدف. ازدياد عرض النطاق يعني غموضًا أكبر في الزمن.</p>
+          </section>
+
+          <section class="panel recommendation-panel" id="recommendationPanel">
+            <div class="result-heading"><p class="eyebrow">قرار القياس الإضافي</p><span class="status-pill neutral" id="designStatus"></span></div>
+            <h2 id="recommendationTitle">جارٍ مقارنة الخيارات</h2>
+            <p id="recommendationText" class="recommendation-copy"></p>
+            <div class="recommendation-metrics" id="recommendationMetrics"><div><span>الخطأ بعد القياس، في أسوأ حالة</span><strong id="nextHalfwidth" dir="ltr">—</strong></div><div><span>التكلفة</span><strong id="nextCost">—</strong></div><div><span>انخفاض الغموض</span><strong id="reduction" dir="ltr">—</strong></div></div>
+            <p id="choiceExplanation" class="choice-note"></p>
+            <div class="forecast-note">القراءة الجديدة لم تُؤخذ بعد. نحسب أكبر غموض يمكن أن يبقى بعد أي قراءة متوافقة مع النموذج وحد خطأ الجهاز.</div>
+          </section>
+
+          <section class="panel comparisons-panel">
+            <h2>مقارنة جميع الخيارات</h2><p class="field-hint">الاختيار الأقل تكلفة لتحقيق الهدف، من قائمة القياسات الفردية المتاحة.</p>
+            <div class="table-scroll"><table class="comparison-table"><thead><tr><th scope="col">العمق <bdi>m</bdi></th><th scope="col">دقة الجهاز<br><bdi>± ms</bdi></th><th scope="col">التكلفة</th><th scope="col">الخطأ المتبقي<br><bdi>± ms</bdi></th><th scope="col">النتيجة</th></tr></thead><tbody id="comparisonRows"></tbody></table></div>
+            <p class="field-hint" id="comparisonNote"></p>
+          </section>
+
+          <section class="panel export-panel"><div><h2>احتفظ بالنتيجة</h2><p>الملف يحفظ المدخلات والافتراضات والنتائج معًا.</p></div><div class="export-actions"><button class="btn secondary" type="button" id="saveSession">حفظ الحساب JSON</button><button class="btn secondary" type="button" id="printReport">طباعة / PDF</button></div><div class="session-actions"><button type="button" class="text-btn" id="openSession">فتح حساب محفوظ</button><button type="button" class="text-btn" id="copyLink">نسخ رابط الأداة</button></div><input type="file" id="sessionFile" accept=".json,application/json" hidden></section>
+        </div>
+      </section>
+    </div>
+
+    <section class="assumptions panel" id="assumptions">
+      <h2>متى يصح استخدام هذه الحاسبة؟</h2>
+      <div class="assumption-grid"><div><h3>بئر واحد ومسار رأسي</h3><p>تُحسب الأزمنة بتكامل البطء مع العمق، مع سطح مرجعي ثابت <bdi>T(0)=0</bdi>. أدخل قياسات مصححة إلى هذا المسار والمرجع.</p></div><div><h3>حدود صريحة، لا نسب ثقة</h3><p>حد الخطأ يعني أن الخطأ الحقيقي لا يتجاوز القيمة المدخلة. يجب أن تشمل الحدود جميع مصادر الخطأ التي تريد تغطيتها.</p></div><div><h3>قرار محدد النطاق</h3><p>المقارنة تخص إضافة قياس واحد من قائمتك. لا تحل تصميم عدة أجهزة معًا، ولا الانتشار ثنائي أو ثلاثي الأبعاد أو تغيّر المسارات.</p></div></div>
+      <details class="inline-help"><summary>الطريقة الحسابية وحالة البحث</summary><p>تُحوّل حدود السرعة والقياس إلى قيود فروق على أزمنة الأعماق، وتُحسب الحدود بواسطة أقصر المسارات. هذه طريقة معروفة؛ لا تدّعي الواجهة أصالة رياضية جديدة. الحساب العددي يستخدم دقة الأعداد العشرية العائمة، وليس برهانًا حسابيًا بفواصل موجّهة.</p><p>هذه الحاسبة تطبيق ضيق للنموذج الرأسي. لا تمنح اعتمادًا ميدانيًا لنتائج earthQ ثنائية الأبعاد؛ انتقال الضمانات إلى نماذج فيزيائية أوسع ما يزال يحتاج إلى إثبات مستقل.</p><p>لا تُنمذج العلاقات المشتركة بين أخطاء الأجهزة صراحةً. نتائج الرسم حدود نقطية؛ حدّان عند عمقين مختلفين لا يلزم أن يتحققا في النموذج الجيولوجي نفسه.</p><p><a href="https://github.com/shaikhamalkawi-ux/earthq/blob/main/METHOD.md" target="_blank" rel="noopener noreferrer">اقرأ الصياغة الرياضية والاشتقاق</a> · <a href="https://github.com/shaikhamalkawi-ux/earthq/tree/main/verification" target="_blank" rel="noopener noreferrer">اطّلع على التحقق العددي المستقل</a></p></details>
+    </section>
+  </main>
+
+  <footer><span><bdi>earthQ</bdi> · حاسبة قياسات الآبار · نسخة الويب 1.0</span><span>مثال تعليمي قابل للتعديل — الاستخدام الهندسي مرتبط بصحة المدخلات.</span></footer>
+
+  <dialog id="helpDialog" aria-labelledby="helpTitle"><div class="dialog-header"><h2 id="helpTitle">ابدأ في دقيقة</h2><button type="button" class="icon-btn" id="closeHelp" aria-label="إغلاق دليل الاستخدام">×</button></div><ol class="help-steps"><li><strong>اقرأ المثال الجاهز.</strong><p>الهدف عند عمق 1100 m، والخطأ المقبول ±3.5 ms. جميع الأرقام والتكاليف في المثال تعليمية.</p></li><li><strong>عدّل المدخلات لتناسب البئر.</strong><p>أدخل قراءاتك وحدود سرعة الطبقات، ثم مواقع القياس الممكنة ودقة أجهزتها وتكاليفها.</p></li><li><strong>اضغط «احسب وقارن».</strong><p>سترى نطاق الزمن الحالي، وهل يكفي للهدف، وأرخص خيار من قائمتك يحقق الدقة ضمن الميزانية إن وُجد.</p></li></ol><div class="scope-note">«±» هو حد خطأ مفترض. لا تدخل الانحراف المعياري أو نسبة 95% باعتبارهما حدًا أقصى دون مبرر مناسب.</div><button class="btn primary" type="button" id="startUsing">العودة إلى الحاسبة</button></dialog>
+  <noscript><div class="notice error">تحتاج الحاسبة إلى JavaScript. فعّله في المتصفح لإجراء الحسابات.</div></noscript>
+  <script>/* INLINE_ENGINE */</script>
+  <script>/* INLINE_IO */</script>
+  <script>/* INLINE_APP */</script>
+</body>
+</html>
