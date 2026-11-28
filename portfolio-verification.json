@@ -1,0 +1,250 @@
+{
+  "qa": {
+    "cases": 128,
+    "oraclePlans": 8192,
+    "edgeChecks": 7,
+    "example": {
+      "ok": true,
+      "status": "PLAN",
+      "budget": 7,
+      "cost": 7,
+      "minimumCost": 7,
+      "excess": "0.000",
+      "exactExcess": "0/1",
+      "wells": [
+        {
+          "name": "A",
+          "cost": 7,
+          "minimumCost": 7,
+          "required": 2,
+          "retained": 2,
+          "selected": [
+            {
+              "id": 1,
+              "depth": "20",
+              "error": "0.5",
+              "cost": 3
+            },
+            {
+              "id": 2,
+              "depth": "80",
+              "error": "0.5",
+              "cost": 4
+            }
+          ],
+          "targets": [
+            {
+              "id": 1,
+              "depth": "20",
+              "goal": "2",
+              "before": "5.000",
+              "after": "0.500",
+              "exactAfter": "1/2",
+              "all": "0.500",
+              "meets": true,
+              "possible": true,
+              "lower": "10.000",
+              "upper": "20.000"
+            },
+            {
+              "id": 2,
+              "depth": "80",
+              "goal": "2",
+              "before": "5.000",
+              "after": "0.500",
+              "exactAfter": "1/2",
+              "all": "0.500",
+              "meets": true,
+              "possible": true,
+              "lower": "55.000",
+              "upper": "65.000"
+            }
+          ]
+        }
+      ],
+      "method": "exact rational input arithmetic; independent-well additive costs; vertical fixed paths"
+    }
+  },
+  "demo": {
+    "ok": true,
+    "status": "PLAN",
+    "budget": 280,
+    "cost": 260,
+    "minimumCost": 260,
+    "excess": "0.000",
+    "exactExcess": "0/1",
+    "wells": [
+      {
+        "name": "البئر A",
+        "cost": 225,
+        "minimumCost": 225,
+        "required": 2,
+        "retained": 2,
+        "selected": [
+          {
+            "id": 1,
+            "depth": "580",
+            "error": "0.7",
+            "cost": 65
+          },
+          {
+            "id": 4,
+            "depth": "1050",
+            "error": "0.75",
+            "cost": 160
+          }
+        ],
+        "targets": [
+          {
+            "id": 1,
+            "depth": "600",
+            "goal": "2",
+            "before": "11.741",
+            "after": "1.675",
+            "exactAfter": "1289/770",
+            "all": "1.000",
+            "meets": true,
+            "possible": true,
+            "lower": "269.428",
+            "upper": "292.910"
+          },
+          {
+            "id": 2,
+            "depth": "1100",
+            "goal": "3.5",
+            "before": "11.050",
+            "after": "3.013",
+            "exactAfter": "2663/884",
+            "all": "3.013",
+            "meets": true,
+            "possible": true,
+            "lower": "456.823",
+            "upper": "478.924"
+          }
+        ]
+      },
+      {
+        "name": "البئر B",
+        "cost": 35,
+        "minimumCost": 35,
+        "required": 1,
+        "retained": 1,
+        "selected": [
+          {
+            "id": 1,
+            "depth": "400",
+            "error": "1",
+            "cost": 35
+          }
+        ],
+        "targets": [
+          {
+            "id": 1,
+            "depth": "400",
+            "goal": "2",
+            "before": "20.000",
+            "after": "1.000",
+            "exactAfter": "1/1",
+            "all": "1.000",
+            "meets": true,
+            "possible": true,
+            "lower": "160.000",
+            "upper": "200.000"
+          }
+        ]
+      }
+    ],
+    "method": "exact rational input arithmetic; independent-well additive costs; vertical fixed paths"
+  },
+  "lowBudget": {
+    "ok": true,
+    "status": "BUDGET_INSUFFICIENT",
+    "budget": 250,
+    "cost": 220,
+    "minimumCost": 260,
+    "excess": "0.500",
+    "exactExcess": "1/2",
+    "wells": [
+      {
+        "name": "البئر A",
+        "cost": 185,
+        "minimumCost": 225,
+        "required": 2,
+        "retained": 2,
+        "selected": [
+          {
+            "id": 1,
+            "depth": "580",
+            "error": "0.7",
+            "cost": 65
+          },
+          {
+            "id": 5,
+            "depth": "1100",
+            "error": "4",
+            "cost": 120
+          }
+        ],
+        "targets": [
+          {
+            "id": 1,
+            "depth": "600",
+            "goal": "2",
+            "before": "11.741",
+            "after": "1.675",
+            "exactAfter": "1289/770",
+            "all": "1.000",
+            "meets": true,
+            "possible": true,
+            "lower": "269.428",
+            "upper": "292.910"
+          },
+          {
+            "id": 2,
+            "depth": "1100",
+            "goal": "3.5",
+            "before": "11.050",
+            "after": "4.000",
+            "exactAfter": "4/1",
+            "all": "3.013",
+            "meets": false,
+            "possible": true,
+            "lower": "456.823",
+            "upper": "478.924"
+          }
+        ]
+      },
+      {
+        "name": "البئر B",
+        "cost": 35,
+        "minimumCost": 35,
+        "required": 1,
+        "retained": 1,
+        "selected": [
+          {
+            "id": 1,
+            "depth": "400",
+            "error": "1",
+            "cost": 35
+          }
+        ],
+        "targets": [
+          {
+            "id": 1,
+            "depth": "400",
+            "goal": "2",
+            "before": "20.000",
+            "after": "1.000",
+            "exactAfter": "1/1",
+            "all": "1.000",
+            "meets": true,
+            "possible": true,
+            "lower": "160.000",
+            "upper": "200.000"
+          }
+        ]
+      }
+    ],
+    "method": "exact rational input arithmetic; independent-well additive costs; vertical fixed paths"
+  }
+}
