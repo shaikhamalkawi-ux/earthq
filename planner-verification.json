@@ -1,0 +1,39 @@
+{
+  "scenarios": 161,
+  "comparisons": 11024,
+  "optChecks": 161,
+  "invalid": 9,
+  "statusChecks": 3,
+  "maxError": 4.973799150320701e-14,
+  "example": {
+    "status": "PLAN",
+    "before": [
+      11.740259740259717,
+      11.049773755656105
+    ],
+    "after": [
+      1.674025974025974,
+      3.012443438914026
+    ],
+    "selected": [
+      {
+        "id": 1,
+        "depth": 580,
+        "error": 0.7,
+        "cost": 65,
+        "available": true
+      },
+      {
+        "id": 4,
+        "depth": 1050,
+        "error": 0.75,
+        "cost": 160,
+        "available": true
+      }
+    ],
+    "cost": 225,
+    "all": 64,
+    "affordable": 16,
+    "lowBudgetStatus": "BUDGET_INSUFFICIENT"
+  }
+}

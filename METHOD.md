@@ -189,3 +189,7 @@ The numerical engine does not store or transmit readings. Storage and
 export behavior belongs to the interface. This method file concerns the
 browser calculator only; the project's separate two-dimensional research
 benchmarks and unresolved physical-transfer questions remain separate.
+
+
+## Multi-target extension
+See [PLANNER_METHOD.md](PLANNER_METHOD.md) for a separate nonadaptive multi-measurement planner. The one-measurement interface and its engine are unchanged.

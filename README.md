@@ -93,3 +93,8 @@ python tests/verify_boundaries.py
 يُنشَر `index.html` من جذر فرع `main` باستخدام **Settings → Pages → Deploy from a branch → main → /(root)**. يوجد `.nojekyll` لتعطيل معالجة Jekyll. تحديث الملف على الفرع يعيد نشر الصفحة. [تعليمات GitHub الرسمية](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 نسخة الويب: 1.0.0 — 2026-11-28.
+
+
+## تخطيط عدة أهداف (نسخة 1.1)
+
+[افتح مخطط القياسات متعدد الأهداف](https://shaikhamalkawi-ux.github.io/earthq/planner.html). يدعم 12 هدفًا و16 خيارًا، ويبحث جميع المجموعات بتكلفة جمعيّة، مع تمييز عدم كفاية الميزانية من عدم كفاية المواقع. المثال تعليمي. [الطريقة والحدود](PLANNER_METHOD.md).
