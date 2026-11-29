@@ -1,0 +1,74 @@
+{
+  "cases": 220,
+  "subsets": 13124,
+  "checks": 1000,
+  "gateChecks": 5,
+  "example": {
+    "ok": true,
+    "status": "HOLD_CONFLICT",
+    "metadataMissing": [
+      "source",
+      "clock",
+      "column",
+      "depthReference",
+      "boundEvidence",
+      "identityEvidence"
+    ],
+    "datum": "free",
+    "n": 2,
+    "maxCompatible": 1,
+    "minReview": 1,
+    "k": 1,
+    "feasible": true,
+    "labels": [
+      {
+        "id": "A",
+        "label": "optional",
+        "include": 1,
+        "exclude": 1
+      },
+      {
+        "id": "B",
+        "label": "optional",
+        "include": 1,
+        "exclude": 1
+      }
+    ],
+    "singleWitness": [
+      "A"
+    ],
+    "singleHalf": "1.000",
+    "singleHalfExact": "1/1",
+    "half": "11.000",
+    "halfExact": "11/1",
+    "components": [
+      {
+        "lower": "49.000",
+        "upper": "51.000",
+        "exactLower": "49/1",
+        "exactUpper": "51/1",
+        "lowerWitness": [
+          "A"
+        ],
+        "upperWitness": [
+          "A"
+        ]
+      },
+      {
+        "lower": "69.000",
+        "upper": "71.000",
+        "exactLower": "69/1",
+        "exactUpper": "71/1",
+        "lowerWitness": [
+          "B"
+        ],
+        "upperWitness": [
+          "B"
+        ]
+      }
+    ],
+    "meets": false,
+    "mayPlan": false,
+    "method": "Exact conditional review diagnostic, not independent physical admission; no automated deletion or planner transfer"
+  }
+}

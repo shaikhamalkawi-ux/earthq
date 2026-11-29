@@ -102,3 +102,7 @@ python tests/verify_boundaries.py
 ## Portfolio 2.0 — عدة آبار
 
 [افتح أداة الميزانية المشتركة](https://shaikhamalkawi-ux.github.io/earthq/portfolio.html). حساب كسري دقيق للمدخلات العشرية، أهداف بدقات مختلفة، تخفيض المسألة إلى تغطية فترات، أقل تكلفة أو أقل تجاوز أقصى للهدف. حدود النموذج الرأسي مستمرة؛ [المنهج](PORTFOLIO_METHOD.md). مثال تعليمي فقط.
+
+## Admission 1.0 — مراجعة توافق القياسات
+
+[افتح أداة التدقيق](https://shaikhamalkawi-ux.github.io/earthq/admission.html). فحص مشروط لمجموعات القراءات المتوافقة، ونطاق الهدف عبر كل المجموعات الممكنة. لا حذف ولا قبول ميداني تلقائي، لا نقل مباشر للتخطيط. [المنهج](ADMISSION_METHOD.md).
