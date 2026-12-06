@@ -1,3 +1,9 @@
+## Interactive research application (R20)
+
+**[Open the English checkshot decision planner](https://shaikhamalkawi-ux.github.io/earthq/publication/R20/)** — a one-click synthetic worked example, editable nominal-grid inputs, conditional precision/discrimination certificates, HOLD/REVIEW states and JSON export. See [application source and tests](publication/R20/README.md) and [pinned R19 research code, data-source links and extended notes](https://github.com/shaikhamalkawi-ux/earthq/tree/d362530b491b42946c45f7360b499fcb91de95bd/publication/R19). Research use only; no physical admission or field stopping authorization.
+
+---
+
 ## Research publication companion (R19)
 
 [Checkshot decision certificates — research code, source links, synthetic data and extended notes](publication/R19/README.md). This is a screened companion to the manuscript under author review; not a complete empirical data release. Earlier tools and their documentation remain below.

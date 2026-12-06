@@ -1,0 +1,48 @@
+[
+  {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "demo": {
+      "selected": {
+        "additionalDepthsM": [
+          "200"
+        ],
+        "G": 1,
+        "W_ms": "2.8"
+      },
+      "maximumG": 1,
+      "minimumWidthAtRequiredG_ms": "2.8"
+    },
+    "budget_hold": true,
+    "all_pass_review": true,
+    "heldout_check": true,
+    "export": true,
+    "page_errors": [],
+    "external_requests": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "demo": {
+      "selected": {
+        "additionalDepthsM": [
+          "200"
+        ],
+        "G": 1,
+        "W_ms": "2.8"
+      },
+      "maximumG": 1,
+      "minimumWidthAtRequiredG_ms": "2.8"
+    },
+    "budget_hold": true,
+    "all_pass_review": true,
+    "heldout_check": true,
+    "export": true,
+    "page_errors": [],
+    "external_requests": []
+  }
+]
