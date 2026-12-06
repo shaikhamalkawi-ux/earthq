@@ -1,3 +1,9 @@
+## Current research application — R23
+
+**[Open the checkshot decision studio](https://shaikhamalkawi-ux.github.io/earthq/publication/R23/)** — the current English HTML/JavaScript application with a one-click worked example, editable nominal grid, depth/time and uncertainty plots, fixed-design and allowance sensitivity, pass witnesses, protected-anchor hypothetical review, and exact JSON/CSV export. No calculation server or Python runtime required. [Application documentation and tests](publication/R23/README.md). [Pinned research archive](https://github.com/shaikhamalkawi-ux/earthq/tree/d362530b491b42946c45f7360b499fcb91de95bd/publication/R19) and [extended supplementary controls](https://github.com/shaikhamalkawi-ux/earthq/tree/ca30bf2da30f356fbd8cfaa5ec093f4cc795d047/publication/R22). Research use only; no calibrated physical accuracy or permission to stop field acquisition. The earlier R20 example is retained unchanged.
+
+---
+
 ## R22 unified-supplement research companion
 
 [Extended aggregate controls, five relocated tables and software verification notes](publication/R22/README.md). The journal manuscript now has one supplementary PDF. **[Open the public HTML/JavaScript application](https://shaikhamalkawi-ux.github.io/earthq/publication/R20/)**; Python is retained for scientific reference and reproduction. The pinned R19 research archive and R20 app remain unchanged. No new field-data release or empirical findings.

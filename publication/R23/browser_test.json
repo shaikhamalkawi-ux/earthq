@@ -1,0 +1,59 @@
+[
+  {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "demo_four_designs": "PASS",
+    "recorded_intervals_and_deficits": "PASS",
+    "charts_and_no_horizontal_overflow": "PASS",
+    "json_csv_exports": "PASS",
+    "allowance_sensitivity": "PASS",
+    "budget_and_site_hold": "PASS",
+    "closed_boundary": "PASS",
+    "all_pass_review": "PASS",
+    "custom_gate_and_zero_width": "PASS",
+    "page_errors": [],
+    "external_requests": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "demo_four_designs": "PASS",
+    "recorded_intervals_and_deficits": "PASS",
+    "charts_and_no_horizontal_overflow": "PASS",
+    "json_csv_exports": "PASS",
+    "allowance_sensitivity": "PASS",
+    "budget_and_site_hold": "PASS",
+    "closed_boundary": "PASS",
+    "all_pass_review": "PASS",
+    "custom_gate_and_zero_width": "PASS",
+    "page_errors": [],
+    "external_requests": []
+  },
+  {
+    "viewport": [
+      768,
+      1000
+    ],
+    "demo_four_designs": "PASS",
+    "recorded_intervals_and_deficits": "PASS",
+    "charts_and_no_horizontal_overflow": "PASS",
+    "json_csv_exports": "PASS",
+    "allowance_sensitivity": "PASS",
+    "budget_and_site_hold": "PASS",
+    "closed_boundary": "PASS",
+    "all_pass_review": "PASS",
+    "custom_gate_and_zero_width": "PASS",
+    "page_errors": [],
+    "external_requests": []
+  },
+  {
+    "random_synthetic_catalogues": 100,
+    "exact_python_design_checks": 680,
+    "protected_anchor_review_cap_checks": 277,
+    "pass_witness_consistency_checks": 241
+  }
+]
