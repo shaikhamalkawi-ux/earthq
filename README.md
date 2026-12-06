@@ -1,3 +1,9 @@
+## R22 unified-supplement research companion
+
+[Extended aggregate controls, five relocated tables and software verification notes](publication/R22/README.md). The journal manuscript now has one supplementary PDF. **[Open the public HTML/JavaScript application](https://shaikhamalkawi-ux.github.io/earthq/publication/R20/)**; Python is retained for scientific reference and reproduction. The pinned R19 research archive and R20 app remain unchanged. No new field-data release or empirical findings.
+
+---
+
 ## Interactive research application (R20)
 
 **[Open the English checkshot decision planner](https://shaikhamalkawi-ux.github.io/earthq/publication/R20/)** — a one-click synthetic worked example, editable nominal-grid inputs, conditional precision/discrimination certificates, HOLD/REVIEW states and JSON export. See [application source and tests](publication/R20/README.md) and [pinned R19 research code, data-source links and extended notes](https://github.com/shaikhamalkawi-ux/earthq/tree/d362530b491b42946c45f7360b499fcb91de95bd/publication/R19). Research use only; no physical admission or field stopping authorization.
