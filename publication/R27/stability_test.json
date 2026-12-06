@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "browser_workflows": [
+    {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "boundary_export_invalidation_rejection": "PASS",
+      "page_errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": [
+        768,
+        1000
+      ],
+      "boundary_export_invalidation_rejection": "PASS",
+      "page_errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "boundary_export_invalidation_rejection": "PASS",
+      "page_errors": [],
+      "external_requests": []
+    }
+  ],
+  "new_exact_checks": {
+    "exact_pass_box_and_boundary_checks": 3448,
+    "exact_box_and_target_checks": 1178,
+    "random_boundary_neighbourhood_checks": 185
+  },
+  "archived_guard_replay": {
+    "retro_rows": 435,
+    "retro_stable": 412,
+    "frozen_rows": 435,
+    "frozen_stable": 423
+  },
+  "scope": "Numerical and UI checks against adjacent-chain graphs, corner enumeration and R26 exact reference. No new solver run, new physical calibration or usability study."
+}

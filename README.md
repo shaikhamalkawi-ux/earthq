@@ -1,3 +1,9 @@
+## Current application — R27 decision stability
+
+**[Open the updated HTML/JavaScript checkshot decision studio](https://shaikhamalkawi-ux.github.io/earthq/publication/R27/)**. Run the worked example; then compare the declared 1 ms perturbation box with the optional 3 ms example. The new exact diagnostic computes always/possibly compatible named sets, open/closed stability thresholds, directed witnesses and outer target projections. Stable rejection remains REVIEW. The original planning core is unchanged. [Source and verification](publication/R27/README.md). The R26 synthetic mesh study remains available below; the guard is not a calibrated or continuum-error bound. The prior R23 app remains accessible.
+
+---
+
 ## Finite-mesh decision stability — research companion R26
 
 [Replay from archived synthetic seismic arrivals and frozen predictions](publication/R26/README.md). The compact companion includes the original ttcrpy/Devito scripts, 180 synthetic arrival values, exact decision-stability code, numerical-gate records and a reproducible decision replay. It does not establish a continuum-error enclosure or field validation. **[Open the current HTML/JavaScript application](https://shaikhamalkawi-ux.github.io/earthq/publication/R23/)**; its scope remains the nominal-grid planner.
