@@ -1,0 +1,21 @@
+test_cycle (test_graph_reference.TestGraph.test_cycle) ... ok
+test_nested_targets (test_graph_reference.TestGraph.test_nested_targets) ... ok
+test_review (test_graph_reference.TestGraph.test_review) ... ok
+test_target_single (test_graph_reference.TestGraph.test_target_single) ... ok
+test_adaptivity_example (test_reference.TestReference.test_adaptivity_example) ... ok
+test_closed_tie (test_reference.TestReference.test_closed_tie) ... ok
+test_duplicate_labels (test_reference.TestReference.test_duplicate_labels) ... ok
+test_incompatible (test_reference.TestReference.test_incompatible) ... ok
+test_no_survivor (test_reference.TestReference.test_no_survivor) ... ok
+test_precision (test_reference.TestReference.test_precision) ... ok
+test_subset_oracle (test_reference.TestReference.test_subset_oracle) ... ok
+test_bad_hash (test_retrieval.TestRetrieval.test_bad_hash) ... ok
+test_budget (test_retrieval.TestRetrieval.test_budget) ... ok
+test_duplicate (test_retrieval.TestRetrieval.test_duplicate) ... ok
+test_range_exact_and_existing (test_retrieval.TestRetrieval.test_range_exact_and_existing) ... ok
+test_refuse_full_archive (test_retrieval.TestRetrieval.test_refuse_full_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 5.626s
+
+OK

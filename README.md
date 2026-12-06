@@ -1,3 +1,9 @@
+## Research publication companion (R19)
+
+[Checkshot decision certificates — research code, source links, synthetic data and extended notes](publication/R19/README.md). This is a screened companion to the manuscript under author review; not a complete empirical data release. Earlier tools and their documentation remain below.
+
+---
+
 # earthQ — حاسبة قياسات الآبار
 
 **افتح الأداة مباشرة:** [shaikhamalkawi-ux.github.io/earthq](https://shaikhamalkawi-ux.github.io/earthq/)

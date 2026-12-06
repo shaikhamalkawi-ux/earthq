@@ -1,0 +1,9 @@
+# Historical empirical scripts (code only)
+
+Nine original Python scripts and the R38 waveform protocol are provided byte-for-byte. These are author-developed analysis code, **not a self-contained empirical replay**. The private original source and output archives, station-level frozen profiles, transfer ledgers, raw waveform archives and expected-results byte files are not distributed here. Paths such as `/mnt/data` are preserved to document the historic environment, not a request to access private files. Use only lawfully obtained input copies.
+
+- R37 primary/provisional `prepare.py` scripts require the original named outer acquisition ZIPs; the `run.py` scripts require the corresponding `source_hashes.csv`, `locked_profiles.csv`, and archived inputs. They enforce source hashes and compare to frozen station coordinates. They are not substitutes for the complete private R37 bundle. The R37 `evidence/run.py` is deliberately withheld because it embeds frozen source-derived numeric vectors.
+- R38 waveform `run.py`, `segy_reader.py`, `summarize.py`, `independent_check.py`, `verify.py` and `PROTOCOL.md` document the original two-hole waveform audit. The original input ZIPs, E1 metadata hash ledger, and expected results are not included. `verify.py` requires the entire original private release and its original manifest; do not treat a missing-dependency failure as a numerical result.
+- The recorded crosswalk constants are method assumptions/identity controls described in the paper, not new calibration values. The original scripts use NumPy and SciPy; exact historical environments remain documented in the private archive.
+
+`CODE_PROVENANCE.csv` records the original byte hashes. Syntax is checked for this repository update. The archived empirical results are not rerun for this update. No blanket third-party permission or new open-source licence is asserted.

@@ -1,0 +1,101 @@
+[
+  {
+    "well": "1247B",
+    "doi": "10.5281/zenodo.3948729",
+    "license": "cc-zero",
+    "archive": "204-1247B_logging_data.zip",
+    "size": 189140687,
+    "checksum": "md5:c2cc04c6011a29c222a76dece8d5833a",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "1250F",
+    "doi": "10.5281/zenodo.3948741",
+    "license": "cc-zero",
+    "archive": "204-1250F_logging_data.zip",
+    "size": 333687501,
+    "checksum": "md5:901c0c2458cbb9cca746f69384c46909",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "1265A",
+    "doi": "10.5281/zenodo.3948772",
+    "license": "cc-zero",
+    "archive": "208-1265A_logging_data.zip",
+    "size": 167457613,
+    "checksum": "md5:e923f6b74b964f689c7203050c15085b",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1337A",
+    "doi": "10.5281/zenodo.3939547",
+    "license": "cc-zero",
+    "archive": "321-U1337A_logging_data.zip",
+    "size": 405937525,
+    "checksum": "md5:a1b15d3dddcdf1c242e0a1cd741a3e82",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1437D",
+    "doi": "10.5281/zenodo.5669066",
+    "license": "cc-zero",
+    "archive": "350-U1437D_logging_data.zip",
+    "size": 1527269188,
+    "checksum": "md5:936472248a0dae459edb621f7306065a",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1462C",
+    "doi": "10.5281/zenodo.5592840",
+    "license": "cc-zero",
+    "archive": "356-U1462C_logging_data.zip",
+    "size": 763510646,
+    "checksum": "md5:9639b51d68f3c491b158d93da4aa7b45",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1467E",
+    "doi": "10.5281/zenodo.5018857",
+    "license": "cc-zero",
+    "archive": "359-U1467E_logging_data.zip",
+    "size": 1407023556,
+    "checksum": "md5:7307226cac360ce048e102fd5fb7aa70",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "1244E",
+    "doi": "10.5281/zenodo.3948719",
+    "license": "cc-zero",
+    "archive": "204-1244E_logging_data.zip",
+    "size": 378919278,
+    "checksum": "md5:ccd2384c5640023a881ed4d3f22b4e49",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1338B",
+    "doi": "10.5281/zenodo.3939549",
+    "license": "cc-zero",
+    "archive": "321-U1338B_logging_data.zip",
+    "size": 451089393,
+    "checksum": "md5:584b72fb91dbf5c234aaec060f8b5727",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1386C",
+    "doi": "10.5281/zenodo.3939597",
+    "license": "cc-zero",
+    "archive": "339-U1386C_logging_data.zip",
+    "size": 803785357,
+    "checksum": "md5:890a702bc7f3fa20db6c19f4d321eb7c",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  },
+  {
+    "well": "U1387C",
+    "doi": "10.5281/zenodo.3939599",
+    "license": "cc-zero",
+    "archive": "339-U1387C_logging_data.zip",
+    "size": 520210117,
+    "checksum": "md5:3e46d73ba569e24e0dba4ae5531f1a41",
+    "status": "METADATA_VERIFIED_NOT_WHOLE_ARCHIVE_HASH"
+  }
+]

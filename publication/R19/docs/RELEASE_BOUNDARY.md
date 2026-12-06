@@ -1,0 +1,3 @@
+# Scope and release boundary
+
+The project owner requested the repository update. Public contents are restricted to screened research scripts without embedded observation arrays, author-created synthetic examples, published-source identifiers and checksums, and aggregate-only technical notes. Individual source metadata is not blanket permission for all derived outputs. The project does not redistribute original measurement bytes or claim permission by silence from source custodians. The full R37/R38 replay and extended technical archive remain private. Formal licence selection, coauthor approvals, data/reviewer access and journal acceptance are separate outstanding decisions.
