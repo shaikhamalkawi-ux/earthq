@@ -1,0 +1,85 @@
+{
+  "frozen_prediction_rows": 435,
+  "design_rows": 145,
+  "retrospective": {
+    "pairs": 435,
+    "membership_changes": 8,
+    "uniform_guard_stable": 412,
+    "uniform_guard_sensitive": 23,
+    "uniform_fine_inside": 357,
+    "uniform_false_stable": 0,
+    "uniform_sensitive_with_change": 8
+  },
+  "fresh": {
+    "overall": {
+      "pairs": 435,
+      "stable_in_declared_guard": 423,
+      "inside_guard": 381,
+      "stable_and_inside": 371,
+      "observed_membership_changes": 0,
+      "observed_false_stable": 0
+    },
+    "by_case": {
+      "H_vertical": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 69,
+        "stable_and_inside": 69,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "L_vertical": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 84,
+        "stable_and_inside": 84,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "H_offset": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 72,
+        "stable_and_inside": 72,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "L_offset": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 87,
+        "stable_and_inside": 87,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "L_lens": {
+        "pairs": 87,
+        "stable_in_declared_guard": 75,
+        "inside_guard": 69,
+        "stable_and_inside": 59,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      }
+    },
+    "selected_only": {
+      "pairs": 15,
+      "stable_in_declared_guard": 15,
+      "inside_guard": 12,
+      "stable_and_inside": 12,
+      "observed_membership_changes": 0,
+      "observed_false_stable": 0
+    }
+  },
+  "posthoc_target": {
+    "pairs": 435,
+    "premise_rows": 116,
+    "premise_violations": 0,
+    "nonempty": 197,
+    "target_outside_nonempty": 37
+  },
+  "exact_boundary_controls": {
+    "radius_boundary_checks": 886,
+    "asymmetric_box_checks": 180
+  },
+  "scope": "Decision replay from archived synthetic arrival values; no solver rerun, no physical validation."
+}

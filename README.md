@@ -1,3 +1,9 @@
+## Finite-mesh decision stability — research companion R26
+
+[Replay from archived synthetic seismic arrivals and frozen predictions](publication/R26/README.md). The compact companion includes the original ttcrpy/Devito scripts, 180 synthetic arrival values, exact decision-stability code, numerical-gate records and a reproducible decision replay. It does not establish a continuum-error enclosure or field validation. **[Open the current HTML/JavaScript application](https://shaikhamalkawi-ux.github.io/earthq/publication/R23/)**; its scope remains the nominal-grid planner.
+
+---
+
 ## Current research application — R23
 
 **[Open the checkshot decision studio](https://shaikhamalkawi-ux.github.io/earthq/publication/R23/)** — the current English HTML/JavaScript application with a one-click worked example, editable nominal grid, depth/time and uncertainty plots, fixed-design and allowance sensitivity, pass witnesses, protected-anchor hypothetical review, and exact JSON/CSV export. No calculation server or Python runtime required. [Application documentation and tests](publication/R23/README.md). [Pinned research archive](https://github.com/shaikhamalkawi-ux/earthq/tree/d362530b491b42946c45f7360b499fcb91de95bd/publication/R19) and [extended supplementary controls](https://github.com/shaikhamalkawi-ux/earthq/tree/ca30bf2da30f356fbd8cfaa5ec093f4cc795d047/publication/R22). Research use only; no calibrated physical accuracy or permission to stop field acquisition. The earlier R20 example is retained unchanged.

@@ -1,0 +1,135 @@
+{
+  "scope": "constructed 2-D isotropic acoustic medium; no field validation",
+  "domain_m": [
+    1600.0,
+    1200.0
+  ],
+  "source_depth_m": 100.0,
+  "borehole_x_m": 800.0,
+  "receiver_depths_m": [
+    200.0,
+    300.0,
+    400.0,
+    500.0,
+    600.0,
+    700.0,
+    800.0,
+    900.0,
+    1000.0
+  ],
+  "cases": [
+    {
+      "id": "H_vertical",
+      "medium": "homogeneous",
+      "offset": 0,
+      "analytic": true
+    },
+    {
+      "id": "L_vertical",
+      "medium": "layered",
+      "offset": 0,
+      "analytic": true
+    },
+    {
+      "id": "H_offset",
+      "medium": "homogeneous",
+      "offset": 300,
+      "analytic": true
+    },
+    {
+      "id": "L_offset",
+      "medium": "layered",
+      "offset": 300,
+      "analytic": false
+    },
+    {
+      "id": "L_lens",
+      "medium": "lens",
+      "offset": 0,
+      "analytic": false
+    }
+  ],
+  "grid_m": [
+    20.0,
+    10.0,
+    5.0
+  ],
+  "slowness_fraction": "1/50",
+  "reading_allowance_ms": "1",
+  "minimum_exclusion": 1,
+  "maximum_full_diameter_ms": "10",
+  "max_additional_sites": 2,
+  "catalogue_factors": [
+    "1",
+    "0.94",
+    "1.06"
+  ],
+  "noise_ms": {
+    "none": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bounded": [
+      0.5,
+      -0.5,
+      0.25,
+      -0.75,
+      0,
+      0.75,
+      -0.25,
+      0.5,
+      -0.5
+    ],
+    "timing_fault_900m": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      25,
+      0
+    ]
+  },
+  "slowness_knots_z_m": [
+    0.0,
+    380.0,
+    420.0,
+    780.0,
+    820.0,
+    1200.0
+  ],
+  "slowness_knots_s_m": [
+    0.0005,
+    0.0005,
+    0.0003846153846153846,
+    0.0003846153846153846,
+    0.0003125,
+    0.0003125
+  ],
+  "lens": "multiply slowness by 1-0.30 exp(-((x-735)/125)^2-((z-650)/175)^2)",
+  "ray_gates": {
+    "analytic_absolute_max_ms": 0.5,
+    "fine_medium_absolute_max_ms": 1.0,
+    "fine_medium_relative_max_ms": 1.0,
+    "must_improve_or_within_0.25_ms": true
+  },
+  "waveform_diagnostic": {
+    "frequency_kHz": 0.025,
+    "end_ms": 1000,
+    "space_order": 8,
+    "nbl_m": 200,
+    "peak_window": "distance/global_vmax to distance/global_vmin plus source peak +/-20 ms",
+    "fine_medium_relative_max_ms": 2.0,
+    "fine_vs_ray_relative_max_ms": 5.0,
+    "not_first_arrival_truth": true
+  }
+}

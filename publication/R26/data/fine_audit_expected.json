@@ -1,0 +1,174 @@
+{
+  "status": "KEEP_LIMITED_ARCHIVED_OUTPUTS_ONLY",
+  "frozen_manifest": 20,
+  "actual_manifest": 31,
+  "prior_manifest": 65,
+  "frozen_payload_match": 9,
+  "ray_cases": 5,
+  "arrival_csv_checks": 45,
+  "frozen_membership_rows": 435,
+  "point_graph_checks": 2610,
+  "box_feasibility_checks": 1305,
+  "corner_graph_checks": 4455,
+  "prior_target_interval_parity": 435,
+  "registered_summary": {
+    "overall": {
+      "pairs": 435,
+      "stable_in_declared_guard": 423,
+      "inside_guard": 381,
+      "stable_and_inside": 371,
+      "observed_membership_changes": 0,
+      "observed_false_stable": 0
+    },
+    "by_case": {
+      "H_vertical": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 69,
+        "stable_and_inside": 69,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "L_vertical": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 84,
+        "stable_and_inside": 84,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "H_offset": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 72,
+        "stable_and_inside": 72,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "L_offset": {
+        "pairs": 87,
+        "stable_in_declared_guard": 87,
+        "inside_guard": 87,
+        "stable_and_inside": 87,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      },
+      "L_lens": {
+        "pairs": 87,
+        "stable_in_declared_guard": 75,
+        "inside_guard": 69,
+        "stable_and_inside": 59,
+        "observed_membership_changes": 0,
+        "observed_false_stable": 0
+      }
+    },
+    "selected_only": {
+      "pairs": 15,
+      "stable_in_declared_guard": 15,
+      "inside_guard": 12,
+      "stable_and_inside": 12,
+      "observed_membership_changes": 0,
+      "observed_false_stable": 0
+    },
+    "status": "REVIEW_REQUIRED",
+    "cases_finished": 5,
+    "ray_gates_pass": 5,
+    "old_waveform_gate": "HOLD unchanged",
+    "physical_validation": false,
+    "scope": "New solver resolution, same synthetic geometries; not a new independent field dataset or independent solver. Finite guard not continuum error enclosure."
+  },
+  "posthoc_target_audit": {
+    "pairs": 435,
+    "stable_nonempty": 185,
+    "stable_review": 238,
+    "stable_outside_guard": 52,
+    "sensitive_inside_guard": 10,
+    "sensitive_outside_guard": 2,
+    "premise_rows": 116,
+    "premise_violations": 0,
+    "nonempty": 197,
+    "target_outside_nonempty": 37,
+    "max_abs_width_change_ms": 0.415626625
+  },
+  "posthoc_selected_only": {
+    "pairs": 15,
+    "stable_nonempty": 6,
+    "stable_review": 9,
+    "stable_outside_guard": 3,
+    "sensitive_inside_guard": 0,
+    "sensitive_outside_guard": 0,
+    "premise_rows": 4,
+    "premise_violations": 0,
+    "nonempty": 6,
+    "target_outside_nonempty": 2,
+    "max_abs_width_change_ms": 0.415626625
+  },
+  "posthoc_by_case": {
+    "H_vertical": {
+      "pairs": 87,
+      "stable_nonempty": 80,
+      "stable_review": 7,
+      "stable_outside_guard": 18,
+      "sensitive_inside_guard": 0,
+      "sensitive_outside_guard": 0,
+      "premise_rows": 58,
+      "premise_violations": 0,
+      "nonempty": 80,
+      "target_outside_nonempty": 0,
+      "max_abs_width_change_ms": 2.49e-07
+    },
+    "L_vertical": {
+      "pairs": 87,
+      "stable_nonempty": 81,
+      "stable_review": 6,
+      "stable_outside_guard": 3,
+      "sensitive_inside_guard": 0,
+      "sensitive_outside_guard": 0,
+      "premise_rows": 58,
+      "premise_violations": 0,
+      "nonempty": 81,
+      "target_outside_nonempty": 1,
+      "max_abs_width_change_ms": 0.234378305
+    },
+    "H_offset": {
+      "pairs": 87,
+      "stable_nonempty": 3,
+      "stable_review": 84,
+      "stable_outside_guard": 15,
+      "sensitive_inside_guard": 0,
+      "sensitive_outside_guard": 0,
+      "premise_rows": 0,
+      "premise_violations": 0,
+      "nonempty": 3,
+      "target_outside_nonempty": 3,
+      "max_abs_width_change_ms": 0.0
+    },
+    "L_offset": {
+      "pairs": 87,
+      "stable_nonempty": 3,
+      "stable_review": 84,
+      "stable_outside_guard": 0,
+      "sensitive_inside_guard": 0,
+      "sensitive_outside_guard": 0,
+      "premise_rows": 0,
+      "premise_violations": 0,
+      "nonempty": 3,
+      "target_outside_nonempty": 3,
+      "max_abs_width_change_ms": 0.0
+    },
+    "L_lens": {
+      "pairs": 87,
+      "stable_nonempty": 18,
+      "stable_review": 57,
+      "stable_outside_guard": 16,
+      "sensitive_inside_guard": 10,
+      "sensitive_outside_guard": 2,
+      "premise_rows": 0,
+      "premise_violations": 0,
+      "nonempty": 30,
+      "target_outside_nonempty": 30,
+      "max_abs_width_change_ms": 0.415626625
+    }
+  },
+  "limitations": "No solver rerun or continuum enclosure; no independent field data; zero observed membership changes gives no positive-event detection test. Prior Devito HOLD unchanged. R23 manuscript unchanged."
+}
