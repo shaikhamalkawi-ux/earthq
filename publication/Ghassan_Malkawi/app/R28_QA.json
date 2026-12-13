@@ -1,0 +1,45 @@
+{
+  "1440": {
+    "standalone_HTML_content": "PASS",
+    "automatic_example": "PASS",
+    "inherited_stability": "PASS",
+    "adaptive_review": "PASS",
+    "repeat_mean_vs_all": "PASS",
+    "protected_conflict": "PASS",
+    "xlsx_download_and_both_imports": "PASS",
+    "no_external_requests": "PASS",
+    "no_page_errors": "PASS",
+    "no_horizontal_overflow": "PASS"
+  },
+  "390": {
+    "standalone_HTML_content": "PASS",
+    "automatic_example": "PASS",
+    "inherited_stability": "PASS",
+    "adaptive_review": "PASS",
+    "repeat_mean_vs_all": "PASS",
+    "protected_conflict": "PASS",
+    "xlsx_download_and_both_imports": "PASS",
+    "no_external_requests": "PASS",
+    "no_page_errors": "PASS",
+    "no_horizontal_overflow": "PASS"
+  },
+  "768": {
+    "standalone_HTML_content": "PASS",
+    "automatic_example": "PASS",
+    "inherited_stability": "PASS",
+    "adaptive_review": "PASS",
+    "repeat_mean_vs_all": "PASS",
+    "protected_conflict": "PASS",
+    "xlsx_download_and_both_imports": "PASS",
+    "no_external_requests": "PASS",
+    "no_page_errors": "PASS",
+    "no_horizontal_overflow": "PASS"
+  },
+  "reference_comparisons": {
+    "constructed_two_query_instances": 81,
+    "fixed_ordered_pair_scores": 1132,
+    "adaptive_first_site_scores": 324,
+    "repeated_reading_cases": 200,
+    "protected_bruteforce_cases": 200
+  }
+}

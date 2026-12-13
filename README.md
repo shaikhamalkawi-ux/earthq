@@ -1,10 +1,10 @@
 ## Ghassan Malkawi — current research companion (R34 / EP16)
 
-**[Research code, exact review algorithms, synthetic benchmark and source-linked replays](publication/Ghassan_Malkawi/README.md)**. The current R27 browser application and all earlier public releases remain unchanged. The new companion contains selected code and source identifiers, not restricted measurement data, unpublished manuscript files or a full independent empirical reproduction.
+**[Research code, exact review algorithms, synthetic benchmark and source-linked replays](publication/Ghassan_Malkawi/README.md)**. **[Open the R28 English application](https://shaikhamalkawi-ux.github.io/earthq/publication/Ghassan_Malkawi/app/)** — self-contained HTML, downloadable and re-importable Excel example, two-site strategy comparison and repeated-reading review. [Offline HTML](publication/Ghassan_Malkawi/app/index.html) · [Workbook](publication/Ghassan_Malkawi/app/earthQ_Example.xlsx). The R27 application and all earlier public releases remain unchanged. The new companion contains selected code and source identifiers, not restricted measurement data, unpublished manuscript files or a full independent empirical reproduction.
 
 ---
 
-## Current application — R27 decision stability
+## Previous application — R27 decision stability
 
 **[Open the updated HTML/JavaScript checkshot decision studio](https://shaikhamalkawi-ux.github.io/earthq/publication/R27/)**. Run the worked example; then compare the declared 1 ms perturbation box with the optional 3 ms example. The new exact diagnostic computes always/possibly compatible named sets, open/closed stability thresholds, directed witnesses and outer target projections. Stable rejection remains REVIEW. The original planning core is unchanged. [Source and verification](publication/R27/README.md). The R26 synthetic mesh study remains available below; the guard is not a calibrated or continuum-error bound. The prior R23 app remains accessible.
 
