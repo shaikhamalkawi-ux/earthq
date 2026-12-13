@@ -1,0 +1,40 @@
+{
+  "scope": "Presentation-only title patch; four text replacements; all four embedded script blocks unchanged; workbook unchanged; original R28 full reference test evidence retained. Browser smoke tests use set_content; deployed endpoint not tested.",
+  "title": "Exact bounded-error certificates for checkshot precision, sonic-pass discrimination and station review",
+  "checks": [
+    {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "title_header_name_removed": true,
+      "no_horizontal_overflow": true,
+      "demo_strategy_repeat_stability": true,
+      "page_errors": [],
+      "network_requests": []
+    },
+    {
+      "viewport": [
+        768,
+        1000
+      ],
+      "title_header_name_removed": true,
+      "no_horizontal_overflow": true,
+      "demo_strategy_repeat_stability": true,
+      "page_errors": [],
+      "network_requests": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "title_header_name_removed": true,
+      "no_horizontal_overflow": true,
+      "demo_strategy_repeat_stability": true,
+      "page_errors": [],
+      "network_requests": []
+    }
+  ],
+  "status": "PASS"
+}

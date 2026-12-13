@@ -5,8 +5,9 @@ root=Path(__file__).resolve().parent; orig=(root/'original/index.html').read_tex
 def sub(a,b):
  global s
  assert s.count(a)==1,(a[:100],s.count(a));s=s.replace(a,b,1)
-sub('<title>earthQ | Checkshot decision studio</title>','<title>earthQ R28 | Checkshot decision studio | Ghassan Malkawi</title>')
-sub('Research companion · R27','Research companion · R28 · Ghassan Malkawi')
+sub('<title>earthQ | Checkshot decision studio</title>','<title>Exact bounded-error certificates for checkshot precision, sonic-pass discrimination and station review</title>')
+sub('Research companion · R27','Research companion · R28')
+sub('<h1>Checkshot decision studio</h1>', '<h1>Exact bounded-error certificates for checkshot precision, sonic-pass discrimination and station review</h1>')
 sub('Explore which additional measurements can jointly certify travel-time precision and discriminate between named Sonic passes.','Choose the next measurement, compare competing Sonic passes, and review repeated readings. Use the ready-made example or import your own Excel workbook. All calculations run locally.')
 sub('<button id="quickDemo" class="heroButton">Run worked example</button>','<button id="quickDemo" class="heroButton">Run worked example</button>') if False else None
 sub('<span>HTML / JavaScript · no calculation server</span>','<a href="https://github.com/shaikhamalkawi-ux/earthq/tree/main/publication/Ghassan_Malkawi">Latest research code</a><span>Offline HTML · no calculation server</span>')
@@ -21,7 +22,7 @@ sub('<div class="section" id="bandsPanel" hidden>','''<div class="section" id="s
 old='<section class="card"><h2>Scope and reproducibility</h2>'
 sub(old,'<details class="card"><summary>Planning scope and reproducibility</summary>')
 sub('No raw logging ingestion, uncertain-depth box evaluation, adaptive acquisition, field accessibility or cost estimate.','No raw logging ingestion, uncertain-depth box evaluation, field accessibility or cost estimate. The added finite-event comparison evaluates the exact two-query exclusion objective only, not adaptive target diameter.')
-sub('Companion to <em>When should a checkshot survey continue? Conditional precision, model compatibility, and sonic-pass discrimination</em>. Scientific baseline A4R38.','Companion to <em>Exact bounded-error certificates for checkshot precision, sonic-pass discrimination and station review</em>. R34 / EP16 research companion.')
+sub('Companion to <em>When should a checkshot survey continue? Conditional precision, model compatibility, and sonic-pass discrimination</em>. Scientific baseline A4R38.','Companion to <em>Exact bounded-error certificates for checkshot precision, sonic-pass discrimination and station review</em>. R34 research companion.')
 sub('</p></section></div></div></main>','''</p></details></div></div></div>
 <section id="repeatView" hidden><div class="layout"><aside class="controls"><section class="card"><div class="step"><b>1</b> Input</div><h2>Individual readings</h2><p>Review one named Sonic pass at a time. Enter a row for every recorded reading, including repeated picks at the same depth.</p><div class="buttons"><button id="repeatDemo" class="primary">Run repeat-reading example</button></div><label for="repeatFile">Import Excel or CSV</label><input id="repeatFile" type="file" accept=".xlsx,.csv,text/csv"><p id="repeatFileStatus" class="note" role="status">Excel uses the RepeatReview sheet.</p><label for="repeatInput">Individual readings (one-way ms)</label><textarea id="repeatInput" spellcheck="false">depth_m,profile_ms,reading_ms,protected
 100,0,0,1
