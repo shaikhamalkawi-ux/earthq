@@ -1,0 +1,8 @@
+claim_reviewed_in_EP5,fresh_output,decision
+43 OWT matches; 0 TWT,D/SUMMARY.json,PASS; numerical label conflict only
+"54/54 means, 8/54 individual",F/VERIFICATION.json,PASS; dependent conditional settings
+26 local-only;16 cross-only;4 both,G/VERIFICATION.json,PASS; local-only means empty-interval omissions suffice
+1316.7 m;10 picks;2.7 ms;1.35 ms radius,G/VERIFICATION.json,PASS; common-time containment only
+"348 plans, 12 settings; 4176 evaluations",E/SUMMARY.json,PASS; nominal finite catalogue
+36/48 improvement vs uniform;48/48 ties proximity,E/K2_COMPARISON.csv,PASS; no superiority over proximity
+81 LP;486 MILP;891 latent LP,F/VERIFICATION.json;G/VERIFICATION.json,"PASS; independent formulation, not external review"

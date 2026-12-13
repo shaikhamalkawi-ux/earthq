@@ -1,0 +1,46 @@
+{
+  "checks": 81,
+  "matched_instances": 14,
+  "rows": 28,
+  "timed_repetitions": 3,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "grid": [
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      14,
+      4
+    ]
+  ],
+  "seeds": [
+    801,
+    802
+  ],
+  "input_units": "1/50 ms; delta=1/50; E=3 ms",
+  "memory": "tracemalloc peak Python allocation excluding common input; separate run",
+  "scope": "Additional post-hoc high-overlap stress, synthetic exact reference implementations only; no field evidence or general speed claim"
+}

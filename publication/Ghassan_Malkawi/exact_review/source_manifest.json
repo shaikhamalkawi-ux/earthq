@@ -1,0 +1,64 @@
+[
+  {
+    "filename": "309-1256D-ph2_dsi1.dat",
+    "bytes": 258037,
+    "sha256": "456716f6cb8b9d97ebb1d42f0292ab3236fb6120fd0de1f34714f6b0e3ce6fe2",
+    "doi": "10.5281/zenodo.3939459",
+    "original_archive": "309-1256D_standard.zip",
+    "zenodo_receipt_status": "EXACT_MEMBER_MATCH",
+    "zenodo_exact_paths": [
+      "309-1256D_logging_data/Standard Data/309-1256D-ph2_dsi1.dat"
+    ],
+    "archive_source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp309/1256D/standard/309-1256D_standard.zip"
+  },
+  {
+    "filename": "309-1256D-ph2_dsi2.dat",
+    "bytes": 444716,
+    "sha256": "5b4f6201e63297a70ef0d1cfbba18b643eb2c5f83ead151c6872f0261ead871b",
+    "doi": "10.5281/zenodo.3939459",
+    "original_archive": "309-1256D_standard.zip",
+    "zenodo_receipt_status": "EXACT_MEMBER_MATCH",
+    "zenodo_exact_paths": [
+      "309-1256D_logging_data/Standard Data/309-1256D-ph2_dsi2.dat"
+    ],
+    "archive_source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp309/1256D/standard/309-1256D_standard.zip"
+  },
+  {
+    "filename": "312-1256D_dsi1m.dat",
+    "bytes": 188097,
+    "sha256": "28c881be49bf2a5724c425ba63392c69ef5850426080d91f92a90d35005a8fb2",
+    "doi": "10.5281/zenodo.3939486",
+    "original_archive": "312-1256D_standard.zip",
+    "zenodo_receipt_status": "NO_NAME_SIZE_MATCH",
+    "zenodo_exact_paths": [],
+    "archive_source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp312/1256D/standard/312-1256D_standard.zip"
+  },
+  {
+    "filename": "312-1256D_dsi1r.dat",
+    "bytes": 61965,
+    "sha256": "080ff83302afd2f8b06543a47f141fd5d40e9aa369022395f91f4779b4fa981f",
+    "doi": "10.5281/zenodo.3939486",
+    "original_archive": "312-1256D_standard.zip",
+    "zenodo_receipt_status": "NO_NAME_SIZE_MATCH",
+    "zenodo_exact_paths": [],
+    "archive_source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp312/1256D/standard/312-1256D_standard.zip"
+  },
+  {
+    "filename": "312-1256D_dsi2.dat",
+    "bytes": 196283,
+    "sha256": "f098c6fdf495c16e2d7cf650f717c44a971764b19bb6a30398b133624c667104",
+    "doi": "10.5281/zenodo.3939486",
+    "original_archive": "312-1256D_standard.zip",
+    "zenodo_receipt_status": "NO_NAME_SIZE_MATCH",
+    "zenodo_exact_paths": [],
+    "archive_source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp312/1256D/standard/312-1256D_standard.zip"
+  },
+  {
+    "filename": "ggge1419-sup-0003-ts02.txt",
+    "bytes": 5684,
+    "sha256": "c8cdea82311d00d1126358963c02ae3dcc278db99052b25a0e41f34d201b24e8",
+    "doi": "10.1029/2008GC002188",
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1029%2F2008GC002188&file=ggge1419-sup-0003-ts02.txt",
+    "zenodo_receipt_status": "NOT_APPLICABLE; R3 HTTP_ERROR"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "version": "R36D-F",
+  "scope": "conditional all-pick compatibility supplement to R36D-E, not physical error calibration",
+  "case_and_shift_lock": "Use exact case station labels and all three shifts and delta values from R36D-E; no new case, threshold, depth fit or profile tuning.",
+  "measurement": "Use all available Swift S2 individual OWT picks at each station, 99.9999 missing sentinel excluded. Multiple picks share one latent station time. Never identify column slots as shot IDs across stations.",
+  "reference": "Free time origin, same piecewise-linear native DTCO integration and shifted-coordinate scenarios as E. Published mean calculation independently reproduced. All-pick bound from station extrema and independent LP with every individual reading constraint.",
+  "comparison": "Compare E=1,1.1,1.25,1.5,2,3 ms inherited scenarios; delta=0 and two inherited nonzero values. Distinguish mean-only feasibility from all-pick containment, do not derive E as a physical bound. No new design optimization or prospective outcome.",
+  "claim_boundary": "This is retrospective and uses the same station catalogues as E. Common latent time for the observed individual picks is an explicit model assumption; shared station source effects, geometry, phase and systematic bias are not identified. No inference over independent trials."
+}

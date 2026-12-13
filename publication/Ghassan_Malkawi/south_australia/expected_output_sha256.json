@@ -1,0 +1,14 @@
+{
+  "admission/mask_registry.csv": "1e146771eb6c9524c251379b425d2791ff0af036987c0f341f6061afc3fd5e65",
+  "admission/survey_dispositions.csv": "c38870f82619e60275d179e0fef15d1aab1d3fc7ffa40c5f4d702602351b4be9",
+  "admission/well_scores.csv": "fe4b08a1c95a8ae39c830067b4a84abbbfb850c89222cb99cd034ec786b04268",
+  "archive_design_replay.csv": "7c22f4c466fc78b417674ed6e2b5b562d4c5f26f5595ec8f7e4b964f00d37971",
+  "calibration_scores.csv": "5504ec27fd695c2cb6d010d781e3a6cfc9c0b8bd00b8fb402d2a53958fa04091",
+  "dense/calibration.json": "31f0c4d2858f2049b6ba683adb3a7c6b6bd9cae00e56d5864ca7125d3516d0a3",
+  "dense/profile.csv": "088b25ed49fdab83efd318cd61f050497a7444d9864e34b51ecb056bf24f2bf7",
+  "dense/split.csv": "0a8838f5c19fbc0f0b0917532c04ded03a43723a40fa8918c14b1c905da94647",
+  "perfect_precision_and_25m.csv": "896c97f55ca605b6f780b8d30121e3abcb53ff6f85f9614d0f2a0095468c896c",
+  "sparse/calibration.json": "de0f1215f4751eb82160fa0241330d815834c31390400f8bb6890a8fdf51854d",
+  "sparse/profile.csv": "088b25ed49fdab83efd318cd61f050497a7444d9864e34b51ecb056bf24f2bf7",
+  "sparse/split.csv": "0a8838f5c19fbc0f0b0917532c04ded03a43723a40fa8918c14b1c905da94647"
+}

@@ -1,0 +1,5 @@
+# South Australian source-only replay
+
+Code-only packaging correction (EP8-P1). No workbook, per-well table or fitted calibration array included. Obtain the exact Checkshot database workbook from the official South Australian dataset locator https://pid.sarig.sa.gov.au/dataset/mesac27808. See `source_manifest.json` for exact SHA-256, bytes, resource ID, citation and source-specific CC BY 4.0 notice. A newer or changed snapshot is rejected. The archived official catalogue copy was matched byte-for-byte with the historical source; fresh external retrieval is not claimed.
+
+Python 3.13.5 and pinned `requirements.txt`. Run `python run.py /path/to/exact_workbook.xlsx /path/to/new_output` without `-O`. The wrapper verifies the code/workbook hashes, reconstructs admission and calibration using the immutable original scripts, and verifies 12 locked output commitments. The historical run reproduced 5,840 catalogue decisions; the new public companion does not rerun those decisions or establish field stopping authority. All outputs stay local. Preserve source attribution and any applicable third-party rights.

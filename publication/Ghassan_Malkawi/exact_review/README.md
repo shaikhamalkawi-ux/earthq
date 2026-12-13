@@ -1,0 +1,5 @@
+# Exact rational six-input repeated-reading review
+
+`exact_review.py` uses Python standard-library fractions and the strict-order maximum-antichain/chain-partition certificate. The frozen `protocol.json` and `source_manifest.json` identify the original six inputs. The manifest retains the historical receipt statuses at the time this exact reference was prepared; later receipts reported exact matches for all five standard Sonic files. The Swift S2 input is still required and not distributed.
+
+Run `python -m unittest -v test_exact_review.py` (constructed cases only), then with six lawfully obtained exact files run `python exact_review.py INPUT_DIR NEW_OUTPUT_DIR`. The result files are generated locally. The historical six-input verification compared 81 thresholds and 486 review configurations with the existing pipeline. `verify_against_archive.py` requires separately authorized historical result files (not included) and is not a self-contained public empirical verification. The algorithm is conditional on the shared-latent-time assumption and source conventions. No station is automatically corrected or deleted.

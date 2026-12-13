@@ -1,0 +1,17 @@
+{
+  "version": "R36D-E",
+  "status": "private retrospective conditional diagnostic; no physical admission",
+  "source": "R36D-D immutable sources and EP4 equations; new calculations do not replace D",
+  "depth_scenarios_m": [-1.9, 0.0, 1.9],
+  "depth_rule": "same station labels across shifts; shifted coordinate z+h inside all named profile supports; no extrapolation or fitted depth shift; 1.9 is source datum difference not a bound on depth error",
+  "delta": [0.0, 0.01898528771, 0.01936059789],
+  "E_ms": [1,1.1,1.25,1.5,2,3],
+  "cases": [
+    {"name":"309_Ph2_two_passes", "profiles":["309-1256D-ph2_dsi1.dat","309-1256D-ph2_dsi2.dat"],"catalogue":"312","ceiling":null},
+    {"name":"312_two_passes_quality_restricted","profiles":["312-1256D_dsi1m.dat","312-1256D_dsi2.dat"],"catalogue":"312","ceiling":1300},
+    {"name":"312_two_passes_full_support","profiles":["312-1256D_dsi1m.dat","312-1256D_dsi2.dat"],"catalogue":"312","ceiling":null},
+    {"name":"312_three_passes_full_support","profiles":["312-1256D_dsi1m.dat","312-1256D_dsi1r.dat","312-1256D_dsi2.dat"],"catalogue":"312","ceiling":null}
+  ],
+  "selection": "for nominal depth only, earliest available station protected recorded anchor; deepest target withheld; k=2 all distinct remaining pairs; select min worst-case hull width, then lexicographic depth tie (1e-9 ms); uniform nearest to one-third and two-thirds of anchor-target interval, distinct pair minimizing sum absolute deviations; proximity deepest two eligible. G=0 only if a full common recorded-vector witness is feasible for all passes at smallest E and delta=0. No data-driven tuning. Report all settings, no performance claim.",
+  "observed": "published means only, and displayed individual range as separate descriptive diagnostic; minimum compatibility E and LP witnesses; no physical bounds or independent statistical experiments"
+}

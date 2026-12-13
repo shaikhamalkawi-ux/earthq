@@ -1,0 +1,5 @@
+# Exact two-query benchmark and conditional tie audit
+
+`benchmark.py` and `benchmark_overlap.py` generate constructed instances (no field input). Run each with a NEW output directory, e.g. `python benchmark.py new_results`, `python benchmark_overlap.py new_overlap`. Compare `exact_scores.json` for algorithm agreement; runtime and traced allocation measurements depend on environment. The original two-seed score arrays and timing summaries are included in `results_v2/` and `overlap_results/`; the latter is a post-hoc high-overlap stress. This is not a universal speed claim.
+
+`tie_audit.py` requires the precise frozen nominal `profiles.csv` (SHA-256 is checked in the script); it is not included because measured/derived station records are protected. Use `python tie_audit.py profiles.csv NEW_OUTPUT_DIR` only with authorized access. The audit preserves the fixed two-site versus committed one-site distinction and the existing near-tie tolerance. `sa_admission_audit.py WORKBOOK.xlsx output.json` requires the exact South Australian workbook and openpyxl. See the SA source-only companion for the source and citation.

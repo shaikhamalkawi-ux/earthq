@@ -1,0 +1,7 @@
+# E18 source-linked code-only replay
+
+The numerical D/E/F/G stage code, protocols, source access registry and expected-output commitments are carried over from the locally checked 17-input companion. This public copy excludes original source bytes and generated measured/derived tables. The local historical replay matched 35 expected outputs under its documented normalization; that is not an independent public-source replay.
+
+Python 3.13.5; install pinned `requirements.txt`. Obtain the 17 exact objects listed in `source_access.json` lawfully. Use `python fetch_sources.py NEW_INPUT_DIR` only for normal public retrieval (no authentication bypass); missing or nonmatching bytes are rejected. The publisher supplement and documentary PDF require their applicable access rights. Run `python run_replay.py INPUT_DIR NEW_OUTPUT_DIR` (or `--validate-only` for preflight), then `python test_guards.py INPUT_DIR`; `python test_fetch_sources.py` uses synthetic transport fixtures. Do not use `python -O`. The runner validates hashes, regenerates all stages and checks the 35 output commitments; generated files remain local. Direct retrieval was not reverified for this publication.
+
+References: Swift et al. (2008), DOI 10.1029/2008GC002188, supporting tables S1-S2; ODP Leg 206 and IODP Expeditions 309/312 LogDB archives. No physical calibration, independent field trial, or operational stopping authorization. See parent README for rights.

@@ -1,0 +1,36 @@
+{
+  "dataset": "South Australian Checkshot database",
+  "locator": "https://pid.sarig.sa.gov.au/dataset/mesac27808",
+  "sha256": "932be378481ecf1dabb157b1c18577d0caa192d26a6f761e855daa11b4ce4ce7",
+  "bytes": 3288520,
+  "parent_companion_sha256": "5bb98300064db152a64291af1cba573754aa17c53c9d97d53e4150b62ee2bc51",
+  "original_scripts": {
+    "A3.1_UNCHANGED/run.py": "782ab2ab605fe59fd7b21dac59f2c376981e4fc6275d2219384ac6ad70e9c22c",
+    "A3.1_UNCHANGED/protocol.md": "c6283000cc3d4e3c0acd783c04df05ec37e8c077d98c354e6019551f9a00d046",
+    "A3.1_UNCHANGED/protocol.sha256": "bc13e4b1112ebad4a3ebf5fb68fbdf8346f30b5545d91ef597362d7577f82b39",
+    "A3.2_UNCHANGED/run.py": "d196f61394803ccf67024d101abd44c6169c817507afcb8de0d96f548c2e1bee",
+    "A3.2_UNCHANGED/run_sparse.py": "be986e1440c3321963efb5bd9de99de017cd2c98b44f203a0b88e5e40d2c8f65",
+    "A3.2_UNCHANGED/protocol.md": "4e520448c3e10a60fb5ff853ab5521edb072a025577a5fd047a471eba992655c",
+    "A3.2_UNCHANGED/protocol.sha256": "0e0614cf0ffc3b708d45de6701486d26b91910f903b7ae0751b615c393617fdf",
+    "A3.2_UNCHANGED/sparse_protocol.md": "17969757977807c04e95943b0a4513444d33c0fbe7577dbe035ef344578ddb88",
+    "A3.2_UNCHANGED/sparse_protocol.sha256": "c02140079c0e60867c90503e01f5455cd2ce8962b4ffa226907e8262a037d534",
+    "A4_UNCHANGED/interval_cover.py": "930287c2e4a2f4a15f57f774b02c95e084b82c50d57bfabe5846e3372c4110fe"
+  },
+  "boundary": "Exact input snapshot required. Archived official download dated 2026-12-07 was compared byte-for-byte with historical copy in this audit. No fresh external network retrieval in this run; code licence/release and unrelated data rights unresolved. No observations bundled.",
+  "archived_catalogue_evidence": {
+    "url": "https://catalog.sarig.sa.gov.au/dataset/mesac27808",
+    "verified_date": "2026-12-07",
+    "title": "Checkshot database for onshore petroleum provinces in South Australia",
+    "author": "Seweryn, W.",
+    "published": "2024-11-21",
+    "revised": "2025-10-17",
+    "resource_id": "002c7a16-7cc5-4b80-ad93-9031f0f2d926",
+    "document_number": "GDP 00091",
+    "download_url": "https://demstedpprodaue12.blob.core.windows.net/mesac-public/resources/files/5940497/Checkshot%20database.XLSX",
+    "licence": "Creative Commons Attribution 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Seweryn, W. 2024. Checkshot database for onshore petroleum provinces in South Australia. Departmental Publication - Energy Geoscience. Government of South Australia. https://pid.sarig.sa.gov.au/dataset/mesac27808",
+    "notice_summary": "Government of South Australia copyright; provided free; accuracy and completeness are not guaranteed; users should make independent enquiries."
+  },
+  "archived_catalogue_receipt_sha256": "a43534ce1897496bc73e5ccbd273ab2fba46541da89c948a25e7a59876fb880c"
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "filename": "ggge1419-sup-0001-readme.txt",
+    "sha256": "5506e2f7048b0ca4a5e1c7bdcc5b74b5fb29ccca544e5a57b1b9701fcefc50bd",
+    "size_bytes": 3445,
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1029%2F2008GC002188&file=ggge1419-sup-0001-readme.txt",
+    "doi": "10.1029/2008GC002188",
+    "rights_note": "Copyright 2008 American Geophysical Union; free-to-read article, no CC licence identified; private research copy",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "ggge1419-sup-0002-ts01.txt",
+    "sha256": "9a8d3813a806bc4902163384a958742c4ca549d2e9eff24893d3340aba3ddd47",
+    "size_bytes": 1624,
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1029%2F2008GC002188&file=ggge1419-sup-0002-ts01.txt",
+    "doi": "10.1029/2008GC002188",
+    "rights_note": "Copyright 2008 American Geophysical Union; free-to-read article, no CC licence identified; private research copy",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "ggge1419-sup-0003-ts02.txt",
+    "sha256": "c8cdea82311d00d1126358963c02ae3dcc278db99052b25a0e41f34d201b24e8",
+    "size_bytes": 5684,
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1029%2F2008GC002188&file=ggge1419-sup-0003-ts02.txt",
+    "doi": "10.1029/2008GC002188",
+    "rights_note": "Copyright 2008 American Geophysical Union; free-to-read article, no CC licence identified; private research copy",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "Geochem Geophys Geosyst - 2008 - Swift - Velocity structure of upper ocean crust at Ocean Drilling Program Site 1256.pdf",
+    "sha256": "1d42ddeef11d94bc39bb9c2d4a4224cd89157e29eb4b2a6344d2b59293815ede",
+    "size_bytes": 1865873,
+    "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2008GC002188",
+    "doi": "10.1029/2008GC002188",
+    "rights_note": "Copyright 2008 American Geophysical Union; free-to-read article, no CC licence identified; private research copy",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "101_t5.htm",
+    "sha256": "cb4d5f815224b6ca092f155c67adf9e20e64a974b52559846281b438816ef653",
+    "size_bytes": 7274,
+    "source_url": "https://iodp.tamu.edu/publications/exp309_312/101/101_t5.htm",
+    "doi": "10.2204/iodp.proc.309312.101.2006",
+    "rights_note": "Official IODP proceedings; no explicit CC licence identified; retain attribution.",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "103_t55.htm",
+    "sha256": "9c5524c8dfa4bd6c372fd458bfe35a2217c9eea035e81f70bd3bc85486e9f1ac",
+    "size_bytes": 7082,
+    "source_url": "https://iodp.tamu.edu/publications/exp309_312/103/103_t55.htm",
+    "doi": "10.2204/iodp.proc.309312.103.2006",
+    "rights_note": "Official IODP proceedings; no explicit CC licence identified; retain attribution.",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "103_6.htm",
+    "sha256": "50faf887067dacf6f907c69c0583c2bab5cac86a703aab3594aced8687b24c57",
+    "size_bytes": 299276,
+    "source_url": "https://iodp.tamu.edu/publications/exp309_312/103/103_6.htm",
+    "doi": "10.2204/iodp.proc.309312.103.2006",
+    "rights_note": "Official open-access IODP proceedings; no explicit CC licence identified in the downloaded publisher notes; retain attribution.",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "102_9.htm",
+    "sha256": "4f46acaab814b2c229e694a34bc296d41f4eca58bbf03db7d51d8b5dfcaea11f",
+    "size_bytes": 42968,
+    "source_url": "https://iodp.tamu.edu/publications/exp309_312/102/102_9.htm",
+    "doi": "10.2204/iodp.proc.309312.102.2006",
+    "rights_note": "Official open-access IODP proceedings; no explicit CC licence identified in the downloaded publisher notes; retain attribution.",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "206-1256D_documents.zip",
+    "sha256": "35cf6878ab2e9e149fa4d144bd1922b60eebb529e20f9d3d472b82c1791d1347",
+    "size_bytes": 18805,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/odp/leg206/1256D/documents/206-1256D_documents.zip",
+    "doi": "10.5281/zenodo.3948757",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "206-1256D_standard.zip",
+    "sha256": "0c9f8abcf6045d824da1bf9ceda778b48ce321fbb339846d0a4e6af85820c59a",
+    "size_bytes": 2707971,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/odp/leg206/1256D/standard/206-1256D_standard.zip",
+    "doi": "10.5281/zenodo.3948757",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "309-1256D_documents.zip",
+    "sha256": "d32749a792ae403b0033c86dc1832368fc2752b11f00ce771243fab25fd958ca",
+    "size_bytes": 33348,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp309/1256D/documents/309-1256D_documents.zip",
+    "doi": "10.5281/zenodo.3939459",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "309-1256D_standard.zip",
+    "sha256": "eecec102c4ea4456fea103cb9b358b6d31dc04b04a4aaa00c70a28996b413b3d",
+    "size_bytes": 3935743,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp309/1256D/standard/309-1256D_standard.zip",
+    "doi": "10.5281/zenodo.3939459",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "312-1256D_documents.zip",
+    "sha256": "4ffc97e85903833308af92077feaa752835688b4d58173ff00ddf80c72d84187",
+    "size_bytes": 22941,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp312/1256D/documents/312-1256D_documents.zip",
+    "doi": "10.5281/zenodo.3939486",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "312-1256D_standard.zip",
+    "sha256": "1927f950b9022e4ef000e7013e21cb94091f7c9600aa42d52294497600976fb4",
+    "size_bytes": 3697777,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp312/1256D/standard/312-1256D_standard.zip",
+    "doi": "10.5281/zenodo.3939486",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "206-1256D_vsp_ascii.zip",
+    "sha256": "a95d125260ca591fe2702a5eabfbbc2f55cfe95fa8c1c86dca4cd6f8d3c2319a",
+    "size_bytes": 3107,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/odp/leg206/1256D/vsp/ascii/206-1256D_vsp_ascii.zip",
+    "doi": "10.5281/zenodo.3948757",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "312-1256D_vsp_ascii.zip",
+    "sha256": "dcfb7bb65547a5d4e84bcc6d23314ba221e6db925f5b7965d0d6e8678384d879",
+    "size_bytes": 23116,
+    "source_url": "https://mlp.ldeo.columbia.edu/data/iodp-usio/exp312/1256D/vsp/ascii/312-1256D_vsp_ascii.zip",
+    "doi": "10.5281/zenodo.3939486",
+    "rights_note": "CC0 1.0 per official LogDB Zenodo record",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  },
+  {
+    "filename": "publisher.htm",
+    "sha256": "bb92aa105ac02fa59a09869c93f787b0a45f82269a6248680f302c8b7f8c89c9",
+    "size_bytes": 10946,
+    "source_url": "https://iodp.tamu.edu/publications/exp309_312/publisher.htm",
+    "doi": "",
+    "rights_note": "Official open-access IODP proceedings; no explicit CC licence identified in the downloaded publisher notes; retain attribution.",
+    "rights_status": "recorded in intake; source-level republication not approved"
+  }
+]

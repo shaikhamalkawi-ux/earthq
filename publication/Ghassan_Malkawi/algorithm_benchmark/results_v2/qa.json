@@ -1,0 +1,70 @@
+{
+  "checks": 81,
+  "matched_instances": 26,
+  "rows": 52,
+  "timed_repetitions": 3,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "grid": [
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      12,
+      6
+    ]
+  ],
+  "seeds": [
+    701,
+    702
+  ],
+  "input_units": "1/50 ms; delta=1/50; E=3 ms",
+  "memory": "tracemalloc peak Python allocation excluding common input; separate run",
+  "scope": "Synthetic exact reference implementations only; no field evidence or general speed claim"
+}
