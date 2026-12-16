@@ -1,0 +1,92 @@
+{
+  "archive": "South_Australia_Checkshot_Data_and_Derived_Results.zip",
+  "bytes": 5902824,
+  "sha256": "254d711b5bf8521e2a33595e175c0c09ad4a7028fb966b3725f2880d02d03806",
+  "workbook": {
+    "path": "Checkshot_database.XLSX",
+    "bytes": 3288520,
+    "sha256": "932be378481ecf1dabb157b1c18577d0caa192d26a6f761e855daa11b4ce4ce7"
+  },
+  "parts": [
+    {
+      "path": "parts/data.zip.part000",
+      "bytes": 393216,
+      "sha256": "a586e5c57d28061c61ec0a80776a51cd35fb106e4140c2e43b928abc00c8f60e"
+    },
+    {
+      "path": "parts/data.zip.part001",
+      "bytes": 393216,
+      "sha256": "8dcd80f13932d19568717614c0588c72fd24a6009fdcde4fa659018be7b2332f"
+    },
+    {
+      "path": "parts/data.zip.part002",
+      "bytes": 393216,
+      "sha256": "df723063de19b9ace1e43e755ffd87fadcb19e11912a307dac7cfa874b16fdbc"
+    },
+    {
+      "path": "parts/data.zip.part003",
+      "bytes": 393216,
+      "sha256": "dc8a4e3eab204f330f0a59324f107947840cfe9d85a1b1cb1da83569a2249a73"
+    },
+    {
+      "path": "parts/data.zip.part004",
+      "bytes": 393216,
+      "sha256": "c9d76385e23d9a4008b10b6fa475384205ab1890a719091c1dcacff1e415e32c"
+    },
+    {
+      "path": "parts/data.zip.part005",
+      "bytes": 393216,
+      "sha256": "1cef416dedc88ba4d36fedfd780f6b95448ab0e298025e967d1b05da65ca7980"
+    },
+    {
+      "path": "parts/data.zip.part006",
+      "bytes": 393216,
+      "sha256": "0fd2ba8fd78a4d46b4b6b74bc22e1a9a4e5c02012ae9ce6047a405e8daf40c9a"
+    },
+    {
+      "path": "parts/data.zip.part007",
+      "bytes": 393216,
+      "sha256": "0fe39d3cb83cbdfdeba6efab1d8c50affbc4ec5a16f98744d20dfc2312fd164f"
+    },
+    {
+      "path": "parts/data.zip.part008",
+      "bytes": 393216,
+      "sha256": "63e4bfce7d4f181ae66feda4f6b77aae0fe7ccce5ad8ed0952247db722646a0b"
+    },
+    {
+      "path": "parts/data.zip.part009",
+      "bytes": 393216,
+      "sha256": "2078b6f3ecd4b0192ccded273d048e4c585be6d730c5cbe22a352f9c5a992369"
+    },
+    {
+      "path": "parts/data.zip.part010",
+      "bytes": 393216,
+      "sha256": "e9d7cef84b26b7a24c0b297b245662ee4331d507160f6de7bd955fbbd0f36e28"
+    },
+    {
+      "path": "parts/data.zip.part011",
+      "bytes": 393216,
+      "sha256": "49ea789c43aaeae0885749d708ec7d48d3060117e6035bbce7663e668ce0b8b7"
+    },
+    {
+      "path": "parts/data.zip.part012",
+      "bytes": 393216,
+      "sha256": "e1e1e246a051b483be39b5615cefcbbae949afd11ac564b6f6ae0ffad7b46e0f"
+    },
+    {
+      "path": "parts/data.zip.part013",
+      "bytes": 393216,
+      "sha256": "678344811000fab2c7a53dfa7acefeb1831a41887fa016ebb5f6cd39b83e3257"
+    },
+    {
+      "path": "parts/data.zip.part014",
+      "bytes": 393216,
+      "sha256": "0a1b022071b4c4dc6ffe447b30b8a8f5737e5f7783ed4aca521b83d356358207"
+    },
+    {
+      "path": "parts/data.zip.part015",
+      "bytes": 4584,
+      "sha256": "9d4efb147ad51fdf015942cbb0222321fd79482ae5e1496d9aa3a1bd1e1b0fbc"
+    }
+  ]
+}
