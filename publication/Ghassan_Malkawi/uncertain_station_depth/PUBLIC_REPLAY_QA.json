@@ -1,0 +1,9 @@
+{
+  "scope": "E21-E22 only; conditional historical data, not independent field calibration",
+  "data_sha256": "254d711b5bf8521e2a33595e175c0c09ad4a7028fb966b3725f2880d02d03806",
+  "placement_outputs_byte_identical": 5,
+  "matched_outputs_byte_identical": 5,
+  "hidden_outputs_byte_identical": 5,
+  "oracles": "PASS",
+  "figures_generated": 2
+}
